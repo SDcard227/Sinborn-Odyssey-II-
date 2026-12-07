@@ -50,4 +50,9 @@ trayMergeMatchingItem = false
 #Disable this if another mod (e.g Quark) provides similar behavior. 
 #Default: true
 dispensersPlacePlates = true
+#
+#If set to true, dispensers will place plate blocks. Except Bedrock plate ofc.
+#Disabling this doesn't affect trays. 
+#Default: true
+allowPickupPlates = true
 

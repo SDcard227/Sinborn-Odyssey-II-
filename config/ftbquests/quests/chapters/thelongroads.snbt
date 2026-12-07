@@ -5,7 +5,7 @@
 	group: "5A0000000000005E"
 	icon: "minecraft:compass"
 	id: "18A5C890BEC66B09"
-	order_index: 15
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -167,7 +167,13 @@
 				}
 				{
 					id: "4D17078B1430B656"
-					item: "cuffed:fuzzy_handcuffs"
+					item: {
+						Count: 1
+						id: "cuffed:fuzzy_handcuffs"
+						tag: {
+							Damage: 0
+						}
+					}
 					type: "item"
 				}
 			]

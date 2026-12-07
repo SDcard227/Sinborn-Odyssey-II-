@@ -33,6 +33,7 @@
   "allowVillagerTeleporting": false,
   "villagerMinTeleportationDistance": 128.0,
   "villagerPathfindingDistance": 96,
+  "villagerFollowRange": 48,
   "childInitialHearts": 100,
   "greetHeartsThreshold": 75,
   "greetAfterDays": 1,
@@ -61,6 +62,7 @@
   "burnedClothingTickLength": 3600,
   "coloredHairChance": 0.02,
   "heartsRequiredToAutoSpawnGravestone": 10,
+  "defaultHeadstoneType": "cross_headstone",
   "useSmarterDoorAI": true,
   "procreationCooldown": 72000,
   "trackVillagerPosition": true,
@@ -72,6 +74,8 @@
   "villagerChatAIToken": "",
   "villagerChatAIModel": "default",
   "villagerChatAISystemPrompt": "",
+  "villagerChatAIContextPermissionLevel": 3,
+  "villagerChatAIFuseSystemPrompt": false,
   "villagerChatAIUseLongTermMemory": true,
   "villagerChatAIUseSharedLongTermMemory": false,
   "villagerChatAIIncludeSessionInformation": false,
@@ -96,6 +100,58 @@
     "AZnzlk1XvdvUeBnXmlld"
   ],
   "guardSpawnFraction": 0.175,
+  "guardEquipment": {
+    "0": {
+      "mainHand": "iron_sword",
+      "offHand": "air",
+      "head": "air",
+      "chest": "iron_chestplate",
+      "legs": "leather_leggings",
+      "feet": "leather_boots"
+    },
+    "1": {
+      "mainHand": "iron_sword",
+      "offHand": "shield",
+      "head": "iron_helmet",
+      "chest": "iron_chestplate",
+      "legs": "leather_leggings",
+      "feet": "iron_boots"
+    },
+    "2": {
+      "mainHand": "diamond_sword",
+      "offHand": "shield",
+      "head": "iron_helmet",
+      "chest": "iron_chestplate",
+      "legs": "iron_leggings",
+      "feet": "iron_boots"
+    }
+  },
+  "archerEquipment": {
+    "0": {
+      "mainHand": "bow",
+      "offHand": "air",
+      "head": "air",
+      "chest": "leather_chestplate",
+      "legs": "air",
+      "feet": "air"
+    },
+    "1": {
+      "mainHand": "bow",
+      "offHand": "air",
+      "head": "air",
+      "chest": "iron_chestplate",
+      "legs": "leather_leggings",
+      "feet": "leather_boots"
+    },
+    "2": {
+      "mainHand": "bow",
+      "offHand": "air",
+      "head": "air",
+      "chest": "diamond_chestplate",
+      "legs": "leather_leggings",
+      "feet": "iron_boots"
+    }
+  },
   "taxesFactor": 0.5,
   "taxSeason": 168000,
   "marriageChancePerMinute": 0.05,
@@ -170,7 +226,7 @@
     "mca:female_zombie_villager": 3,
     "mca:male_zombie_villager": 3
   },
-  "villagerPathfindingBlacklist": [
+  "unSafeBlocksToTeleportOn": [
     "#minecraft:climbable",
     "#minecraft:fence_gates",
     "#minecraft:fences",
@@ -181,6 +237,10 @@
     "#minecraft:trapdoors",
     "#minecraft:walls"
   ],
+  "villagerPathfindingCollisionCheckBlocks": [
+    "#mca:villager_pathfinding_collision_checks"
+  ],
+  "villagerPathfindingCheckAllNodeCollisions": false,
   "structuresInRumors": [
     "minecraft:igloo",
     "minecraft:desert_pyramid",
@@ -220,12 +280,12 @@
   "babyItemGrowUpTime": 24000,
   "villagerMaxAgeTime": 384000,
   "allowEveryoneToAddContentGlobally": false,
+  "addContentGloballyPermissionLevel": 3,
   "allowPlayerSizeAdjustment": true,
+  "scalePlayerHitboxWithSizeAndWidth": false,
   "allowBodyCustomizationInDestiny": true,
   "allowTraitCustomizationInDestiny": true,
-  "destinySpawnLocations": [
-    "somewhere"
-  ],
+  "destinySpawnLocations": [],
   "destinyLocationsToTranslationMap": {
     "minecraft:shipwreck_beached": "destiny.story.sailing",
     "default": "destiny.story.travelling",
@@ -237,23 +297,27 @@
     "aquamirae:ship": "destiny.story.wreck"
   },
   "enabledTraits": {
-    "SIRBEN": true,
-    "RAINBOW": true,
-    "DIABETES": true,
-    "HOMOSEXUAL": true,
-    "ALBINISM": true,
-    "LEFT_HANDED": true,
-    "COLOR_BLIND": true,
-    "LACTOSE_INTOLERANCE": true,
-    "BISEXUAL": true,
-    "VEGETARIAN": true,
-    "WEAK": true,
-    "ASEXUAL": true,
-    "HETEROCHROMIA": true,
-    "ELECTRIFIED": true,
-    "COELIAC_DISEASE": true,
     "UNKNOWN": true,
-    "DWARFISM": true,
-    "TOUGH": true
+    "mca:lactose_intolerance": true,
+    "mca:bisexual": true,
+    "mca:albinism": true,
+    "mca:rainbow": true,
+    "mca:rainbow_eyes": true,
+    "mca:sirben": true,
+    "mca:dwarfism": true,
+    "mca:homosexual": true,
+    "mca:heterochromia": true,
+    "mca:asexual": true,
+    "mca:color_blind": true,
+    "mca:athletic": true,
+    "mca:left_handed": true,
+    "mca:weak": true,
+    "mca:tough": true,
+    "mca:coeliac_disease": true,
+    "mca:diabetes": true,
+    "mca:vegetarian": true,
+    "mca:infertile": true,
+    "mca:electrified": true,
+    "mca:no_aging": true
   }
 }

@@ -370,6 +370,15 @@
       "trade": false,
       "recipe": true,
       "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
+      "icon": true
     }
   },
   "dependencies": [

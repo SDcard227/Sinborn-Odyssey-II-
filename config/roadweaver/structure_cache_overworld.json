@@ -316,8 +316,28 @@
       "isVanilla": false
     },
     {
+      "id": "cataclysm:abandoned_spire",
+      "displayName": "Abandoned Spire",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:abandoned_temple",
+      "displayName": "Abandoned Temple",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:abandoned_village",
+      "displayName": "Abandoned Village",
+      "isVanilla": false
+    },
+    {
       "id": "cataclysm:acropolis",
       "displayName": "Acropolis",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:amethyst_nest",
+      "displayName": "Amethyst Nest",
       "isVanilla": false
     },
     {
@@ -328,6 +348,16 @@
     {
       "id": "cataclysm:cursed_pyramid",
       "displayName": "Cursed Pyramid",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:desert_occupied_village",
+      "displayName": "Desert Occupied Village",
+      "isVanilla": false
+    },
+    {
+      "id": "cataclysm:desert_site",
+      "displayName": "Desert Site",
       "isVanilla": false
     },
     {
@@ -1776,6 +1806,11 @@
       "isVanilla": false
     },
     {
+      "id": "traveloptics:ancient_laboratory",
+      "displayName": "Ancient Laboratory",
+      "isVanilla": false
+    },
+    {
       "id": "traveloptics:aqua_mage_tower",
       "displayName": "Aqua Mage Tower",
       "isVanilla": false
@@ -2206,7 +2241,8 @@
       "structureIds": [
         "cataclysm:ancient_factory",
         "cataclysm:cursed_pyramid",
-        "cataclysm:sunken_city"
+        "cataclysm:sunken_city",
+        "traveloptics:ancient_laboratory"
       ]
     },
     {
@@ -2304,6 +2340,13 @@
       "displayName": "#Eye Of Mech Located",
       "structureIds": [
         "cataclysm:ancient_factory"
+      ]
+    },
+    {
+      "tagId": "traveloptics:eye_of_moonlight_destination",
+      "displayName": "#Eye Of Moonlight Destination",
+      "structureIds": [
+        "traveloptics:ancient_laboratory"
       ]
     },
     {

@@ -42,12 +42,6 @@
     "cataclysm:cursium_leggings",
     "cataclysm:ignitium_block",
     "cataclysm:ignitium_ingot",
-    "cataclysm_spellbooks:bloom_stone_greaves",
-    "cataclysm_spellbooks:engineer_leggings",
-    "cataclysm_spellbooks:pharaoh_chestplate",
-    "cataclysm_spellbooks:pharaoh_greaves",
-    "cataclysm_spellbooks:pharaoh_helmet",
-    "cataclysm_spellbooks:pharaoh_leggings",
     "celestisynth:celestial_core",
     "celestisynth:celestial_core_heated",
     "celestisynth:celestial_crafting_table",
@@ -906,7 +900,8 @@
     "farmersdelight:pasta_with_mutton_chop",
     "compatdelight:canned_cucumber",
     "farm_and_charm:dough",
-    "farm_and_charm:yeast"
+    "farm_and_charm:yeast",
+    "dungeons_and_combat:ammit_fang"
   ],
   "tags": [],
   "mods": [
@@ -998,6 +993,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   },

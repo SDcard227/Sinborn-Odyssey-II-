@@ -781,7 +781,8 @@
     "ratatouille_fried_delights:fried_donut",
     "ratatouille_fried_delights:hot_dog",
     "ratatouille_fried_delights:bottom_burger_bun",
-    "molten_metals:slag"
+    "molten_metals:slag",
+    "create_sa:netherite_exoskeleton_chestplate"
   ],
   "tags": [],
   "mods": [
@@ -832,6 +833,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   },

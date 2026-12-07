@@ -5,7 +5,7 @@
 	group: "5A0000000000006F"
 	icon: "ends_delight:roasted_dragon_steak"
 	id: "6DDCABD679CB1127"
-	order_index: 17
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -2431,14 +2431,6 @@
 					type: "historystages:history_stage"
 				}
 				{
-					id: "5DC5C9987D4D20FB"
-					individual: true
-					negate: false
-					stage: "technomancy_school"
-					title: "The Technomancy School"
-					type: "historystages:history_stage"
-				}
-				{
 					id: "1B39EEE36046F370"
 					individual: true
 					negate: false
@@ -2582,7 +2574,13 @@
 				}
 				{
 					id: "0EBEF1F809050EC7"
-					item: "irons_spellbooks:gold_crown"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:gold_crown"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Iron's Crown"
 					type: "item"
 				}
@@ -2594,7 +2592,13 @@
 				}
 				{
 					id: "683A7C56BD0E5E8A"
-					item: "celestisynth:keres"
+					item: {
+						Count: 1
+						id: "celestisynth:keres"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Keres"
 					type: "item"
 				}

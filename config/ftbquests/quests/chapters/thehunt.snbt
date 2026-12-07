@@ -5,7 +5,7 @@
 	group: "5A0000000000005E"
 	icon: "minecraft:wither_skeleton_skull"
 	id: "757DDAB067A04E4F"
-	order_index: 13
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -746,7 +746,7 @@
 			size: 0.75d
 			subtitle: "Called by somebody who wanted it."
 			tasks: [{
-				entity: "cataclysm_spellbooks:summoned_royal_draugur"
+				entity: "traveloptics:summoned_royal_draugr"
 				id: "515C8ED0843FD16F"
 				type: "kill"
 				value: 1L
@@ -5770,7 +5770,13 @@
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 8 minutes"
 			]
-			icon: "minecraft:iron_sword"
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "7F2A1ED706EC840E"
 			optional: true
 			rewards: [{
@@ -5819,7 +5825,13 @@
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 8 minutes"
 			]
-			icon: "simplyswords:iron_spear"
+			icon: {
+				Count: 1
+				id: "simplyswords:iron_spear"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "5F05A8674B05265F"
 			optional: true
 			rewards: [{
@@ -5864,11 +5876,17 @@
 				"A weapon-list rather than a discipline: the Convent catalogued what people had already made."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, archer chest and 39 more &8(14% a chest)"
-				"&bOpens:&r 20 entries"
+				"&bOpens:&r 21 entries"
 				"&dNeeds:&r one of Foundations of the Forge, Woodworking"
 				"&aPedestal:&r Tier I, about 5 minutes"
 			]
-			icon: "minecraft:bow"
+			icon: {
+				Count: 1
+				id: "minecraft:bow"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "4E80B9ADCEE7D133"
 			optional: true
 			rewards: [{
@@ -5913,11 +5931,17 @@
 				"A weapon-list rather than a discipline: the Convent catalogued what people had already made."
 				""
 				"&6Found in:&r acropolis treasure, additional end city loot, armory and 29 more &8(7% a chest)"
-				"&bOpens:&r 179 entries"
+				"&bOpens:&r 184 entries"
 				"&dNeeds:&r The Master Arsenal: Blades; The Legendary Forge; 35 levels of experience, spent"
 				"&aPedestal:&r Tier IV, about 30 minutes"
 			]
-			icon: "simplyswords:mjolnir"
+			icon: {
+				Count: 1
+				id: "simplyswords:mjolnir"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "3D560F75DDE3000F"
 			optional: true
 			rewards: [{
@@ -5966,7 +5990,13 @@
 				"&dNeeds:&r The Master Arsenal: Polearms; The Legendary Forge; 35 levels of experience, spent"
 				"&aPedestal:&r Tier IV, about 30 minutes"
 			]
-			icon: "simplyswords:magispear"
+			icon: {
+				Count: 1
+				id: "simplyswords:magispear"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "47958E0872F76932"
 			optional: true
 			rewards: [{
@@ -6011,7 +6041,7 @@
 				"A weapon-list rather than a discipline: the Convent catalogued what people had already made."
 				""
 				"&6Found in:&r archer chest, archer chest2, armory and 5 more &8(7% a chest)"
-				"&bOpens:&r 10 entries"
+				"&bOpens:&r 9 entries"
 				"&dNeeds:&r The Master Arsenal: Ranged; The Legendary Forge; 35 levels of experience, spent; Chronicle of the World-Enders"
 				"&aPedestal:&r Tier IV, about 30 minutes"
 			]
@@ -6060,11 +6090,17 @@
 				"A weapon-list rather than a discipline: the Convent catalogued what people had already made."
 				""
 				"&6Found in:&r additional end city loot, ancient vestiges chest, archer and 59 more &8(12% a chest)"
-				"&bOpens:&r 201 entries and 2 whole bodies of work"
+				"&bOpens:&r 202 entries and 2 whole bodies of work"
 				"&dNeeds:&r The Iron Arsenal: Blades"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "minecraft:diamond_sword"
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "30369A1564F8977A"
 			optional: true
 			rewards: [{
@@ -6113,7 +6149,13 @@
 				"&dNeeds:&r The Iron Arsenal: Polearms"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "simplyswords:diamond_halberd"
+			icon: {
+				Count: 1
+				id: "simplyswords:diamond_halberd"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "13B772E3F8DF4B81"
 			optional: true
 			rewards: [{
@@ -6162,7 +6204,13 @@
 				"&dNeeds:&r The Iron Arsenal: Ranged"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "iceandfire:dragonbone_bow"
+			icon: {
+				Count: 1
+				id: "iceandfire:dragonbone_bow"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "033C8087E73D68AA"
 			optional: true
 			rewards: [{
@@ -6207,7 +6255,7 @@
 				"A field record. Somebody watched these long enough to write them down and did not always survive the watching."
 				""
 				"&6Found in:&r abyssal ruins, campsite, caveman house additions new and 18 more &8(17% a chest)"
-				"&bOpens:&r 360 entries and 1 whole body of work"
+				"&bOpens:&r 361 entries and 1 whole body of work"
 				"&dNeeds:&r one of The Menagerie of the Wild, The Bestiary of Myth & Monster"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -6256,7 +6304,7 @@
 				"Convent-attributed, no author named. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r acropolis treasure, ancient vestiges chest, arrows and 30 more &8(7% a chest)"
-				"&bOpens:&r 72 entries"
+				"&bOpens:&r 63 entries"
 				"&dNeeds:&r one of Chronicle of the World-Enders, The Dragonslayer’s Codex; any one of 15 other scrolls; 35 levels of experience, spent"
 				"&aPedestal:&r Tier IV, about 30 minutes"
 			]
@@ -6305,11 +6353,17 @@
 				"Convent-attributed, no author named. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r armory, burning arena reward, gears and 8 more &8(17% a chest)"
-				"&bOpens:&r 13 entries"
+				"&bOpens:&r 12 entries"
 				"&dNeeds:&r one of The Iron Arsenal: Blades, The Tanner's Craft"
 				"&aPedestal:&r Tier II, about 8 minutes"
 			]
-			icon: "dungeons_and_combat:sandstone_fist"
+			icon: {
+				Count: 1
+				id: "dungeons_and_combat:sandstone_fist"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "6BF9F4CD0A861B16"
 			optional: true
 			rewards: [{
@@ -6501,11 +6555,17 @@
 				"Convent-attributed, no author named. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, arrows and 48 more &8(12% a chest)"
-				"&bOpens:&r 311 entries"
+				"&bOpens:&r 305 entries"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "minecraft:shield"
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "79822CDB83BC966D"
 			optional: true
 			rewards: [{
@@ -6550,11 +6610,17 @@
 				"Convent-attributed, no author named. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft chalk loot, acropolis treasure, arrows and 20 more &8(11% a chest)"
-				"&bOpens:&r 65 entries and 1 whole body of work"
+				"&bOpens:&r 57 entries and 1 whole body of work"
 				"&dNeeds:&r The Bulwark Doctrine; 25 levels of experience, spent"
 				"&aPedestal:&r Tier III, about 18 minutes"
 			]
-			icon: "minecraft:elytra"
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "01B8E9BE50D4E454"
 			optional: true
 			rewards: [{

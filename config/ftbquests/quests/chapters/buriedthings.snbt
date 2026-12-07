@@ -11,7 +11,7 @@
 		}
 	}
 	id: "3309B979E4CAD27D"
-	order_index: 11
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -90,7 +90,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r bastion other, chapel, infernal fortress and 2 more &8(17% a chest)"
-				"&bOpens:&r 364 entries"
+				"&bOpens:&r 365 entries"
 				"&dNeeds:&r On Infernal Passage"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -285,7 +285,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abyssal ruins, abyssal ruins additions, additional ancient city loot and 15 more &8(17% a chest)"
-				"&bOpens:&r 132 entries"
+				"&bOpens:&r 142 entries"
 				"&dNeeds:&r one of Archaeology Mastery, The Wild Study; any one of 33 other scrolls"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -485,7 +485,13 @@
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 3 minutes"
 			]
-			icon: "minecraft:brush"
+			icon: {
+				Count: 1
+				id: "minecraft:brush"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "2FDE0D45B86FC44C"
 			optional: true
 			rewards: [{

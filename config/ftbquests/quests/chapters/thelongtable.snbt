@@ -5,7 +5,7 @@
 	group: "5A0000000000003C"
 	icon: "minecraft:cauldron"
 	id: "19D572535C0089EF"
-	order_index: 5
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -127,11 +127,17 @@
 				"Hoarfrost work, written by people who expected the cold to outlast them. It did."
 				""
 				"&6Found in:&r aqua, aqua mage basic storage, aqua mage treasure storage and 19 more &8(25% a chest)"
-				"&bOpens:&r 279 entries"
+				"&bOpens:&r 302 entries"
 				"&dNeeds:&r one of The Agronomist Path, The Companions Charter, On Sniffers, Frogs, and Mangroves"
 				"&aPedestal:&r Tier I, about 5 minutes"
 			]
-			icon: "minecraft:fishing_rod"
+			icon: {
+				Count: 1
+				id: "minecraft:fishing_rod"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "3B10066E9DDE634D"
 			optional: true
 			rewards: [{
@@ -373,7 +379,13 @@
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
 			]
-			icon: "cuffed:fork"
+			icon: {
+				Count: 1
+				id: "cuffed:fork"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "1520D9FD83B316F6"
 			optional: true
 			rewards: [{
@@ -388,7 +400,13 @@
 			tasks: [
 				{
 					id: "5A4F66FDD41E59EF"
-					item: "cuffed:fork"
+					item: {
+						Count: 1
+						id: "cuffed:fork"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Fork"
 					type: "item"
 				}

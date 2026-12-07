@@ -10,15 +10,16 @@
 	# Default: 0.05
 	# Range: 0.0 ~ 1.0
 	GREAT_ESSENCE_DROP_RATE = 0.05
-	# Comma-separated list of entity IDs that should never drop essence (e.g. "minecraft:silverfish,minecraft:endermite")
+	# Entities that never drop essence
 	# 
-	# Default:
-	ESSENCE_ENTITY_BLACKLIST = ""
-	# Comma-separated list of entity IDs that are the only ones allowed to drop essence. Leave empty to allow all monsters
-	# (except blacklisted ones)
+	# Default: []
+	# Values: ids or #tags from minecraft:entity_type
+	ESSENCE_ENTITY_BLACKLIST = []
+	# Entities that are the only ones allowed to drop essence. Leave empty to allow all monsters (except blacklisted ones)
 	# 
-	# Default:
-	ESSENCE_ENTITY_WHITELIST = ""
+	# Default: []
+	# Values: ids or #tags from minecraft:entity_type
+	ESSENCE_ENTITY_WHITELIST = []
 
 ["Great Chalice"]
 	# Spawns the filled grail (or other rewards) as an item on top of the great chalice. If the option is disabled, the item

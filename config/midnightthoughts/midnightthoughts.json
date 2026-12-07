@@ -211,6 +211,11 @@
     "penaltyPerDeath": 30,
     "mvpWellRestedDurationMinutes": 21
   },
+  "experience": {
+    "enabled": true,
+    "experiencePerPoint": 0.03,
+    "maxExperiencePerSleep": 0
+  },
   "comfort": {
     "enabled": true,
     "scanRadius": 5,
@@ -240,5 +245,9 @@
     "hideSleepingPlayersHud": false,
     "summaryScale": 0,
     "summaryStyle": "picture"
+  },
+  "integrations": {
+    "sereneSeasons": true,
+    "eclipticSeasons": true
   }
 }

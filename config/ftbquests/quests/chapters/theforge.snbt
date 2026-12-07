@@ -5,7 +5,7 @@
 	group: "5A0000000000002B"
 	icon: "minecraft:anvil"
 	id: "1D89D717C6C3C29A"
-	order_index: 4
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -30,7 +30,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, armorer and 40 more &8(15% a chest)"
-				"&bOpens:&r 904 entries and 2 whole bodies of work"
+				"&bOpens:&r 899 entries and 2 whole bodies of work"
 				"&dNeeds:&r Stoneworking"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -174,11 +174,17 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, basic loot and 52 more &8(14% a chest)"
-				"&bOpens:&r 303 entries"
+				"&bOpens:&r 291 entries"
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 3 minutes"
 			]
-			icon: "minecraft:leather_chestplate"
+			icon: {
+				Count: 1
+				id: "minecraft:leather_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "56E808398300E70A"
 			rewards: [{
 				count: 12
@@ -373,7 +379,13 @@
 				"&dNeeds:&r The Master Forge"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "minecraft:netherite_chestplate"
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "3B58A726A7A7EC2D"
 			optional: true
 			rewards: [{
@@ -422,12 +434,18 @@
 				"&dNeeds:&r The Legendary Forge; 35 levels of experience, spent"
 				"&aPedestal:&r Tier IV, about 30 minutes"
 			]
-			icon: "iceandfire:dragonsteel_fire_chestplate"
-			id: "F608EB181590FA96"
+			icon: {
+				Count: 1
+				id: "iceandfire:dragonsteel_fire_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1456C0DD301DA105"
 			optional: true
 			rewards: [{
 				count: 16
-				id: "F8275FED7DF5F0A2"
+				id: "512EA52499532CCE"
 				item: "numismatics:cog"
 				type: "item"
 			}]
@@ -436,7 +454,7 @@
 			subtitle: "Where the dragon plate was made."
 			tasks: [
 				{
-					id: "F4E491DFD8EFF9AA"
+					id: "3317BB9A0BD40A66"
 					item: {
 						Count: 1
 						id: "historystages:research_scroll"
@@ -449,7 +467,7 @@
 					type: "item"
 				}
 				{
-					id: "D77CAA11F999115E"
+					id: "39275541FC3EDB07"
 					individual: true
 					negate: false
 					stage: "smithing_mythic"
@@ -520,7 +538,13 @@
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 6 minutes"
 			]
-			icon: "cuffed:handcuffs"
+			icon: {
+				Count: 1
+				id: "cuffed:handcuffs"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "3080EFC079F8DCBA"
 			optional: true
 			rewards: [{
@@ -569,7 +593,13 @@
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "minecraft:diamond_chestplate"
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "389482229AB3C0E8"
 			optional: true
 			rewards: [{
@@ -618,7 +648,13 @@
 				"&dNeeds:&r Foundations of the Forge; On Infernal Passage"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "netherexp:pump_charge_shotgun"
+			icon: {
+				Count: 1
+				id: "netherexp:pump_charge_shotgun"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "62D8C47D49BF3F9C"
 			optional: true
 			rewards: [{
@@ -887,7 +923,13 @@
 				}
 				{
 					id: "1962E261204CA984"
-					item: "vinery:straw_hat"
+					item: {
+						Count: 1
+						id: "vinery:straw_hat"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Straw Hat"
 					type: "item"
 				}
@@ -946,7 +988,13 @@
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
 			]
-			icon: "tfmg:steel_axe"
+			icon: {
+				Count: 1
+				id: "tfmg:steel_axe"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "46075C7B22C0DDD6"
 			optional: true
 			rewards: [{
@@ -961,19 +1009,37 @@
 			tasks: [
 				{
 					id: "7193EFC01CCEC6E2"
-					item: "tfmg:steel_axe"
+					item: {
+						Count: 1
+						id: "tfmg:steel_axe"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Steel Axe"
 					type: "item"
 				}
 				{
 					id: "0B5D99F4DDEBA6A6"
-					item: "tfmg:steel_pickaxe"
+					item: {
+						Count: 1
+						id: "tfmg:steel_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Steel Pickaxe"
 					type: "item"
 				}
 				{
 					id: "4C1A13E188CB854B"
-					item: "tfmg:steel_hoe"
+					item: {
+						Count: 1
+						id: "tfmg:steel_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Steel Hoe"
 					type: "item"
 				}
@@ -1264,7 +1330,13 @@
 				"&dNeeds both:&r Scales and Steel and The Dragonslayer’s Codex."
 				"&bWaiting on both:&r Red Dragon Chestplate, Blue Dragon Shield, Dragon Ice and the rest of that shelf."
 			]
-			icon: "dungeons_and_combat:red_dragon_chestplate"
+			icon: {
+				Count: 1
+				id: "dungeons_and_combat:red_dragon_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "74CBE018F30FAB87"
 			optional: true
 			rewards: [{

@@ -4,7 +4,8 @@
     "dirtEnabled": true,
     "sandEnabled": true,
     "leavesEnabled": true,
-    "vegetationEnabled": true
+    "vegetationEnabled": true,
+    "snowEnabled": false
   },
   "deErosion": {
     "grassEnabled": true,
@@ -14,7 +15,22 @@
   "erosionMultipliers": {
     "player": 0.5,
     "mounted": 1.5,
-    "leash": 1.5
+    "leash": 1.5,
+    "freeRoaming": 1.0
+  },
+  "pathSpeedBuff": {
+    "enabled": true,
+    "tier1Percent": 8.0,
+    "tier2Percent": 16.0,
+    "tier3Percent": 25.0,
+    "tier2MinDepth": 1.75,
+    "tier3MinDepth": 2.5,
+    "pathBlocks": {
+      "erodedGrass": true,
+      "erodedDirt": true,
+      "erodedCoarseDirt": true,
+      "erodedSand": true
+    }
   },
   "erosionThresholds": {
     "grass": {
@@ -42,6 +58,15 @@
       "dropChance": 0.2,
       "min": 2.0,
       "max": 3.0
+    },
+    "snow": {
+      "dropChance": 0.0,
+      "min": 0.4,
+      "max": 0.9
+    },
+    "snowBlock": {
+      "min": 0.5,
+      "max": 1.0
     }
   },
   "erodableVegetation": [
@@ -64,6 +89,9 @@
     "minecraft:rose_bush",
     "minecraft:peony"
   ],
+  "revertAlwaysBlocks": [],
+  "revertNeverBlocks": [],
+  "erosionMobWhitelist": [],
   "deErosionTimeoutDays": {
     "grass": {
       "stage1": 1.0,
@@ -83,5 +111,26 @@
       "stage4": 3.0,
       "stage5": 5.0
     }
-  }
+  },
+  "permanentStages": {
+    "grass": {
+      "stage1": false,
+      "stage2": false,
+      "stage3": false,
+      "stage4": false,
+      "stage5": false
+    },
+    "dirt": {
+      "erodedDirt": false,
+      "erodedCoarseDirt": false
+    },
+    "sand": {
+      "stage1": false,
+      "stage2": false,
+      "stage3": false,
+      "stage4": false,
+      "stage5": false
+    }
+  },
+  "entryExpiryDays": 5.0
 }

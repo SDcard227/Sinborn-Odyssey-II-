@@ -111,7 +111,14 @@
     "tide:pocket_watch",
     "tide:weather_radio",
     "incision:whoopie_cushion",
-    "quark:slime_in_a_bucket"
+    "quark:slime_in_a_bucket",
+    "livingwind:wind_vane",
+    "livingwind:bird_wind_vane",
+    "livingwind:windmill",
+    "livingwind:redstone_wind_vane",
+    "livingwind:redstone_windmill",
+    "foragersinsight:sap_trap",
+    "foragersinsight:strop"
   ],
   "tags": [
     "supplementaries:sign_posts"
@@ -215,6 +222,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   },

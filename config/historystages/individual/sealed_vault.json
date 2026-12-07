@@ -1769,7 +1769,22 @@
     "quark:rope",
     "quark:spruce_leaf_carpet",
     "quark:tiny_potato",
-    "quark:yellow_blossom_leaf_carpet"
+    "quark:yellow_blossom_leaf_carpet",
+    "crittersandcompanions:ladybug_spawn_egg",
+    "crittersandcompanions:roly_poly_spawn_egg",
+    "crittersandcompanions:snail_spawn_egg",
+    "crittersandcompanions:stag_beetle_spawn_egg",
+    "crittersandcompanions:stick_bug_spawn_egg",
+    "crittersandcompanions:weevil_spawn_egg",
+    "traveloptics:confluct_spawn_egg",
+    "traveloptics:fading_mage_fragment_two_spawn_egg",
+    "traveloptics:zaevorath_spawn_egg",
+    "gtbcs_spell_lib:gsl_example_crit_staff",
+    "gtbcs_spell_lib:gsl_example_lore_item",
+    "gtbcs_spell_lib:gsl_test_talent_curio",
+    "gtbcs_spell_lib:shader_debug_item",
+    "traveloptics:boss_phase_debugger",
+    "cataclysm:belt_of_monstrosity"
   ],
   "tags": [],
   "mods": [
@@ -1806,6 +1821,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   }

@@ -6,6 +6,54 @@ tags: [sinborn-dev]
 
 > Format: see [[Changelog Template]]. Newest at top.
 
+## v2.0.0-beta.5.9 , New Winds (December 2026)
+
+> The biggest update since Two Keys. The wind is real now, you can craft and cook with your own hands, the magic mods made a big jump, and boss drops are plain materials again. 9 mods in, 5 out, 60 updated. The server starts a fresh world with this one.
+
+
+### 🌬️ Living Wind
+- **Wind has a direction and a strength now.** It shifts with the weather and with storms. Leaves, particles, ships and gliders all feel it.
+- **Wind pushes you.** Players, mobs, arrows, boats and dropped items get moved, and the push doubles toward build height. Pressure punishes the deep, the wind punishes the high. Shelter blocks it.
+- **Create windmills follow the wind.** Strong wind spins them up to 2.5x faster, calm days slow them right down. Plan backup power for factories that can't stop.
+
+### 🖐️ Hands-On
+- **Craft and smelt on the block.** The crafting table and the furnace open right where they stand, with no menu screen.
+- **Cook with your own hands.** The Farmer's Delight cooking pot opens in the world and you stir the soup yourself. The Let's Do barrel, cooking pot and tea kettle work the same way.
+- **Hands-On Fishing.** Build your rod by hand, watch a live fish come to your bait, and reel it in against its runs. Its 24 items live in **The Angler's Arts**.
+- Visual Workbench is out to make room for this.
+
+### 🔮 Magic moves forward
+- **T.O Magic 'n Extras 6.3 → 7.2** and **L_Ender's Cataclysm 3.16 → 3.31**, with Iron's Spells 3.16.4.
+- **Cataclysm: Spellbooks is gone**, along with its two compat mods. It could not follow the new Cataclysm.
+- **The Technomancy School is retired.** Everything in it came from Cataclysm: Spellbooks. The pack now has 169 scrolls.
+- The Eye of Moonlight and the Chlorosis Bracelet also need **The Abyssal Chasm**, where their pearl comes from.
+
+### 🦴 Boss drops are materials again
+- **Fangs, horns, Lunar Stone, Solar Crystal and other boss drops are no longer Sealed Relics.** They live with their mod's scroll now, and the kill is what earns them.
+- Things made from them (Angler's Soup, the Monstrous Helm, the Netherfused Gem and more) no longer show up scrolls before you could make them.
+
+### 🪙 Bounty payouts fixed
+- **Bounties were paying far too much in big coins.** A Sun paid like 64 times its real worth. Coin rewards now match what each coin is actually worth.
+
+### 🌊 Sky and sea
+- **Better Clouds**, new clouds in the vanilla style.
+- **Realistic Waves** replaces Coastal Waves.
+
+### 🔧 Fixes
+- **Giant clams no longer vanish** when you leave the area.
+- **No more long freeze after a restart.** Spawn 4.0.8 fixes an island search that could hang the world for about a minute when new land first loaded.
+- **Snow stays under your feet.** The Roads More Travelled was wearing it away as you walked.
+- **One cold breath puff, not two.** Two mods were drawing it at once.
+- **Stray spawn eggs are hidden from JEI.**
+- Worn paths now make you a little faster, 8 to 25% depending on how worn they are.
+
+### 🧹 Small things
+- MCA Reborn 7.7.3: the start screen lets you pick the village you wake up in, from every village type in the pack. The Awaken button is gone.
+- Quest book "Opens" lines updated for every scroll that changed.
+- 60 mods updated, among them Spawn, Supplementaries, Sophisticated Backpacks, ModernFix, GeckoLib and FancyMenu.
+
+**Updating:** CurseForge app → Sinborn Odyssey 2 → v2.0.0-beta.5.9. The server starts a new world with this update. On your own worlds, back up first: items from the removed mods are gone.
+
 ## v2.0.0-beta.5.8 , No Gaps (November 2026)
 
 > A follow-up to Two Keys. If you can see a piece of gear in JEI, you can now make it. Mage robes and a handful of weapons and upgrades no longer show up long before their materials, and Distant Horizons stops cutting holes into cliffs.

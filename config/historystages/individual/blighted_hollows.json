@@ -366,7 +366,8 @@
     "jadensnetherexpansiondelight:wisp_pie_slice",
     "jadensnetherexpansiondelight:hogham_stew",
     "jadensnetherexpansiondelight:pasta_with_cooked_hogham",
-    "luminous_nether:golden_stew"
+    "luminous_nether:golden_stew",
+    "netherexp:ancient_skeleton_skull_candle"
   ],
   "tags": [],
   "mods": [],
@@ -394,6 +395,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   },

@@ -370,7 +370,13 @@
 				""
 				"&a→ Begin the Eye Hunt"
 			]
-			icon: "endrem:black_eye"
+			icon: {
+				Count: 1
+				id: "endrem:black_eye"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "6B1D1D4DD15C744B"
 			rewards: [
 				{

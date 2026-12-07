@@ -848,7 +848,8 @@
     "spawn:snail_shell_tile_slab",
     "spawn:snail_shell_tile_stairs",
     "spawn:snail_shell_tiles",
-    "meadow:limestone"
+    "meadow:limestone",
+    "cataclysm:obsidian_fence"
   ],
   "tags": [],
   "mods": [],
@@ -875,6 +876,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   },

@@ -154,6 +154,28 @@
         "value": 100
       }
     },
+    "gtbcs_spell_lib:spell_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
+    "gtbcs_spell_lib:magic_projectile_damage": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "peak_stamina:sprint_cost_multiplier": {
       "enabled": false,
       "min": {
@@ -891,6 +913,17 @@
         "value": 100
       }
     },
+    "gtbcs_spell_lib:elemental_permeability": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "irons_spellbooks:ender_spell_power": {
       "enabled": false,
       "min": {
@@ -1012,6 +1045,17 @@
         "value": 2
       }
     },
+    "gtbcs_spell_lib:summon_health": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "legendarysurvivaloverhaul:head_resistance": {
       "enabled": false,
       "min": {
@@ -1076,6 +1120,17 @@
       "max": {
         "default": 1,
         "value": 1
+      }
+    },
+    "cataclysm:charge_time": {
+      "enabled": false,
+      "min": {
+        "default": -100,
+        "value": -100
+      },
+      "max": {
+        "default": 512,
+        "value": 512
       }
     },
     "peak_stamina:climb_cost_multiplier": {
@@ -1287,6 +1342,17 @@
         "value": 100
       }
     },
+    "gtbcs_spell_lib:spell_crit_damage": {
+      "enabled": false,
+      "min": {
+        "default": 1,
+        "value": 1
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "peak_stamina:weight_calculation_multiplier": {
       "enabled": false,
       "min": {
@@ -1296,6 +1362,17 @@
       "max": {
         "default": 100,
         "value": 100
+      }
+    },
+    "gtbcs_spell_lib:healing_received": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
       }
     },
     "minecraft:generic.luck": {
@@ -1892,6 +1969,17 @@
         "value": 1
       }
     },
+    "cataclysm:nature_heal": {
+      "enabled": false,
+      "min": {
+        "default": -256,
+        "value": -256
+      },
+      "max": {
+        "default": 1024,
+        "value": 1024
+      }
+    },
     "lodestone:magic_damage": {
       "enabled": false,
       "min": {
@@ -2112,6 +2200,17 @@
         "value": 100
       }
     },
+    "gtbcs_spell_lib:damage_taken": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 10,
+        "value": 10
+      }
+    },
     "duneons:ranged_attack": {
       "enabled": false,
       "min": {
@@ -2288,6 +2387,17 @@
         "value": 100
       }
     },
+    "cataclysm:additional_critical_damage": {
+      "enabled": false,
+      "min": {
+        "default": -512,
+        "value": -512
+      },
+      "max": {
+        "default": 512,
+        "value": 512
+      }
+    },
     "l2damagetracker:crit_rate": {
       "enabled": false,
       "min": {
@@ -2363,6 +2473,17 @@
       "max": {
         "default": 30,
         "value": 1000000
+      }
+    },
+    "cataclysm:eat_speed": {
+      "enabled": false,
+      "min": {
+        "default": -100,
+        "value": -100
+      },
+      "max": {
+        "default": 100,
+        "value": 100
       }
     },
     "legendarysurvivaloverhaul:cooling_temperature": {
@@ -2484,6 +2605,17 @@
       "max": {
         "default": 20,
         "value": 20
+      }
+    },
+    "gtbcs_spell_lib:spell_crit_chance": {
+      "enabled": false,
+      "min": {
+        "default": 1,
+        "value": 1
+      },
+      "max": {
+        "default": 2,
+        "value": 2
       }
     },
     "peakstamina:stamina_action_recovery": {

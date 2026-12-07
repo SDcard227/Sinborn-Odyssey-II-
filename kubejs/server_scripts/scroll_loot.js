@@ -13,7 +13,7 @@
 // ============================================================
 
 var SCROLL_SOURCES = [
-  // -- new magic schools: void / abyssal / technomancy (2026-06-22) --
+  // -- new magic schools: void / abyssal (2026-06-22; technomancy retired 2026-12-05, its mod left the pack) --
   ['void_school', 'minecraft:chests/end_city_treasure', 11],
   ['void_school', 'irons_spellbooks:chests/additional_end_city_loot', 11],
   ['void_school', 'traveloptics:chests/void_cathedral/library_lower_basic', 11],
@@ -23,10 +23,6 @@ var SCROLL_SOURCES = [
   ['abyssal_school', 'minecraft:chests/underwater_ruin_big', 11],
   ['abyssal_school', 'minecraft:chests/underwater_ruin_small', 11],
   ['abyssal_school', 'minecraft:chests/buried_treasure', 11],
-  ['technomancy_school', 'minecraft:chests/stronghold_corridor', 11],
-  ['technomancy_school', 'minecraft:chests/stronghold_library', 11],
-  ['technomancy_school', 'minecraft:chests/abandoned_mineshaft', 11],
-  ['technomancy_school', 'minecraft:chests/jungle_temple', 11],
 
   // -- dimension-parallel discipline scrolls (End/Nether, 2026-06-10) --
 

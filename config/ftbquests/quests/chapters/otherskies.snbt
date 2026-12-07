@@ -5,7 +5,7 @@
 	group: "5A0000000000004D"
 	icon: "minecraft:ender_pearl"
 	id: "0EE3297D342266DB"
-	order_index: 12
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -81,7 +81,7 @@
 				""
 				"&cWithout this scroll the Nether portal will not take you through."
 				"&6Found in:&r blazing fortress loot, chest loot, fd bastion hoglin stable and 4 more &8(15% a chest)"
-				"&bOpens:&r 1033 entries and 6 whole bodies of work"
+				"&bOpens:&r 1034 entries and 6 whole bodies of work"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -228,11 +228,17 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r dwemer ruin common, dwemer ruin rare, dwemer tower &8(16% a chest)"
-				"&bOpens:&r 16 entries"
+				"&bOpens:&r 18 entries"
 				"&dNeeds:&r Kinetic Engineering"
 				"&aPedestal:&r Tier II, about 12 minutes"
 			]
-			icon: "vc_gliders:paraglider_wood"
+			icon: {
+				Count: 1
+				id: "vc_gliders:paraglider_wood"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "183EB72229540FCF"
 			optional: true
 			rewards: [{

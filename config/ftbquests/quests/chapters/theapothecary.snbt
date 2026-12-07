@@ -5,7 +5,7 @@
 	group: "5A0000000000003C"
 	icon: "minecraft:brewing_stand"
 	id: "5D2BA4D9256314AE"
-	order_index: 8
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -426,7 +426,13 @@
 				}
 				{
 					id: "5B782A28DBDABFD0"
-					item: "herbalbrews:jug"
+					item: {
+						Count: 1
+						id: "herbalbrews:jug"
+						tag: {
+							Damage: 0
+						}
+					}
 					title: "Jug"
 					type: "item"
 				}

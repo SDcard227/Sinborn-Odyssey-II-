@@ -5,7 +5,7 @@
 	group: "5A0000000000002B"
 	icon: "minecraft:sweet_berries"
 	id: "32B4FD7DEA1E3048"
-	order_index: 2
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -176,7 +176,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r aqua mage basic storage, aqua mage treasure storage, burnt chest and 14 more &8(17% a chest)"
-				"&bOpens:&r 23 entries"
+				"&bOpens:&r 24 entries"
 				"&dNeeds:&r one of The Codex of Kept Creatures, The Menagerie of the Wild"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -327,7 +327,13 @@
 				"&dNeeds:&r On Sniffers, Frogs, and Mangroves; one of The Agronomist Path, The Iron Arsenal: Ranged, The Codex of Kukulkan, On Sniffers, Frogs, and Mangroves"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
-			icon: "luminousworld:butterfly_net"
+			icon: {
+				Count: 1
+				id: "luminousworld:butterfly_net"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "56ADACF58FF2D090"
 			optional: true
 			rewards: [{

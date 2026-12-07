@@ -401,7 +401,16 @@ ServerEvents.genericLootTables(function(event) {
 
     // Build the written_book NBT
     // Page text needs to be a JSON text component string inside the pages list
-    var nbtTag = '{title:"' + title.replace(/"/g, '\\"') + '",'
+    // Minecraft will not open a written book whose title is over 32 characters.
+    // A long title is cut for the book tag and shown in full as the item name.
+    var bookTitle = title.length > 32 ? title.substring(0, 32).trim() : title
+    var nameTag = ''
+    if (title.length > 32) {
+      var nameJson = JSON.stringify({ text: title, italic: false })
+      nameJson = nameJson.split('\\').join('\\\\').split("'").join("\\'")
+      nameTag = 'display:{Name:\'' + nameJson + '\'},'
+    }
+    var nbtTag = '{title:"' + bookTitle.replace(/"/g, '\\"') + '",' + nameTag
                + 'author:"' + author.replace(/"/g, '\\"') + '",'
                + 'pages:[\'{"text":"' + pageText.replace(/"/g, '\\"').replace(/'/g, "\\'").replace(/\n/g, '\\n') + '"}\'],'
                + 'resolved:1b,'

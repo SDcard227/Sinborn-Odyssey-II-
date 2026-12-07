@@ -6,6 +6,30 @@ tags: [sinborn-dev]
 
 > Format: see [[Changelog Template]]. Newest at top.
 
+## v2.0.0-beta.5.10 , Turned Pages (December 2026)
+
+> A small fix update one day after New Winds. No mods added or removed. SIN.SMP already runs these fixes.
+
+
+### 📖 Books you can read again
+- **The Scattered Archive opens.** All 62 lore folios showed "Invalid book tag", because their titles were too long for a Minecraft book. Folios you find from now on open normally. Ones you already hold stay broken, so pick up a fresh copy.
+- **The Citadel's twelve tomes have their words back.**
+- The lore hint book "The Compass That Would Not Choose" opens again.
+
+### 🧭 Scrolls sorted right
+- **Barks and leaf piles follow their tree.** A leaf pile needs the same scroll as its leaves, a bark the same as its log. Nether and End barks also need their realm.
+- **Dungeon's Delight sculk food is consistent.** Ancient Eggs, Sculk Polyps and everything cooked from them need On Sculk Sickness: the whole Sculk Tart, Monster Cake, Terrine Loaf, Chicken Jockey Sandwich and Cleaved Ancient Egg.
+- Spider Bubble Tea, the Stained Cleaver and the Stained Knife need On Infernal Passage, like the Nether materials in them.
+- Quest book "Opens" lines updated for the 11 scrolls that changed.
+
+### 🔨 Small things
+- **51 Luminous decorations can be crafted.** Log stacks, candle stands, fire pits and the decorative swords, pickaxes and potion pots now take one piece of string.
+- **Lighter loads.** A research scroll weighs half a pound, not ten. A Totem of Undying weighs one. 177 weapon and armour weights for Ice and Fire, Cataclysm and Celestisynth gear are back in force.
+- **MCA auto scan is on by default**, so villages pick up their buildings as you move through them.
+- Dungeon's Delight foods show their rarity as "Dungeon".
+
+**Updating:** CurseForge app → Sinborn Odyssey 2 → v2.0.0-beta.5.10. Works on your 5.9 worlds.
+
 ## v2.0.0-beta.5.9 , New Winds (December 2026)
 
 > The biggest update since Two Keys. The wind is real now, you can craft and cook with your own hands, the magic mods made a big jump, and boss drops are plain materials again. 9 mods in, 5 out, 60 updated. The server starts a fresh world with this one.

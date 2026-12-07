@@ -514,9 +514,19 @@ var FOLIOS = [
 ]
 
 // ---- build a written_book for a folio ----------------------
+// Minecraft refuses to open a written book whose title is longer than
+// 32 characters ("* Invalid book tag *"). Every folio title is longer,
+// so the book carries a short title and shows the full one as its name.
+function folioShortTitle(full) {
+  var s = String(full).split(':')[0]
+  if (s.length > 32) s = s.replace(' \u2014 Folio ', ' ')
+  if (s.length > 32) s = s.substring(0, 32)
+  return s.trim()
+}
 function buildFolio(f) {
   return Item.of('minecraft:written_book').withNBT({
-    title: f.title,
+    title: folioShortTitle(f.title),
+    display: { Name: JSON.stringify({ text: String(f.title), italic: false }) },
     author: f.author,
     generation: 1,
     pages: f.pages,

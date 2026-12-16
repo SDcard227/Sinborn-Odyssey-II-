@@ -1,2865 +1,1329 @@
 {
-  "replace": false,
-  "values": [
-    {
-      "id": "alexsdelight:cooked_centipede_leg",
-      "required": false
-    },
-    {
-      "id": "alexsdelight:raw_bison",
-      "required": false
-    },
-    {
-      "id": "alexsdelight:raw_bunfungus",
-      "required": false
-    },
-    {
-      "id": "alexsmobs:emu_egg",
-      "required": false
-    },
-    {
-      "id": "alexsmobs:kangaroo_meat",
-      "required": false
-    },
-    {
-      "id": "alexsmobs:maggot",
-      "required": false
-    },
-    {
-      "id": "alexsmobs:moose_ribs",
-      "required": false
-    },
-    {
-      "id": "animalium:bear_meat",
-      "required": false
-    },
-    {
-      "id": "animalium:rat_meat",
-      "required": false
-    },
-    {
-      "id": "aoa3:eye_bulb",
-      "required": false
-    },
-    {
-      "id": "aoa3:fiery_chops",
-      "required": false
-    },
-    {
-      "id": "aoa3:halycon_milk",
-      "required": false
-    },
-    {
-      "id": "aoa3:raw_charger_shank",
-      "required": false
-    },
-    {
-      "id": "aoa3:raw_chimera_chop",
-      "required": false
-    },
-    {
-      "id": "aoa3:raw_furlion_chop",
-      "required": false
-    },
-    {
-      "id": "aoa3:raw_halycon_beef",
-      "required": false
-    },
-    {
-      "id": "aquaculture:frog_legs_raw",
-      "required": false
-    },
-    {
-      "id": "aquaculture:turtle_soup",
-      "required": false
-    },
-    {
-      "id": "artifacts:everlasting_beef",
-      "required": false
-    },
-    {
-      "id": "atum:camel",
-      "required": false
-    },
-    {
-      "id": "atum:crunchy_golden_scarab",
-      "required": false
-    },
-    {
-      "id": "atum:crunchy_scarab",
-      "required": false
-    },
-    {
-      "id": "atum:quail",
-      "required": false
-    },
-    {
-      "id": "autumnity:cooked_turkey",
-      "required": false
-    },
-    {
-      "id": "autumnity:turkey",
-      "required": false
-    },
-    {
-      "id": "autumnity:turkey_egg",
-      "required": false
-    },
-    {
-      "id": "beachparty:cooked_mussel_meat",
-      "required": false
-    },
-    {
-      "id": "beachparty:raw_mussel_meat",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:blubber",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:goatcheese",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:goatmilk",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:golden_goose_egg",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:goose_egg",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:pheasant_egg",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:pheasantraw",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:turkey_cooked",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:turkey_egg",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:turkey_leg_raw",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:turkey_raw",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:venisonraw",
-      "required": false
-    },
-    {
-      "id": "betterdefaultbiomes:duck",
-      "required": false
-    },
-    {
-      "id": "betterdefaultbiomes:duck_egg",
-      "required": false
-    },
-    {
-      "id": "betterdefaultbiomes:frog_leg",
-      "required": false
-    },
-    {
-      "id": "betterdefaultbiomes:frozen_flesh",
-      "required": false
-    },
-    {
-      "id": "blue_skies:carabeef",
-      "required": false
-    },
-    {
-      "id": "blue_skies:fiery_beans",
-      "required": false
-    },
-    {
-      "id": "blue_skies:monitor_tail",
-      "required": false
-    },
-    {
-      "id": "blue_skies:solnut",
-      "required": false
-    },
-    {
-      "id": "blue_skies:venison",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:beefribs",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:beeftenderloin",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:ham",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:legcow",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:porkloin",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:porkribs",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:sheeploin",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:sheeprack",
-      "required": false
-    },
-    {
-      "id": "butchersdelight:sheepshank",
-      "required": false
-    },
-    {
-      "id": "charcoal_pit:cheese",
-      "required": false
-    },
-    {
-      "id": "charcoal_pit:chestnut",
-      "required": false
-    },
-    {
-      "id": "charcoal_pit:turtle_raw",
-      "required": false
-    },
-    {
-      "id": "comfortable_nether:baleen_filter",
-      "required": false
-    },
-    {
-      "id": "comfortable_nether:popped_pummeler_remnant",
-      "required": false
-    },
-    {
-      "id": "comfortable_nether:remnant_stew",
-      "required": false
-    },
-    {
-      "id": "comfortable_nether:strider_milk",
-      "required": false
-    },
-    {
-      "id": "comfortable_nether:weeping_abscess",
-      "required": false
-    },
-    {
-      "id": "compatdelight:arcane_dragon_soup",
-      "required": false
-    },
-    {
-      "id": "compatdelight:arcane_dragonskin_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:arcane_essence_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ars_burger",
-      "required": false
-    },
-    {
-      "id": "compatdelight:aura_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:awful_chast",
-      "required": false
-    },
-    {
-      "id": "compatdelight:azulfo_sandwich",
-      "required": false
-    },
-    {
-      "id": "compatdelight:bat_tentacle_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:bat_tentacle_stick",
-      "required": false
-    },
-    {
-      "id": "compatdelight:blue_cheese_sauce",
-      "required": false
-    },
-    {
-      "id": "compatdelight:blue_cheese_slice",
-      "required": false
-    },
-    {
-      "id": "compatdelight:bogshroom_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:bone_dust",
-      "required": false
-    },
-    {
-      "id": "compatdelight:bone_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:bramble_and_spider_egg",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cheese_bar",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cheese_cube",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cheese_sauce",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cinder_dragonskin_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_arcane_dragon_egg",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_awful_chast",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_card",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_crab_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_creaking",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_dragon_egg",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_ender_wisp_pollen",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_glow_spruit",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_grottol_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_heart_of_the_deep",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_hound",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_ice_cube",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_martian_raptor_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_mutant_creeper_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_mutant_enderman_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_mutant_skeleton_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_mutant_snow_golem_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_naga_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_nether_wisp_pollen",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_penguin",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_piglin_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_propulk",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_rascal_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_rat_stick",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_sand_shapper",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_scorpion",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_sculk_leech",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_sculk_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_spider_egg",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_spider_pig_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_stalker_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_umvuthana",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_warden_tendril",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_warped_enderman",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_wex_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_wilden_guardian_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_wilden_stalker_maet",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_wisp_pollen",
-      "required": false
-    },
-    {
-      "id": "compatdelight:corpse_eater_bone",
-      "required": false
-    },
-    {
-      "id": "compatdelight:corruption_roll",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_card",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_butterfly",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_caterpillar",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_duck",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_grottol_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_ice_cube",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_lizard",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_martian_raptor",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_naga_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_sand_shapper",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_sculk_leech",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_sculk_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_stalker_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_suavis",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_umvuthana",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_venison",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_wilden_guardian_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_wilden_stalker_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_duck",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_frostmaw_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_grottol_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_ice_cube",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_lizard_tail",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_naga_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_raw_martian_raptor",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_sand_shapper",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_sculk_leech",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_sculk_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_stag_flank",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_stalker_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_suavis",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_umvuthana",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_venison",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_wilden_guardian_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_wilden_stalker_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dewshroom_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:draconium_dragon_heart_glazed",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dragon_breath_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dragon_chaos_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dragon_egg_soup",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dragon_heart_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dried_tentacle",
-      "required": false
-    },
-    {
-      "id": "compatdelight:duck_soup",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dull_dust_sauce",
-      "required": false
-    },
-    {
-      "id": "compatdelight:dull_dust_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ectoplasm_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:end_ham",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ender_dragon_and_ender_egg",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ender_dragon_blood",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ender_dragon_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ender_dragon_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ender_dust_sauce",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ender_wisp_pollen",
-      "required": false
-    },
-    {
-      "id": "compatdelight:energy_salad",
-      "required": false
-    },
-    {
-      "id": "compatdelight:flesh",
-      "required": false
-    },
-    {
-      "id": "compatdelight:flesh_werewolf_sandwich",
-      "required": false
-    },
-    {
-      "id": "compatdelight:flesh_werewolf_stick",
-      "required": false
-    },
-    {
-      "id": "compatdelight:frog_leg_stick",
-      "required": false
-    },
-    {
-      "id": "compatdelight:frostmaw_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:gem_dust_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:glare_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:glazed_obsidian_heart",
-      "required": false
-    },
-    {
-      "id": "compatdelight:glazed_rings_raptor",
-      "required": false
-    },
-    {
-      "id": "compatdelight:glazed_warden_tendril",
-      "required": false
-    },
-    {
-      "id": "compatdelight:glow_berries_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:glow_spruit",
-      "required": false
-    },
-    {
-      "id": "compatdelight:grilled_hoglin",
-      "required": false
-    },
-    {
-      "id": "compatdelight:grilled_monitor_tail",
-      "required": false
-    },
-    {
-      "id": "compatdelight:grilled_mutant_enderman",
-      "required": false
-    },
-    {
-      "id": "compatdelight:grilled_scorpion",
-      "required": false
-    },
-    {
-      "id": "compatdelight:grottol_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:heart_pie",
-      "required": false
-    },
-    {
-      "id": "compatdelight:hoglin_sandwich",
-      "required": false
-    },
-    {
-      "id": "compatdelight:honey_glazed_monster_flesh",
-      "required": false
-    },
-    {
-      "id": "compatdelight:hot_fuel_bucket",
-      "required": false
-    },
-    {
-      "id": "compatdelight:hound",
-      "required": false
-    },
-    {
-      "id": "compatdelight:ice_cube",
-      "required": false
-    },
-    {
-      "id": "compatdelight:improved_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:infused_pumpkin",
-      "required": false
-    },
-    {
-      "id": "compatdelight:jem_glazed_arcane_dragon_egg",
-      "required": false
-    },
-    {
-      "id": "compatdelight:living_flesh_slice",
-      "required": false
-    },
-    {
-      "id": "compatdelight:magic_dog_food",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mana_flesh",
-      "required": false
-    },
-    {
-      "id": "compatdelight:marinated_naga_heart",
-      "required": false
-    },
-    {
-      "id": "compatdelight:marinated_nagi_tail",
-      "required": false
-    },
-    {
-      "id": "compatdelight:marlin_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:marlin_stick",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mending_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mix_astra",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mix_essence_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:monster_flesh_hamburger",
-      "required": false
-    },
-    {
-      "id": "compatdelight:monster_flesh_sandwich",
-      "required": false
-    },
-    {
-      "id": "compatdelight:monster_flesh_wrap",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mutant_creeper_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mutant_dog_food",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mutant_enderman_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mutant_rotten_flesh",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mutant_skeleton_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:mutant_snow_golem_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:naga_heart",
-      "required": false
-    },
-    {
-      "id": "compatdelight:naga_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:naga_soup",
-      "required": false
-    },
-    {
-      "id": "compatdelight:nagi_tail",
-      "required": false
-    },
-    {
-      "id": "compatdelight:nether_cheese_slice",
-      "required": false
-    },
-    {
-      "id": "compatdelight:nether_cheese_toast",
-      "required": false
-    },
-    {
-      "id": "compatdelight:nether_wisp_pollen",
-      "required": false
-    },
-    {
-      "id": "compatdelight:pasta_with_bone",
-      "required": false
-    },
-    {
-      "id": "compatdelight:pasta_with_heart",
-      "required": false
-    },
-    {
-      "id": "compatdelight:penguin",
-      "required": false
-    },
-    {
-      "id": "compatdelight:piglin_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:processor_binding_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:processor_salad",
-      "required": false
-    },
-    {
-      "id": "compatdelight:processor_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:propulk",
-      "required": false
-    },
-    {
-      "id": "compatdelight:purifying_soap_sauce",
-      "required": false
-    },
-    {
-      "id": "compatdelight:radioactive_roll",
-      "required": false
-    },
-    {
-      "id": "compatdelight:rascal_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:raw_martian_raptor_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:roast_mutant_snow_golem",
-      "required": false
-    },
-    {
-      "id": "compatdelight:roast_venison",
-      "required": false
-    },
-    {
-      "id": "compatdelight:runic_jam_glazed_living_flesh",
-      "required": false
-    },
-    {
-      "id": "compatdelight:sand_shapper",
-      "required": false
-    },
-    {
-      "id": "compatdelight:scorpion",
-      "required": false
-    },
-    {
-      "id": "compatdelight:sculk_dog_food",
-      "required": false
-    },
-    {
-      "id": "compatdelight:sculk_leech",
-      "required": false
-    },
-    {
-      "id": "compatdelight:sculk_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:sculk_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:silicon_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:small_pizza",
-      "required": false
-    },
-    {
-      "id": "compatdelight:soul_custard",
-      "required": false
-    },
-    {
-      "id": "compatdelight:soul_jem",
-      "required": false
-    },
-    {
-      "id": "compatdelight:soul_star_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:spider_noodle_soup",
-      "required": false
-    },
-    {
-      "id": "compatdelight:spider_pig_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:squished_bounceling_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:stalker_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:stalker_roll",
-      "required": false
-    },
-    {
-      "id": "compatdelight:stalker_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:star_lily_salad",
-      "required": false
-    },
-    {
-      "id": "compatdelight:suavis_and_stinger_egg",
-      "required": false
-    },
-    {
-      "id": "compatdelight:tentacle_and_arcane_eggs",
-      "required": false
-    },
-    {
-      "id": "compatdelight:tentacle_of_hamburger",
-      "required": false
-    },
-    {
-      "id": "compatdelight:tentacle_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:tuff_golem_heart",
-      "required": false
-    },
-    {
-      "id": "compatdelight:umvuthana",
-      "required": false
-    },
-    {
-      "id": "compatdelight:void_bone",
-      "required": false
-    },
-    {
-      "id": "compatdelight:void_dog_food",
-      "required": false
-    },
-    {
-      "id": "compatdelight:void_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:warden_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:warden_pasta_with_rare_material",
-      "required": false
-    },
-    {
-      "id": "compatdelight:warden_roll",
-      "required": false
-    },
-    {
-      "id": "compatdelight:warden_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:warped_aura_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:warped_enderman",
-      "required": false
-    },
-    {
-      "id": "compatdelight:weeping_vines_with_meatballs",
-      "required": false
-    },
-    {
-      "id": "compatdelight:wilden_chimera_heart",
-      "required": false
-    },
-    {
-      "id": "compatdelight:wilden_guardian_steak",
-      "required": false
-    },
-    {
-      "id": "compatdelight:wilden_stalker_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:wildfire_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:wither_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:wither_meat_stick",
-      "required": false
-    },
-    {
-      "id": "compatdelight:wraither_flesh",
-      "required": false
-    },
-    {
-      "id": "compatdelight:yellow_dock_stew",
-      "required": false
-    },
-    {
-      "id": "crockpot:bacon_eggs",
-      "required": false
-    },
-    {
-      "id": "crockpot:bone_soup",
-      "required": false
-    },
-    {
-      "id": "crockpot:bone_stew",
-      "required": false
-    },
-    {
-      "id": "crockpot:california_roll",
-      "required": false
-    },
-    {
-      "id": "crockpot:ceviche",
-      "required": false
-    },
-    {
-      "id": "crockpot:frog_legs",
-      "required": false
-    },
-    {
-      "id": "crockpot:froggle_bunwich",
-      "required": false
-    },
-    {
-      "id": "crockpot:honey_ham",
-      "required": false
-    },
-    {
-      "id": "crockpot:honey_nuggets",
-      "required": false
-    },
-    {
-      "id": "crockpot:hot_chili",
-      "required": false
-    },
-    {
-      "id": "crockpot:kabobs",
-      "required": false
-    },
-    {
-      "id": "crockpot:meat_balls",
-      "required": false
-    },
-    {
-      "id": "crockpot:monster_lasagna",
-      "required": false
-    },
-    {
-      "id": "crockpot:monster_tartare",
-      "required": false
-    },
-    {
-      "id": "crockpot:moqueca",
-      "required": false
-    },
-    {
-      "id": "crockpot:pepper_popper",
-      "required": false
-    },
-    {
-      "id": "crockpot:perogies",
-      "required": false
-    },
-    {
-      "id": "crockpot:surf_n_turf",
-      "required": false
-    },
-    {
-      "id": "crockpot:tropical_bouillabaisse",
-      "required": false
-    },
-    {
-      "id": "crockpot:turkey_dinner",
-      "required": false
-    },
-    {
-      "id": "croptopia:almond",
-      "required": false
-    },
-    {
-      "id": "croptopia:beef_jerky",
-      "required": false
-    },
-    {
-      "id": "croptopia:blackbean",
-      "required": false
-    },
-    {
-      "id": "croptopia:cashew",
-      "required": false
-    },
-    {
-      "id": "croptopia:cheese_cake",
-      "required": false
-    },
-    {
-      "id": "croptopia:milk_bottle",
-      "required": false
-    },
-    {
-      "id": "croptopia:peanut",
-      "required": false
-    },
-    {
-      "id": "croptopia:pecan",
-      "required": false
-    },
-    {
-      "id": "croptopia:pork_jerky",
-      "required": false
-    },
-    {
-      "id": "croptopia:soybean",
-      "required": false
-    },
-    {
-      "id": "croptopia:walnut",
-      "required": false
-    },
-    {
-      "id": "delightful:acorn",
-      "required": false
-    },
-    {
-      "id": "delightful:animal_fat",
-      "required": false
-    },
-    {
-      "id": "delightful:honey_glazed_walnut",
-      "required": false
-    },
-    {
-      "id": "delightful:raw_goat",
-      "required": false
-    },
-    {
-      "id": "delightful:venison_chops",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:piglin_porkchop",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_bat",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_bear",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_bee",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_cat",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_dolphin",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_fox",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_horse",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_iron_golem",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_llama",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_monster_meat",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_parrot",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_red_meat",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_strider",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_turtle",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_villager",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_white_meat",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_wolf",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:villager_nose",
-      "required": false
-    },
-    {
-      "id": "ecologics:walnut",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:aphid",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:camelspider",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:caphid",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:centipede",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:cricket",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:dungbeetle",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:fireant",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:grasshopper",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:jumilbug",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:locust",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:scarab",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:scorpion",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:slug",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:sowbug",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:termite",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:witchettygrub",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:woodtermite",
-      "required": false
-    },
-    {
-      "id": "endersdelight:mite_crust",
-      "required": false
-    },
-    {
-      "id": "endersdelight:shulker_mollusk",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_blue_tang",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_coral_goby",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_crescent_tail_bigeye",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_moorish_idol",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_sailfin_tang",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_starcks_demoiselle",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_yellow_tang",
-      "required": false
-    },
-    {
-      "id": "environmental:duck",
-      "required": false
-    },
-    {
-      "id": "environmental:duck_egg",
-      "required": false
-    },
-    {
-      "id": "environmental:venison",
-      "required": false
-    },
-    {
-      "id": "evilcraft:flesh_humanoid",
-      "required": false
-    },
-    {
-      "id": "evilcraft:flesh_werewolf",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:bluejay_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:booby_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:budgerigar_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:cardinal_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:cassowary_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:cockatoo_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:crane_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:duck_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:flamingo_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:gouldianfinch_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:gull_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:heron_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:hummingbird_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:kiwi_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:kookaburra_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:lyrebird_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:macaw_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:magpie_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:ostrich_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:owl_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:peafowl_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:pelican_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:penguin_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:pigeon_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:raw_birdmeat",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:roadrunner_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:robin_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:swan_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:toucan_egg",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:woodpecker_egg",
-      "required": false
-    },
-    {
-      "id": "farm_and_charm:bacon",
-      "required": false
-    },
-    {
-      "id": "farm_and_charm:chicken_parts",
-      "required": false
-    },
-    {
-      "id": "farm_and_charm:lamb_ham",
-      "required": false
-    },
-    {
-      "id": "farm_and_charm:minced_beef",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:cabbage_rolls",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:fried_egg",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:ham",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:honey_glazed_ham",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:roast_chicken",
-      "required": false
-    },
-    {
-      "id": "farmersdelight:shepherds_pie",
-      "required": false
-    },
-    {
-      "id": "fins:blu_wee",
-      "required": false
-    },
-    {
-      "id": "fins:bugmeat",
-      "required": false
-    },
-    {
-      "id": "fins:cooked_bull_crab_claw",
-      "required": false
-    },
-    {
-      "id": "fins:flatback_sucker",
-      "required": false
-    },
-    {
-      "id": "fins:golden_river_ray_wing_fillet",
-      "required": false
-    },
-    {
-      "id": "fins:high_finned_blue",
-      "required": false
-    },
-    {
-      "id": "fins:papa_wee",
-      "required": false
-    },
-    {
-      "id": "fins:pea_wee",
-      "required": false
-    },
-    {
-      "id": "fins:raw_golden_river_ray_wing",
-      "required": false
-    },
-    {
-      "id": "fins:swamp_mucker",
-      "required": false
-    },
-    {
-      "id": "fins:vibra_wee",
-      "required": false
-    },
-    {
-      "id": "fins:wee_wee",
-      "required": false
-    },
-    {
-      "id": "fins:wherble_fin",
-      "required": false
-    },
-    {
-      "id": "fluffy_farmer:cold_cuts",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:bat_wing",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:horse_meat",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:llama_meat",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:ocelot_meat",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:parrot_meat",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:polar_bear_meat",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:wolf_meat",
-      "required": false
-    },
-    {
-      "id": "forbidden_arcanus:bat_wing",
-      "required": false
-    },
-    {
-      "id": "forbidden_arcanus:edelwood_suspicious_stew_bucket",
-      "required": false
-    },
-    {
-      "id": "forbidden_arcanus:tentacle",
-      "required": false
-    },
-    {
-      "id": "fruitsdelight:fig_chicken_stew",
-      "required": false
-    },
-    {
-      "id": "fruitsdelight:lychee_chicken",
-      "required": false
-    },
-    {
-      "id": "fruitsdelight:orange_chicken",
-      "required": false
-    },
-    {
-      "id": "fruitsdelight:orange_marinated_pork",
-      "required": false
-    },
-    {
-      "id": "fruitsdelight:pineapple_marinated_pork",
-      "required": false
-    },
-    {
-      "id": "gaiadimension:large_tentacle",
-      "required": false
-    },
-    {
-      "id": "gaiadimension:luggeroth_chop",
-      "required": false
-    },
-    {
-      "id": "gaiadimension:lurmorus_meat",
-      "required": false
-    },
-    {
-      "id": "gaiadimension:small_tentacle",
-      "required": false
-    },
-    {
-      "id": "glowbats:glow_bat_wing",
-      "required": false
-    },
-    {
-      "id": "goat_meat_mod:rawchevon",
-      "required": false
-    },
-    {
-      "id": "greekfantasy:gorgon_blood",
-      "required": false
-    },
-    {
-      "id": "iceandfire:cannoli",
-      "required": false
-    },
-    {
-      "id": "iceandfire:deathworm_egg",
-      "required": false
-    },
-    {
-      "id": "iceandfire:deathworm_egg_giant",
-      "required": false
-    },
-    {
-      "id": "iceandfire:fire_dragon_flesh",
-      "required": false
-    },
-    {
-      "id": "iceandfire:hippogryph_egg",
-      "required": false
-    },
-    {
-      "id": "iceandfire:ice_dragon_flesh",
-      "required": false
-    },
-    {
-      "id": "iceandfire:lightning_dragon_flesh",
-      "required": false
-    },
-    {
-      "id": "iceandfire:myrmex_desert_egg",
-      "required": false
-    },
-    {
-      "id": "iceandfire:myrmex_jungle_egg",
-      "required": false
-    },
-    {
-      "id": "immersivecooking:raw_spider_shank",
-      "required": false
-    },
-    {
-      "id": "infernalexp:blindsight_tongue",
-      "required": false
-    },
-    {
-      "id": "infernalexp:raw_hogchop",
-      "required": false
-    },
-    {
-      "id": "krayscandles:soybean",
-      "required": false
-    },
-    {
-      "id": "largemeals:omurice",
-      "required": false
-    },
-    {
-      "id": "minecolonies:raw_pumpkin_pie",
-      "required": false
-    },
-    {
-      "id": "minecraft:beef",
-      "required": false
-    },
-    {
-      "id": "minecraft:bone",
-      "required": false
-    },
-    {
-      "id": "minecraft:chicken",
-      "required": false
-    },
-    {
-      "id": "minecraft:egg",
-      "required": false
-    },
-    {
-      "id": "minecraft:fermented_spider_eye",
-      "required": false
-    },
-    {
-      "id": "minecraft:ink_sac",
-      "required": false
-    },
-    {
-      "id": "minecraft:milk_bucket",
-      "required": false
-    },
-    {
-      "id": "minecraft:mutton",
-      "required": false
-    },
-    {
-      "id": "minecraft:porkchop",
-      "required": false
-    },
-    {
-      "id": "minecraft:rabbit",
-      "required": false
-    },
-    {
-      "id": "minecraft:rotten_flesh",
-      "required": false
-    },
-    {
-      "id": "minecraft:spider_eye",
-      "required": false
-    },
-    {
-      "id": "minecraft:suspicious_stew",
-      "required": false
-    },
-    {
-      "id": "minecraft:turtle_egg",
-      "required": false
-    },
-    {
-      "id": "mowziesmobs:glowing_jelly",
-      "required": false
-    },
-    {
-      "id": "mysticalworld:venison",
-      "required": false
-    },
-    {
-      "id": "neapolitan:adzuki_beans",
-      "required": false
-    },
-    {
-      "id": "nefdecomod:meal_01",
-      "required": false
-    },
-    {
-      "id": "nefdecomod:meal_02",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:hoglin_ear",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:hoglin_loin",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:propelpearl",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:roast_hoglin",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:roast_hoglin_ham",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:roast_hoglin_snout",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:strider_slice",
-      "required": false
-    },
-    {
-      "id": "nethers_delight:stuffed_hoglin_item",
-      "required": false
-    },
-    {
-      "id": "nourished_nether:raw_hoglin_meat",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:baked_tentacle_on_a_stick",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:bowl_of_guardian_soup",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:braised_sea_pickle",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:cabbage_wrapped_elder_guardian",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:cooked_elder_guardian_slice",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:cooked_guardian_tail",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:cut_tentacles",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:elder_guardian_roll",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:elder_guardian_slab",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:elder_guardian_slice",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:fugu_roll",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:fugu_slice",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:guardian_tail",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:tentacle_on_a_stick",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:tentacles",
-      "required": false
-    },
-    {
-      "id": "oddwatermobs:raw_coelacanth",
-      "required": false
-    },
-    {
-      "id": "oddwatermobs:raw_ghost_shark",
-      "required": false
-    },
-    {
-      "id": "oddwatermobs:raw_isopod",
-      "required": false
-    },
-    {
-      "id": "oddwatermobs:raw_mudskipper",
-      "required": false
-    },
-    {
-      "id": "outer_end:stalker_meat",
-      "required": false
-    },
-    {
-      "id": "pamhc2crops:beanitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2crops:peanutitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2crops:soybeanitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2crops:waterchestnutitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodcore:freshmilkitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodcore:sunflowerseedsitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:bangersandmashitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:bolognaitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:bulgogiitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:cevicheitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:cornedbeefitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:eggsbenedictitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:gourmetmuttonpattyitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:honeyglazedhamitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:misopasteitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:padthaiitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:paneeritem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:pinkelitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:rawtofaconitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:refriedbeansitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:schnitzelitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:seedsoupitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:soymilkitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:springrollitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:almonditem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:candlenutitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:cashewitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:chestnutitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:hazelnutitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:pecanitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:pinenutitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:pistachioitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2trees:walnutitem",
-      "required": false
-    },
-    {
-      "id": "pandoras_creatures:bufflon_beef",
-      "required": false
-    },
-    {
-      "id": "pandoras_creatures:seahorse",
-      "required": false
-    },
-    {
-      "id": "quark:frog_leg",
-      "required": false
-    },
-    {
-      "id": "ramadandelight:chickpea",
-      "required": false
-    },
-    {
-      "id": "rankine:aged_cheese",
-      "required": false
-    },
-    {
-      "id": "rankine:black_walnut",
-      "required": false
-    },
-    {
-      "id": "rankine:cheese",
-      "required": false
-    },
-    {
-      "id": "rankine:unaged_cheese",
-      "required": false
-    },
-    {
-      "id": "rats:blue_cheese",
-      "required": false
-    },
-    {
-      "id": "rats:contaminated_food",
-      "required": false
-    },
-    {
-      "id": "rats:nether_cheese",
-      "required": false
-    },
-    {
-      "id": "rats:plague_leech",
-      "required": false
-    },
-    {
-      "id": "rats:raw_rat",
-      "required": false
-    },
-    {
-      "id": "rats:string_cheese",
-      "required": false
-    },
-    {
-      "id": "silents_mechanisms:beef_jerky",
-      "required": false
-    },
-    {
-      "id": "silents_mechanisms:chicken_jerky",
-      "required": false
-    },
-    {
-      "id": "silents_mechanisms:mutton_jerky",
-      "required": false
-    },
-    {
-      "id": "silents_mechanisms:pork_jerky",
-      "required": false
-    },
-    {
-      "id": "silents_mechanisms:rabbit_jerky",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:baked_warden_ear_on_a_stick",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:cut_warden_ear",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:heartburger",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:minced_warden_heart",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:sculk_barbecue_stick",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:sculk_sensor_sprinkles",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:sculk_sensor_tendril",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:sculk_sensor_tendril_roll",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:sculk_sensor_tendril_roll_slice",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:sculk_soup",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:warden_ear",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:warden_ear_fried_rice",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:warden_ear_on_a_stick",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:warden_heart",
-      "required": false
-    },
-    {
-      "id": "silentsdelight:warden_heart_patty",
-      "required": false
-    },
-    {
-      "id": "simplefarming:cheese_block",
-      "required": false
-    },
-    {
-      "id": "simplefarming:cheese_slice",
-      "required": false
-    },
-    {
-      "id": "simplefarming:peanut",
-      "required": false
-    },
-    {
-      "id": "simplefarming:raw_bacon",
-      "required": false
-    },
-    {
-      "id": "simplefarming:raw_chicken_wings",
-      "required": false
-    },
-    {
-      "id": "simplefarming:raw_horse_meat",
-      "required": false
-    },
-    {
-      "id": "simplefarming:soybean",
-      "required": false
-    },
-    {
-      "id": "survivalplus:cheese_cake",
-      "required": false
-    },
-    {
-      "id": "tconstruct:bacon",
-      "required": false
-    },
-    {
-      "id": "tea_kettle:black_latte",
-      "required": false
-    },
-    {
-      "id": "tea_kettle:green_latte",
-      "required": false
-    },
-    {
-      "id": "tea_kettle:oolong_latte",
-      "required": false
-    },
-    {
-      "id": "tea_kettle:white_latte",
-      "required": false
-    },
-    {
-      "id": "terraincognita:hazelnut",
-      "required": false
-    },
-    {
-      "id": "thermal:peanut",
-      "required": false
-    },
-    {
-      "id": "twilightforest:hydra_chop",
-      "required": false
-    },
-    {
-      "id": "twilightforest:meef_stroganoff",
-      "required": false
-    },
-    {
-      "id": "twilightforest:raw_meef",
-      "required": false
-    },
-    {
-      "id": "twilightforest:raw_venison",
-      "required": false
-    },
-    {
-      "id": "undergarden:raw_dweller_meat",
-      "required": false
-    },
-    {
-      "id": "undergarden:raw_gloomper_leg",
-      "required": false
-    },
-    {
-      "id": "uniquecrops:teriyaki",
-      "required": false
-    },
-    {
-      "id": "untitledduckmod:duck_egg",
-      "required": false
-    },
-    {
-      "id": "untitledduckmod:goose_egg",
-      "required": false
-    },
-    {
-      "id": "untitledduckmod:raw_duck",
-      "required": false
-    },
-    {
-      "id": "untitledduckmod:raw_goose",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:acorn_nuts",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:bat_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:bear_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:bear_raw_charred",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:carrot_muffin",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:cave_stew",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:creamsoup_beet",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:creamsoup_cactus",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:creamsoup_carrot",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:creamsoup_mushroom",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:creamsoup_potato",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:creamsoup_pumpkin",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:cyclops_sandwich",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:decker_cheesesteak",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:decker_cuban",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:decker_mutton",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:decker_steak",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:fried_eggwhite",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:guardian_meat_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:hocks_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:horse_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:llama_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:phantom_meat_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:pigtail_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:polar_bear_stew",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:portion_jerky",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:potato_chowder",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:pumpkin_pigtail_stew",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:pumpkin_pigtail_stew_combo",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:ravager_meat_charred",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:ravager_meat_raw",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:sanitized_flesh_steamed",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:teadrink_milky_bushtea",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:teadrink_milky_dandtea",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:wolf_raw",
-      "required": false
-    },
-    {
-      "id": "vintagedelight:century_egg",
-      "required": false
-    },
-    {
-      "id": "vintagedelight:cheese_curds",
-      "required": false
-    },
-    {
-      "id": "vintagedelight:cheese_slice",
-      "required": false
-    },
-    {
-      "id": "vintagedelight:peanut",
-      "required": false
-    },
-    {
-      "id": "wyrmroost:desert_wyrm",
-      "required": false
-    },
-    {
-      "id": "wyrmroost:dragon_egg",
-      "required": false
-    },
-    {
-      "id": "wyrmroost:raw_apex_meat",
-      "required": false
-    },
-    {
-      "id": "wyrmroost:raw_behemoth_meat",
-      "required": false
-    },
-    {
-      "id": "wyrmroost:raw_common_meat",
-      "required": false
-    },
-    {
-      "id": "wyrmroost:raw_lowtier_meat",
-      "required": false
-    },
-    {
-      "id": "xercamod:doner_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:blazing_red_curry",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:california_roll",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:california_roll_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:cold_tofu",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:cumberland_loin",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:egg_futomaki",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:egg_futomaki_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:egg_nigiri",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:grilled_boarchop",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:grilled_boarchop_bits",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:grilled_eel_over_rice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:grilled_venison",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:grilled_venison_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:han_palace",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:imitation_bear_paw",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:imitation_crab",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:kabayaki",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:kaguya_hime",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:lamprey_skewer",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:lions_head",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:longevity_noodles",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:lorelei_nigiri",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:mapo_tofu",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:nattou",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:nattou_gunkan",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:oily_bean_curd",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:otoro",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:otoro_nigiri",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:pastitsio",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:pork_rice_ball",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:potato_soup",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:power_soup",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:rainbow_futomaki",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:rainbow_futomaki_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:rainbow_roll",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:rainbow_roll_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_boarchop",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_boarchop_bits",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_imitation_bear_paw",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_kaguya_hime",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_lamprey",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_lamprey_fillet",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_rice_powder_pork",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_venison",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_venison_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:rice_powder_pork",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:roasted_lamprey",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:roasted_lamprey_fillet",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:shirayuki",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:steamed_crab",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:steamed_egg_in_bamboo",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:stinky_tofu",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tamagoyaki",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tamagoyaki_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tekka_maki",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tekka_maki_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tobiko_gunkan",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tofu",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tofu_burger",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tofu_crab_stew",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:volcano_roll",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:volcano_roll_slice",
-      "required": false
-    }
-  ]
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:cooked_trilocaris_tail",
+   "required": false
+  },
+  {
+   "id": "alexscaves:dinosaur_nugget",
+   "required": false
+  },
+  {
+   "id": "alexscaves:green_soylent",
+   "required": false
+  },
+  {
+   "id": "alexscaves:slam",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:cut_dinosaur_chop_cooked",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:heart_of_iron_humburger",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:meat_stick",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:boiled_emu_egg",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:cooked_kangaroo_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:cooked_moose_ribs",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:kangaroo_burger",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:sopa_de_macaco",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:bowl_of_cold_roasted_froststalker_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:braised_kangaroo_meatballs",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:canned_bear_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:centipede_leg_with_carrot_stick",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cheese",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cheese_fried_emu_leg",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cheese_seal_burger",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_anaconda",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_bear_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_bear_meat_slice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_bison_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_bison_meat_cubes",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_bunfungus_ear",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_bunfungus_leg",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_centipede_leg",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_emu",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_emu_leg",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_froststalker_leg",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_froststalker_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_hummingbird",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_kangaroo_meat_slice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_seagull",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_seal_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_tusklin_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:crispy_cockroach_wing",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:crispy_tarantula_hawk_wing",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:fried_centipede_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:fried_tusklin_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:froststalker_meat_skewers",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:froststalker_meat_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:gravy_kangaroo_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:handtorn_emu_meat_with_rice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:kangaroo_meat_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:moose_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:mushroom_fresh_meat_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:sea_bear_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:slice_of_smoked_tusklin_sausage",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:smoked_tusklin_sausage",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:spores_bunfungus_leg_pasta",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:angled_kebab",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_beef_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_chicken_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_lamb_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_pork_sausage_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_potato_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_rabbit_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_vegetable_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:kebab_sandwich",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:kebab_wrap",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:ham_and_cheese_sandwich",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:jerky",
+   "required": false
+  },
+  {
+   "id": "cavedelight:dino_chop_pasta",
+   "required": false
+  },
+  {
+   "id": "cavedelight:lux_and_ham_sandwich",
+   "required": false
+  },
+  {
+   "id": "cavedelight:plate_of_grotto_leg",
+   "required": false
+  },
+  {
+   "id": "cavedelight:plate_of_roasted_dino_chop",
+   "required": false
+  },
+  {
+   "id": "cavedelight:shish_kebab",
+   "required": false
+  },
+  {
+   "id": "cavedelight:slam_burger",
+   "required": false
+  },
+  {
+   "id": "cavedelight:volcanic_chop",
+   "required": false
+  },
+  {
+   "id": "caves_delight:bacon_stuffed_spelunkie",
+   "required": false
+  },
+  {
+   "id": "caves_delight:cooked_cut_slam",
+   "required": false
+  },
+  {
+   "id": "caves_delight:cooked_sausage",
+   "required": false
+  },
+  {
+   "id": "caves_delight:cooked_tbone_steak",
+   "required": false
+  },
+  {
+   "id": "caves_delight:dino_kebab",
+   "required": false
+  },
+  {
+   "id": "caves_delight:fried_vesper_wing",
+   "required": false
+  },
+  {
+   "id": "caves_delight:gummy_burger",
+   "required": false
+  },
+  {
+   "id": "caves_delight:radioactive_bacon",
+   "required": false
+  },
+  {
+   "id": "caves_delight:slam_burger",
+   "required": false
+  },
+  {
+   "id": "caves_delight:slam_musubi",
+   "required": false
+  },
+  {
+   "id": "caves_delight:slam_sandwich",
+   "required": false
+  },
+  {
+   "id": "caves_delight:slam_wrap",
+   "required": false
+  },
+  {
+   "id": "caves_delight:stuffed_spelunkie",
+   "required": false
+  },
+  {
+   "id": "caves_delight:tbone_steak_risotto",
+   "required": false
+  },
+  {
+   "id": "compatdelight:cooked_grottol_meat",
+   "required": false
+  },
+  {
+   "id": "compatdelight:cooked_naga_meat",
+   "required": false
+  },
+  {
+   "id": "compatdelight:cut_cooked_grottol_meat",
+   "required": false
+  },
+  {
+   "id": "compatdelight:cut_cooked_naga_meat",
+   "required": false
+  },
+  {
+   "id": "compatdelight:cut_frostmaw_steak",
+   "required": false
+  },
+  {
+   "id": "compatdelight:cut_grottol_meat",
+   "required": false
+  },
+  {
+   "id": "compatdelight:cut_naga_meat",
+   "required": false
+  },
+  {
+   "id": "compatdelight:ender_dragon_steak",
+   "required": false
+  },
+  {
+   "id": "compatdelight:frostmaw_steak",
+   "required": false
+  },
+  {
+   "id": "compatdelight:graham_cracker",
+   "required": false
+  },
+  {
+   "id": "compatdelight:hamburger_of_umvuthana",
+   "required": false
+  },
+  {
+   "id": "compatdelight:magic_hamburger",
+   "required": false
+  },
+  {
+   "id": "compatdelight:warden_meat",
+   "required": false
+  },
+  {
+   "id": "compatdelight:weeping_vines_with_meatballs",
+   "required": false
+  },
+  {
+   "id": "compatdelight:wither_meat_stick",
+   "required": false
+  },
+  {
+   "id": "cropcritters:cooked_puffbomb_steak",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:beef_burrito",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:chicken_roll",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:chicken_roll_slice",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:chicken_taco",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:eggplant_burger",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:mutton_sandwich",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:pork_wrap",
+   "required": false
+  },
+  {
+   "id": "delightful:animal_fat",
+   "required": false
+  },
+  {
+   "id": "delightful:cactus_steak",
+   "required": false
+  },
+  {
+   "id": "delightful:cheeseburger",
+   "required": false
+  },
+  {
+   "id": "delightful:chopped_clover",
+   "required": false
+  },
+  {
+   "id": "delightful:cooked_goat",
+   "required": false
+  },
+  {
+   "id": "delightful:cooked_venison_chops",
+   "required": false
+  },
+  {
+   "id": "delightful:deluxe_cheeseburger",
+   "required": false
+  },
+  {
+   "id": "delightful:venison_stew",
+   "required": false
+  },
+  {
+   "id": "delightful:venison_stew_cup",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:barros_luco",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cooked_reptile_meat",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:divine_stew",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:roasted_scorpion_tail",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:bubblegunk",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:chicken_jockey_sandwich",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:fried_bug_chops",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:monster_burger",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:smoked_spider_meat",
+   "required": false
+  },
+  {
+   "id": "endersdelight:chicken_curry",
+   "required": false
+  },
+  {
+   "id": "endersdelight:steak_fries",
+   "required": false
+  },
+  {
+   "id": "ends_delight:dragon_leg_with_sauce",
+   "required": false
+  },
+  {
+   "id": "ends_delight:dragon_meat_stew",
+   "required": false
+  },
+  {
+   "id": "ends_delight:dried_endermite_meat",
+   "required": false
+  },
+  {
+   "id": "ends_delight:ender_sausage",
+   "required": false
+  },
+  {
+   "id": "ends_delight:roasted_dragon_meat",
+   "required": false
+  },
+  {
+   "id": "ends_delight:roasted_dragon_meat_cuts",
+   "required": false
+  },
+  {
+   "id": "ends_delight:roasted_dragon_steak",
+   "required": false
+  },
+  {
+   "id": "ends_delight:smoked_dragon_leg",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:bacon",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:bacon_with_eggs",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:baked_lamb_ham",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:beef_patty_with_vegetables",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:chicken_wrapped_in_bacon",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:lamb_ham",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:minced_beef",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:potato_with_roast_meat",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:ribwort_tea",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:ribwort_tea_cup",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:roasted_chicken",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:sausage_with_oat_patty",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:stuffed_chicken",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:stuffed_rabbit",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:bacon_and_eggs",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:bacon_sandwich",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:beef_patty",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:beef_stew",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:chicken_sandwich",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:chicken_soup",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cooked_bacon",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cooked_chicken_cuts",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cooked_mutton_chops",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:dog_food",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:hamburger",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:mutton_wrap",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:pasta_with_meatballs",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:pasta_with_mutton_chop",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:roast_chicken",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:roasted_mutton_chops",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:smoked_ham",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:steak_and_potatoes",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:cooked_rabbit_leg",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:glazed_porkchop_and_acorn_grits",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:fig_chicken_stew",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lychee_chicken",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:orange_chicken",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:orange_marinated_pork",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pineapple_marinated_pork",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:cooked_sausage",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:goat_cheese_slice",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:goat_milk_bottle",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:jerky",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:meat_pizza_slice",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:skewered_sausage",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:cooked_hogham_slice",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:hogham_stew",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:nether_dog_food",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:nether_hamburger",
+   "required": false
+  },
+  {
+   "id": "jadensnetherexpansiondelight:pasta_with_cooked_hogham",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_berserker",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_coral_golem_meat",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_ender_golem_meat",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_koboleton_meat",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_leviathan",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_netherite_monstrosity_meat",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:coral_chunk_red_slice",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:deepling_meat",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:ham_of_berserker",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:improved_dog_food",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:maledictus_heart",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:maledictus_heart_slice",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:sea_meat_salad",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:watcher_heart",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:cooked_mushroom_protein",
+   "required": false
+  },
+  {
+   "id": "luminousworld:cooked_squirrel",
+   "required": false
+  },
+  {
+   "id": "luminousworld:cooked_sunny",
+   "required": false
+  },
+  {
+   "id": "luminousworld:cooked_venison",
+   "required": false
+  },
+  {
+   "id": "meadow:cooked_buffalo_meat",
+   "required": false
+  },
+  {
+   "id": "meadow:sausage_with_cheese",
+   "required": false
+  },
+  {
+   "id": "minecraft:cooked_beef",
+   "required": false
+  },
+  {
+   "id": "minecraft:cooked_chicken",
+   "required": false
+  },
+  {
+   "id": "minecraft:cooked_mutton",
+   "required": false
+  },
+  {
+   "id": "minecraft:cooked_porkchop",
+   "required": false
+  },
+  {
+   "id": "minecraft:cooked_rabbit",
+   "required": false
+  },
+  {
+   "id": "minecraft:rabbit_stew",
+   "required": false
+  },
+  {
+   "id": "miners_delight:baked_spider_leg",
+   "required": false
+  },
+  {
+   "id": "miners_delight:beef_stew_cup",
+   "required": false
+  },
+  {
+   "id": "miners_delight:cave_hamburger",
+   "required": false
+  },
+  {
+   "id": "miners_delight:chicken_soup_cup",
+   "required": false
+  },
+  {
+   "id": "miners_delight:cooked_arthropod",
+   "required": false
+  },
+  {
+   "id": "miners_delight:plate_of_fake_meatloaf",
+   "required": false
+  },
+  {
+   "id": "miners_delight:rabbit_stew_cup",
+   "required": false
+  },
+  {
+   "id": "miners_delight:smoked_bat_wing",
+   "required": false
+  },
+  {
+   "id": "miners_delight:strider_stew_cup",
+   "required": false
+  },
+  {
+   "id": "miners_delight:vegan_hamburger",
+   "required": false
+  },
+  {
+   "id": "miners_delight:vegan_steak_and_potatoes",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:bacon-wrapped_sausage_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:cooked_loin",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:hotdog",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:minced_strider",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:nether_burger",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_cold_striderloaf",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_striderloaf",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_stuffed_hoglin",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_stuffed_hoglin_ham",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:plate_of_stuffed_hoglin_snout",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:roast_ear",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:roasted_sausage",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:sausage_and_potatoes",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:strider_slice",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:strider_stew",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:strider_with_grilled_fungus",
+   "required": false
+  },
+  {
+   "id": "netherexp:cooked_hogham",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:steamed_beef",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:kebab",
+   "required": false
+  },
+  {
+   "id": "ratatouille:sausage",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:bottom_burger_bun",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:boxed_chicken_nuggets",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:burger",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:burger_bun",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:chicken_nuggets",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:original_chicken_drumstick",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:top_burger_bun",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:meatlovers_pizza_slice",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:coffee_braised_beef",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:fried_chicken",
+   "required": false
+  },
+  {
+   "id": "silentsdelight:heartburger",
+   "required": false
+  },
+  {
+   "id": "silentsdelight:plate_of_warden_heart",
+   "required": false
+  },
+  {
+   "id": "silentsdelight:warden_heart_patty",
+   "required": false
+  },
+  {
+   "id": "some_assembly_required:burger_bun",
+   "required": false
+  },
+  {
+   "id": "some_assembly_required:chopped_beetroot",
+   "required": false
+  },
+  {
+   "id": "some_assembly_required:chopped_carrot",
+   "required": false
+  },
+  {
+   "id": "some_assembly_required:chopped_golden_carrot",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:barracuda_burger",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:barracuda_steak",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:bacon_and_egg",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:bowl_of_dragon_loaf",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:chopped_strider",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cold_strider_jerky",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_bone_marrow",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_mite_meat",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_phantom_meat",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_rotten_ham",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_silver_cube",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_sniffer_meat",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_trilocaris_meat",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_zombified_bacon",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_zorkchop",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:copper_feather_soup",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:crimson_bread",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:dragon_chunk",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:fire_dragon_chunk",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:fried_deathworm_egg",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:fried_giant_deathworm_egg",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:fried_sniffer_egg",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:frozen_flesh",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:frozen_ham",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:glowing_nectar",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:gnawed_skewer",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:gorgon_steam",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:green_bacon_and_eggs",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:ice_dragon_chunk",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:jungle_roast",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:lightning_dragon_chunk",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:mite_skewer",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:neturalized_meal",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:pale_mash",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:red_plate",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:rotburger",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:salty_strider_jerky",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:sculk_chunk",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:smoldering_steak",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:sniffer_sizzle",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:snoburger",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:spectralegg",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:spider_mash",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:spider_patty",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:spiderbarbecue",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:steak_and_pod",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:strider_shank",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:supreme_skewer",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:volcanic_feast",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:warp_burger",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:wing_stew",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:zombiezerky",
+   "required": false
+  },
+  {
+   "id": "vinery:glowing_wine",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:cheese_burger",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:deluxe_burger",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:meat_pizza_slice",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:big_mac_burger",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:cooked_withered_flesh",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:formidifried_egg",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:super_fried_egg",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:withered_bone_broth",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:withered_flesh_patty",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:champagne",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:champagne_bottle",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:grilled_boarchop",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:grilled_boarchop_bits",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:grilled_venison",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:grilled_venison_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:imitation_bear_paw",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pork_rice_ball",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:rice_powder_pork",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tofu_burger",
+   "required": false
+  }
+ ]
 }

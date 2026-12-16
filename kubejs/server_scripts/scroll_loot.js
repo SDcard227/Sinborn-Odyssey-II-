@@ -9,11 +9,13 @@
 //   survival floor = T1 (always findable). blood_and_oil = quest-only (no drop).
 // Thematic chest placement preserved from V6; only weights rebuilt + dead markers purged.
 //
-// Droppable disciplines: 108   Total entries: 1890
+// Droppable disciplines: 168   Total entries: 4052 (recounted 10 Dec 2026)
+// 10 Dec 2026: early-game drops raised (see the OVERHAUL block at the end of the list). Rows naming
+// ati_structures:* (16 tables) point at a mod that is not in the pack and never fire.
 // ============================================================
 
 var SCROLL_SOURCES = [
-  // -- new magic schools: void / abyssal (2026-06-22; technomancy retired 2026-12-05, its mod left the pack) --
+  // -- new magic schools: void / abyssal (2026-06-22; technomancy back 2026-12-10) --
   ['void_school', 'minecraft:chests/end_city_treasure', 11],
   ['void_school', 'irons_spellbooks:chests/additional_end_city_loot', 11],
   ['void_school', 'traveloptics:chests/void_cathedral/library_lower_basic', 11],
@@ -23,6 +25,10 @@ var SCROLL_SOURCES = [
   ['abyssal_school', 'minecraft:chests/underwater_ruin_big', 11],
   ['abyssal_school', 'minecraft:chests/underwater_ruin_small', 11],
   ['abyssal_school', 'minecraft:chests/buried_treasure', 11],
+  ['technomancy_school', 'minecraft:chests/stronghold_corridor', 11],
+  ['technomancy_school', 'minecraft:chests/stronghold_library', 11],
+  ['technomancy_school', 'minecraft:chests/abandoned_mineshaft', 11],
+  ['technomancy_school', 'minecraft:chests/jungle_temple', 11],
 
   // -- dimension-parallel discipline scrolls (End/Nether, 2026-06-10) --
 
@@ -2694,15 +2700,15 @@ var SCROLL_SOURCES = [
   ['mercantile_ledger', 'wares:chests/village/badlands_warehouse', 35],
 
   // -- metalworking --
-  ['metalworking', 'abridged:chests/badlands_mining', 17],
+  ['metalworking', 'abridged:chests/badlands_mining', 35],
   ['metalworking', 'ati_structures:chests/copper_storage', 17],
   ['metalworking', 'ati_structures:chests/gold_storage', 17],
   ['metalworking', 'ati_structures:chests/iron_storage', 17],
   ['metalworking', 'ati_structures:chests/minerals', 17],
-  ['metalworking', 'ctov:chests/village/village_smith', 17],
-  ['metalworking', 'minecraft:chests/village/village_armorer', 17],
-  ['metalworking', 'minecraft:chests/village/village_toolsmith', 17],
-  ['metalworking', 'minecraft:chests/village/village_weaponsmith', 17],
+  ['metalworking', 'ctov:chests/village/village_smith', 35],
+  ['metalworking', 'minecraft:chests/village/village_armorer', 35],
+  ['metalworking', 'minecraft:chests/village/village_toolsmith', 35],
+  ['metalworking', 'minecraft:chests/village/village_weaponsmith', 35],
 
   // -- mob_faction_deep_ones --
 
@@ -3476,17 +3482,17 @@ var SCROLL_SOURCES = [
   ['agronomic_path', 'revampedvillages:professions/weaponsmith', 35],
   ['arsenal_iron_blades', 'revampedvillages:professions/weaponsmith', 35],
   ['arsenal_iron_ranged', 'revampedvillages:professions/weaponsmith', 35],
-  ['metalworking', 'revampedvillages:professions/weaponsmith', 17],
+  ['metalworking', 'revampedvillages:professions/weaponsmith', 35],
   ['the_pantry', 'revampedvillages:professions/weaponsmith', 35],
   ['cookware_forging', 'revampedvillages:professions/weaponsmith', 30],
   ['agronomic_path', 'revampedvillages:professions/toolsmith', 35],
-  ['metalworking', 'revampedvillages:professions/toolsmith', 17],
+  ['metalworking', 'revampedvillages:professions/toolsmith', 35],
   ['stolovaya_ledger', 'revampedvillages:professions/toolsmith', 35],
   ['the_pantry', 'revampedvillages:professions/toolsmith', 35],
   ['cookware_forging', 'revampedvillages:professions/toolsmith', 30],
   ['agronomic_path', 'revampedvillages:professions/armorer', 35],
   ['dyecraft', 'revampedvillages:professions/armorer', 25],
-  ['metalworking', 'revampedvillages:professions/armorer', 17],
+  ['metalworking', 'revampedvillages:professions/armorer', 35],
   ['stolovaya_ledger', 'revampedvillages:professions/armorer', 35],
   ['agronomic_path', 'revampedvillages:professions/butcher', 35],
   ['stolovaya_ledger', 'revampedvillages:professions/butcher', 35],
@@ -4289,6 +4295,82 @@ var SCROLL_SOURCES = [
   ['sculk_sickness', 'traveloptics:chests/ancient_city_additions', 12],
   ['command_ruin', 'minecraft:chests/stronghold_corridor', 10],
   ['command_ruin', 'minecraft:chests/bastion_treasure', 10],
+  // -- flesh_and_brass (Chromeware, 14 Dec 2026): dwemer ruins + legendary Create vaults --
+  ['flesh_and_brass', 'mebahelcreaturesdwarven:chests/dwemer_ruin_rare', 12],
+  ['flesh_and_brass', 'mebahelcreaturesdwarven:chests/dwemer_ruin_epic', 12],
+  ['flesh_and_brass', 'create_ltab:core/legend_loot', 10],
+  ['flesh_and_brass', 'create_ltab:normal/legend_loot', 10],
+  // -- pharmacopoeia (Chromeware meds, 14 Dec 2026): the healer's hall = the village chemist's house
+  //    (CTOV chemist jobsite, 16 village types, uses the village_temple chest) + the apothecarist's mangrove hut store --
+  ['pharmacopoeia', 'minecraft:chests/village/village_temple', 12],
+  ['pharmacopoeia', 'irons_spellbooks:chests/mangrove_hut/potion_ingredient_storage', 12],
+// -- OVERHAUL 2026-12-10: early-game scroll drops (do not run patch_scroll_loot.py again) --
+  // wood, glass and joinery: first scrolls that only had 4 to 7 chests
+  ['woodworking', 'minecraft:chests/village/village_plains_house', 35],
+  ['woodworking', 'minecraft:chests/village/village_taiga_house', 35],
+  ['woodworking', 'minecraft:chests/village/village_fletcher', 35],
+  ['woodworking', 'minecraft:chests/shipwreck_supply', 35],
+  ['woodworking', 'vintagedelight:chests/vd_village_taiga_house', 35],
+  ['woodworking', 'ramadandelight:chests/rd_village_taiga_house', 35],
+  ['woodworking', 'vintagedelight:chests/vd_village_plains_house', 35],
+  ['woodworking', 'revampedvillages:professions/fletcher', 35],
+  ['woodworking', 'revampedvillages:taiga_common', 35],
+  ['woodworking', 'minecraft:chests/pillager_outpost', 35],
+  ['joiners_frame', 'minecraft:chests/village/village_plains_house', 25],
+  ['joiners_frame', 'minecraft:chests/village/village_savanna_house', 25],
+  ['joiners_frame', 'minecraft:chests/village/village_snowy_house', 25],
+  ['joiners_frame', 'ramadandelight:chests/rd_village_savanna_house', 25],
+  ['joiners_frame', 'vintagedelight:chests/vd_village_savanna_house', 25],
+  ['joiners_frame', 'minecraft:chests/shipwreck_supply', 25],
+  ['joiners_frame', 'revampedvillages:plains_common', 25],
+  ['joiners_frame', 'minecraft:chests/abandoned_mineshaft', 25],
+  ['glassworking', 'minecraft:chests/desert_pyramid', 35],
+  ['glassworking', 'minecraft:chests/village/village_cartographer', 35],
+  ['glassworking', 'minecraft:chests/village/village_temple', 35],
+  ['glassworking', 'irons_spellbooks:chests/priest_house', 35],
+  ['glassworking', 'revampedvillages:professions/mason', 35],
+  ['glassworking', 'minecraft:chests/igloo_chest', 35],
+  ['glassworking', 'revampedvillages:professions/cartographer_librarian', 35],
+  ['glassworking', 'revampedvillages:desert_common', 35],
+  ['companions_charter', 'dungeons_and_combat:chests/tavern_loot', 30],
+  ['companions_charter', 'roadweaver:chests/maid_house', 30],
+  ['companions_charter', 'minecraft:chests/village/village_tannery', 30],
+  ['companions_charter', 'minecraft:chests/village/village_fletcher', 30],
+  ['companions_charter', 'minecraft:chests/village/village_butcher', 30],
+  ['companions_charter', 'revampedvillages:professions/leatherworker', 30],
+  ['mender_lost_company', 'minecraft:chests/village/village_temple', 30],
+  ['mender_lost_company', 'irons_spellbooks:chests/priest_house', 30],
+  ['mender_lost_company', 'minecraft:chests/igloo_chest', 30],
+  ['mender_lost_company', 'dungeons_and_combat:chests/remanent_camp', 30],
+  ['mender_lost_company', 'irons_spellbooks:chests/mangrove_hut', 30],
+  ['kept_creatures', 'letsdoaddon-structures:chests/barn', 30],
+  ['kept_creatures', 'letsdoaddon-structures:chests/barn_up', 30],
+  ['kept_creatures', 'minecraft:chests/village/village_shepherd', 30],
+  ['kept_creatures', 'revampedvillages:professions/shepherd', 30],
+  ['kept_creatures', 'revampedvillages:professions/butcher', 30],
+  ['delvers_grimoire', 'minecraft:chests/simple_dungeon', 30],
+  ['delvers_grimoire', 'exposure:chests/simple_dungeon', 30],
+  ['delvers_grimoire', 'exposure:chests/abandoned_mineshaft', 30],
+  ['delvers_grimoire', 'dungeons_and_combat:chests/catacumbs', 30],
+  ['delvers_grimoire', 'dungeons_and_combat:chests/ernos_cave_loot', 30],
+  ['delvers_grimoire', 'dungeons_and_combat:chests/weak_cult', 30],
+  ['bookshelf_mastery', 'minecraft:chests/stronghold_library', 25],
+  ['bookshelf_mastery', 'integrated_stronghold:chests/grand_library', 25],
+  ['bookshelf_mastery', 'ctov:chests/village/village_library', 25],
+  ['bookshelf_mastery', 'revampedvillages:professions/cartographer_librarian', 25],
+  ['bookshelf_mastery', 'betterdeserttemples:chests/library', 25],
+  ['smithing_legendary', 'minecraft:chests/ancient_city', 5],
+  ['smithing_legendary', 'minecraft:chests/ancient_city_ice_box', 5],
+  ['smithing_legendary', 'minecraft:chests/bastion_bridge', 5],
+  ['smithing_legendary', 'minecraft:chests/bastion_other', 5],
+  ['smithing_legendary', 'irons_spellbooks:chests/catacombs/armory_loot', 5],
+  ['smithing_legendary', 'dungeons_and_combat:chests/blacksmithy', 5],
+  ['metalworking', 'minecraft:chests/mineral', 35],
+  ['metalworking', 'minecraft:chests/miners_home', 35],
+  ['metalworking', 'minecraft:chests/miners_ruined_shack', 35],
+  ['metalworking', 'minecraft:chests/abandoned_mineshaft', 35],
+  ['metalworking', 'miners_delight:chests/md_abandoned_mineshaft', 35],
+  ['metalworking', 'dungeons_and_combat:chests/blacksmithy', 35],
 ]
 
 // --- INJECT INTO LOOT TABLES ---

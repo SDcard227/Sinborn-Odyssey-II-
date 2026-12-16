@@ -1,0 +1,921 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:diving_leggings",
+   "required": false
+  },
+  {
+   "id": "alexscaves:gingerbread_leggings",
+   "required": false
+  },
+  {
+   "id": "alexscaves:hazmat_leggings",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:crocodile_chestplate",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:rocky_chestplate",
+   "required": false
+  },
+  {
+   "id": "aquamirae:abyssal_leggings",
+   "required": false
+  },
+  {
+   "id": "aquamirae:terrible_helmet",
+   "required": false
+  },
+  {
+   "id": "aquamirae:three_bolt_helmet",
+   "required": false
+  },
+  {
+   "id": "aquamirae:three_bolt_leggings",
+   "required": false
+  },
+  {
+   "id": "aquamirae:three_bolt_suit",
+   "required": false
+  },
+  {
+   "id": "cataclysm:monstrous_helm",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:abyssal_warlock_boots",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:abyssal_warlock_helmet",
+   "required": false
+  },
+  {
+   "id": "celestisynth:poltergeist",
+   "required": false
+  },
+  {
+   "id": "celestisynth:solar_crystal_leggings",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:chameleon_leggings",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:hoglin_leggings",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:insulated_minecart",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:minecart_insulation",
+   "required": false
+  },
+  {
+   "id": "companions:crystallized_blood_boots",
+   "required": false
+  },
+  {
+   "id": "companions:crystallized_blood_helmet",
+   "required": false
+  },
+  {
+   "id": "create:netherite_diving_boots",
+   "required": false
+  },
+  {
+   "id": "create:netherite_diving_helmet",
+   "required": false
+  },
+  {
+   "id": "create_sa:brass_leggings",
+   "required": false
+  },
+  {
+   "id": "create_sa:copper_leggings",
+   "required": false
+  },
+  {
+   "id": "create_sa:zinc_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:acid_molten_blazing_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:acid_molten_blazing_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:amethyst_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:amethyst_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:ammit_armor_chestplate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:black_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:black_dragon_electric_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:black_dragon_electric_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:black_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:blessed_gold_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:blessed_gold_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:blessed_rogue_chestplate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bloody_cult_chestplate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:blue_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:blue_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bronze_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bronze_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bronze_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:centinel_armor_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:copper_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:copper_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:copper_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:counselor_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:crimson_scythe",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cryolite_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cryolite_greatsword",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cryolite_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:crystal_greatsword",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cursed_molten_blazing_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cursed_molten_blazing_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dark_metal_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dark_metal_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:deserter_armor_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dragon_greatsword_fire",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dragon_greatsword_ice",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dragon_greatsword_lightning",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dragonsteel_fire_greatsword",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dragonsteel_ice_greatsword",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dragonsteel_lightning_greatsword",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:ebony_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:ebony_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:ebony_scythe",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:electric_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:electric_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:forgotten_knight_chestplate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:golden_chestplate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:green_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:green_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:iron_metal_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_blazing_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_blazing_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_cryolite_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_cryolite_greatsword",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_cryolite_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_dark_steel_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_dark_steel_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:monarch_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:netherite_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:netherite_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:oni_slayer_chestplate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:red_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:red_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:sapphire_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:sapphire_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:silver_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:silver_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:silver_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:sunleia_armor_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:sunleia_armor_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:titan_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:white_dragon_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:white_dragon_helmet",
+   "required": false
+  },
+  {
+   "id": "etched:jukebox_minecart",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:chess_board_knight_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:chess_board_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:crucible_knight_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:crucible_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dark_cover_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dark_cover_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dark_lord_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dark_lord_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dawncrest_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dawncrest_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dead_gladiator_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dead_gladiator_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dragonslayer_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:dragonslayer_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:eclipse_soldier_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:eclipse_soldier_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:evening_ghost_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:evening_ghost_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:flesh_of_the_feaster_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:flesh_of_the_feaster_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:fog_guard_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:fog_guard_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:forgotten_trace_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:forgotten_trace_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:gilded_hunt_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:gilded_hunt_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:golden_execution_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:golden_execution_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:golden_horns_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:golden_horns_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:grave_sentinel_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:grave_sentinel_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:hero_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:hero_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:lady_maria_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:lady_maria_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:malenia_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:malenia_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:old_knight_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:old_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:ornstein_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:ornstein_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:redeemer_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:redeemer_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:ronin_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:ronin_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:silver_knight_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:silver_knight_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:spark_of_dawn_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:spark_of_dawn_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:sunset_wings_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:sunset_wings_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:thief_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:thief_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:twinned_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:twinned_helmet",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:wind_worshipper_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:wind_worshipper_helmet",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:fodaan",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:toornahkriin",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:vulnilviir",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:vulonqo",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:vulsilah",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_amythest_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_amythest_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_black_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_black_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_blue_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_blue_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_bronze_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_bronze_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_copper_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_copper_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_electric_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_electric_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_gray_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_gray_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_green_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_green_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_red_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_red_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_sapphire_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_sapphire_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_silver_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_silver_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_silver_metal_leggings",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_white_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:armor_white_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:deathworm_red_chestplate",
+   "required": false
+  },
+  {
+   "id": "iceandfire:deathworm_white_chestplate",
+   "required": false
+  },
+  {
+   "id": "iceandfire:deathworm_yellow_chestplate",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_desert_chestplate",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_jungle_chestplate",
+   "required": false
+  },
+  {
+   "id": "iceandfire:troll_weapon_hammer",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_mage_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_mage_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:chainmail_chestplate",
+   "required": false
+  },
+  {
+   "id": "minecraft:chest_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:command_block_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:furnace_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_chestplate",
+   "required": false
+  },
+  {
+   "id": "minecraft:hopper_minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:minecart",
+   "required": false
+  },
+  {
+   "id": "minecraft:netherite_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:netherite_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:tnt_minecart",
+   "required": false
+  },
+  {
+   "id": "mythsandlegends:infernum_warplate_boots",
+   "required": false
+  },
+  {
+   "id": "mythsandlegends:infernum_warplate_helmet",
+   "required": false
+  },
+  {
+   "id": "nirvana:thc_minecart",
+   "required": false
+  },
+  {
+   "id": "simplycataclysm:ignitium_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplymore:mimicry_claymore",
+   "required": false
+  },
+  {
+   "id": "simplymore:mimicry_great_spear",
+   "required": false
+  },
+  {
+   "id": "simplymore:mimicry_greataxe",
+   "required": false
+  },
+  {
+   "id": "simplymore:mimicry_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplymore:mimicry_halberd",
+   "required": false
+  },
+  {
+   "id": "simplymore:runic_great_spear",
+   "required": false
+  },
+  {
+   "id": "simplyswords:brimstone_claymore",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_greataxe",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_greathammer",
+   "required": false
+  },
+  {
+   "id": "simplyswords:runic_halberd",
+   "required": false
+  },
+  {
+   "id": "simplyswords:watcher_claymore",
+   "required": false
+  },
+  {
+   "id": "supplementaries:dispenser_minecart",
+   "required": false
+  },
+  {
+   "id": "trotting_wagons:armored_wagon",
+   "required": false
+  },
+  {
+   "id": "trotting_wagons:conestoga_wagon",
+   "required": false
+  },
+  {
+   "id": "trotting_wagons:royal_wagon",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:command_block_axe",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:iron_command_block_axe",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:wooden_command_block_axe",
+   "required": false
+  }
+ ]
+}

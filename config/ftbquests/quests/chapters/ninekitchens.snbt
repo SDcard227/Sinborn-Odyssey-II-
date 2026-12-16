@@ -78,7 +78,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r archer, basic loot, butcher and 27 more &8(25% a chest)"
-				"&bOpens:&r 120 entries"
+				"&bOpens:&r 114 entries"
 				"&dNeeds:&r one of The Agronomist Path, The Larder's Methods, The Pantry"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -372,7 +372,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r acropolis treasure, acropolis treasure additions, additional treasure loot and 5 more &8(35% a chest)"
-				"&bOpens:&r 3 entries and 2 whole bodies of work"
+				"&bOpens:&r 10 entries and 2 whole bodies of work"
 				"&dNeeds:&r one of The Tanner's Craft, The Long Road, Woodworking"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -449,6 +449,7 @@
 				"&6🏜️ The Gilded Sands kitchen"
 				""
 				"Road food. A date sealed in dough keeps for a month, which is two wells' worth of desert."
+				"&dNeeds:&r The Confectioner's Hollow"
 			]
 			icon: "ramadandelight:date_stuffed_cookie"
 			id: "7BD7D75BA752A574"
@@ -652,6 +653,7 @@
 				"&6🌄 Yucatan kitchen"
 				""
 				"The fruit they called butter of the forest, on the oldest bread they had."
+				"&dNeeds:&r The Gardened Wash"
 			]
 			icon: "culturaldelights:avocado_toast"
 			id: "0F1FAA5E9E5A9916"
@@ -736,6 +738,7 @@
 				"&6🌄 Yucatan kitchen"
 				""
 				"Forest honey over forest nuts. An offering dish that people kept eating after the offerings stopped."
+				"&dNeeds:&r The Forager's Almanac"
 			]
 			icon: "delightful:honey_glazed_walnut"
 			id: "414515DC8360917C"
@@ -820,6 +823,7 @@
 				"&6🌄 Yucatan kitchen"
 				""
 				"A tortilla folded around whatever the day provided. The fold is the invention."
+				"&dNeeds:&r The Maize Codex"
 			]
 			icon: "culturaldelights:chicken_taco"
 			id: "45016AD4FA9BC0D0"
@@ -904,6 +908,7 @@
 				"&6📜 The Umvuthana kitchen"
 				""
 				"Two preserved things between two slices of a third. A hunter's lunch, carried in a mask bag."
+				"&dNeeds:&r The Brewer's Cellar"
 			]
 			icon: "brewinandchewin:ham_and_cheese_sandwich"
 			id: "3DBAC155D2710D20"
@@ -1221,6 +1226,7 @@
 				"&6❄️ The Hoarfrost kitchen"
 				""
 				"From under the sea ice, glazed so the spines stop mattering. Mostly."
+				"&dNeeds:&r The Abyssal Chasm and Spoils of the Sea-Roads"
 			]
 			icon: "aquamirae_delight:glazed_grilled_spinefish"
 			id: "11EA48B8AA345728"
@@ -1277,6 +1283,7 @@
 				"&6❄️ The Hoarfrost kitchen"
 				""
 				"The same dish before the fire. It kept frozen like this for the whole dark season."
+				"&dNeeds:&r Spoils of the Sea-Roads"
 			]
 			icon: "oceansdelight:stuffed_cod"
 			id: "01ECE7EE154BDDC2"
@@ -1341,6 +1348,7 @@
 				"&6⚙️ The Forgesworn kitchen"
 				""
 				"The Forgesworn baked what they mined. This one was a guild joke that became a tradition."
+				"&dNeeds:&r The Confectioner's Hollow"
 			]
 			icon: "mineraldelight:diamond_cookie"
 			id: "1C251CA2DE01CE26"
@@ -1369,6 +1377,7 @@
 				"&6⚙️ The Forgesworn kitchen"
 				""
 				"Leaves cut thin enough to see the plate through. Precision was the point, in the kitchen too."
+				"&dNeeds:&r The Confectioner's Hollow"
 			]
 			icon: "mineraldelight:glass_salad"
 			id: "059B8E3450247009"
@@ -1453,6 +1462,7 @@
 				"&6⚙️ The Forgesworn kitchen"
 				""
 				"A recipe traded up from below. The Forgesworn never asked what was in the original."
+				"&dNeeds:&r On Infernal Passage and The Confectioner's Hollow"
 			]
 			icon: "mineraldelight:piglin_salad"
 			id: "2DBA3135CBE0E0F1"
@@ -1712,6 +1722,7 @@
 				"&6🕳️ The Cipher kitchen"
 				""
 				"Small, purple, and the reason their children were hard to find at bedtime."
+				"&dNeeds:&r The End Passage and The Feast at the World's Edge"
 			]
 			icon: "ends_delight:chorus_cookie"
 			id: "253FF770CC258728"
@@ -1740,6 +1751,7 @@
 				"&6🕳️ The Cipher kitchen"
 				""
 				"The flower only, never the stalk. That rule cost someone a great deal to learn."
+				"&dNeeds:&r The End Passage and The Feast at the World's Edge"
 			]
 			icon: "ends_delight:chorus_flower_pie"
 			id: "7E5C1059CBE71E00"
@@ -1859,6 +1871,7 @@
 				"&6🌊 The Tidehold kitchen"
 				""
 				"The whole catch on one stick, in the order it came up the line."
+				"&dNeeds:&r Spoils of the Sea-Roads"
 			]
 			icon: "oceanic_delight:seafood_skewer"
 			id: "5993C814200B8E91"
@@ -1971,6 +1984,7 @@
 				"&6🌊 The Tidehold kitchen"
 				""
 				"A shore salad with the anchovy doing all the work, as it does in everything they made."
+				"&dNeeds:&r Spoils of the Sea-Roads"
 			]
 			icon: "oceanic_delight:caesar_salad"
 			id: "19DD0293CBC7E65D"
@@ -1999,6 +2013,7 @@
 				"&6🌊 The Tidehold kitchen"
 				""
 				"Harbour-master food. The eggs were counted before they were eaten."
+				"&dNeeds:&r Spoils of the Sea-Roads"
 			]
 			icon: "oceanic_delight:caviar_toast"
 			id: "646D6BA388D40215"
@@ -2062,6 +2077,7 @@
 				"&6🍄 The Seeped kitchen"
 				""
 				"A crust that keeps growing if you let it. Bake it quickly."
+				"&dNeeds both:&r The Gallery-Broth and On Sculk Sickness."
 			]
 			icon: "silentsdelight:sculk_catalyst_pie_crust"
 			id: "20ABA6DFF900EE7A"
@@ -2118,6 +2134,7 @@
 				"&6🍄 The Seeped kitchen"
 				""
 				"Picked from the walls of the deep cities. It was the only thing down there that was green, once."
+				"&dNeeds both:&r The Gallery-Broth and On Sculk Sickness."
 			]
 			icon: "silentsdelight:sculk_vein_salad"
 			id: "15CC9B8CC5EE897E"
@@ -2230,6 +2247,7 @@
 				"&6🍄 The Seeped kitchen"
 				""
 				"Charred until it stops reacting to footsteps."
+				"&dNeeds both:&r The Gallery-Broth and On Sculk Sickness."
 			]
 			icon: "silentsdelight:sculk_barbecue_stick"
 			id: "4B1D34BAF7D1FF16"
@@ -2321,6 +2339,7 @@
 				"&6⛈️ The Storm-Builders kitchen"
 				""
 				"Whatever survived, between whatever else survived."
+				"&dNeeds:&r On Command and Ruin and The Gallery-Broth"
 			]
 			icon: "witherstorm_delight:storm_sandwich"
 			id: "5F99E46887CF6FD8"

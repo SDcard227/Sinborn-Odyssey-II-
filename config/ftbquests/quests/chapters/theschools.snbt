@@ -30,7 +30,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft chalk loot, caveman house, food storage and 3 more &8(25% a chest)"
-				"&bOpens:&r 683 entries and 1 whole body of work"
+				"&bOpens:&r 659 entries and 1 whole body of work"
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 2 minutes"
 			]
@@ -78,7 +78,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r additional library loot, armory, fd village plains house and 5 more &8(25% a chest)"
-				"&bOpens:&r 766 entries"
+				"&bOpens:&r 775 entries"
 				"&dNeeds:&r one of The Dye Loom, Glassworking, Stoneworking, Woodworking"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -126,7 +126,7 @@
 				"Cipher work: the method survives and the reasoning does not."
 				""
 				"&6Found in:&r additional ancient city loot, additional end city loot, additional generic loot and 111 more &8(17% a chest)"
-				"&bOpens:&r 323 entries and 6 whole bodies of work"
+				"&bOpens:&r 302 entries and 6 whole bodies of work"
 				"&dNeeds:&r Foundations of the Forge; one of The Wanderer's Pack, Banner Heraldry, The Long Road"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -169,12 +169,41 @@
 			y: -7.8d
 		}
 		{
+			dependencies: ["7978BA3F5A81E29D"]
+			description: [
+				"&bLesser Soul Gem:&r a clay ball in the middle, lapis in the four corners, an amethyst shard on each side."
+				"&bTo fill it:&r put Soul Trap on a weapon at the enchanting table, and carry the gem while you hunt."
+				"&bTo spend it:&r right click the gem in your bags, say yes, then click a worn Dwarven Spider or Sphere staff. The souls mend it, and only those two."
+			]
+			icon: "mebahelelderscrollscore:lesser_soul_gem"
+			id: "340914F3615F091B"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "5FF5A540D36559BB"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "No recipe page shows this one. Copy it down."
+			tasks: [{
+				id: "3B6274D3364E7EB9"
+				item: "mebahelelderscrollscore:lesser_soul_gem"
+				title: "Lesser Soul Gem"
+				type: "item"
+			}]
+			title: "What the Stone Keeps"
+			x: 5.2d
+			y: -10.0d
+		}
+		{
 			dependencies: ["43023103687DEC5D"]
 			description: [
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, basic loot and 35 more &8(15% a chest)"
-				"&bOpens:&r 197 entries and 1 whole body of work"
+				"&bOpens:&r 198 entries and 1 whole body of work"
 				"&dNeeds:&r one of The Agronomist Path, The Larder's Methods, The Pantry"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -223,7 +252,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r acropolis treasure, dwemer ruin common, dwemer ruin epic and 4 more &8(11% a chest)"
-				"&bOpens:&r 274 entries and 1 whole body of work"
+				"&bOpens:&r 312 entries and 1 whole body of work"
 				"&dNeeds:&r one of The Dragonslayer’s Codex, The Bulwark Doctrine"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -273,7 +302,7 @@
 				""
 				"&6Found in:&r catacombs additions, coffin loot, crypt loot and 3 more &8(11% a chest)"
 				"&bOpens:&r 84 entries and 1 whole body of work"
-				"&dNeeds:&r any one of 9 other scrolls; one of The Wanderer's Pack, Banner Heraldry, The Long Road"
+				"&dNeeds:&r any one of 10 other scrolls; one of The Wanderer's Pack, Banner Heraldry, The Long Road"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
 			icon: "irons_spellbooks:blood_rune"
@@ -321,7 +350,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r additional nether loot, blazing fortress loot, burnt chest and 15 more &8(11% a chest)"
-				"&bOpens:&r 36 entries"
+				"&bOpens:&r 44 entries"
 				"&dNeeds:&r The Arcane Codex"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
@@ -419,8 +448,8 @@
 				"Cipher work: the method survives and the reasoning does not."
 				""
 				"&6Found in:&r catacombs additions, coffin loot, crypt loot and 3 more &8(11% a chest)"
-				"&bOpens:&r 13 entries"
-				"&dNeeds:&r any one of 9 other scrolls; one of The Wanderer's Pack, Banner Heraldry, The Long Road"
+				"&bOpens:&r 41 entries"
+				"&dNeeds:&r any one of 10 other scrolls; one of The Wanderer's Pack, Banner Heraldry, The Long Road"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
 			icon: "irons_spellbooks:eldritch_manuscript"
@@ -468,7 +497,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r campsite, citadel bookshelf, citadel tomes and 14 more &8(11% a chest)"
-				"&bOpens:&r 26 entries"
+				"&bOpens:&r 30 entries"
 				"&dNeeds:&r The Arcane Codex"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
@@ -517,7 +546,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r basement, captain quarters, cask and 5 more &8(11% a chest)"
-				"&bOpens:&r 23 entries"
+				"&bOpens:&r 25 entries"
 				"&dNeeds:&r The Arcane Codex"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
@@ -566,7 +595,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r evoker fort, guard tower, mansion common and 3 more &8(11% a chest)"
-				"&bOpens:&r 19 entries"
+				"&bOpens:&r 22 entries"
 				"&dNeeds:&r The Arcane Codex"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
@@ -615,7 +644,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r aqua mage basic storage, aqua mage treasure storage, burnt chest and 11 more &8(11% a chest)"
-				"&bOpens:&r 9 entries"
+				"&bOpens:&r 18 entries"
 				"&dNeeds:&r The Arcane Codex"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
@@ -713,7 +742,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r hidden potion storage, mangrove hut, potion ingredient storage &8(11% a chest)"
-				"&bOpens:&r 13 entries"
+				"&bOpens:&r 15 entries"
 				"&dNeeds:&r The Arcane Codex"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
@@ -762,11 +791,11 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r buried treasure, shipwreck treasure, underwater ruin big and 1 more &8(11% a chest)"
-				"&bOpens:&r 5 entries"
+				"&bOpens:&r 16 entries"
 				"&dNeeds:&r The Arcane Codex"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
-			icon: "irons_spellbooks:blank_rune"
+			icon: "cataclysm_spellbooks:abyssal_rune"
 			id: "3965E1C8A8736D0C"
 			optional: true
 			rewards: [{
@@ -804,6 +833,55 @@
 			title: "The Abyssal School"
 			x: -9.2d
 			y: 2.1d
+		}
+		{
+			dependencies: ["7978BA3F5A81E29D"]
+			description: [
+				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
+				""
+				"&6Found in:&r abandoned mineshaft, jungle temple, stronghold corridor and 1 more &8(11% a chest)"
+				"&bOpens:&r 8 entries"
+				"&dNeeds:&r The Arcane Codex"
+				"&aPedestal:&r Tier II, about 9 minutes"
+			]
+			icon: "cataclysm_spellbooks:technomancy_rune"
+			id: "6280AA09B07A34A2"
+			optional: true
+			rewards: [{
+				count: 12
+				id: "1F338612519FE06B"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "The Forgesworn heresy: build the miracle."
+			tasks: [
+				{
+					id: "39A624183F52C9C0"
+					item: {
+						Count: 1
+						id: "historystages:research_scroll"
+						tag: {
+							StageResearch: "technomancy_school"
+						}
+					}
+					match_nbt: true
+					title: "Find the scroll"
+					type: "item"
+				}
+				{
+					id: "66A452A49F209A98"
+					individual: true
+					negate: false
+					stage: "technomancy_school"
+					title: "Research it"
+					type: "historystages:history_stage"
+				}
+			]
+			title: "The Technomancy School"
+			x: -7.4d
+			y: -5.9d
 		}
 		{
 			dependencies: ["43023103687DEC5D"]
@@ -1039,10 +1117,53 @@
 					title: "Abyssal Tidecaller"
 					type: "item"
 				}
+				{
+					id: "18035E978635FAA5"
+					item: "cataclysm_spellbooks:coral_staff"
+					title: "Coral Staff"
+					type: "item"
+				}
 			]
 			title: "Practising , The Abyssal School"
 			x: -12.6d
 			y: 2.9d
+		}
+		{
+			dependencies: ["6280AA09B07A34A2"]
+			description: [
+				"Reading it is not the same as knowing it. The Convent examined its students."
+				"Two pieces of work from this discipline. Any two would do; these are the two"
+				"the archive happens to name."
+			]
+			icon: "cataclysm_spellbooks:technomancy_rune"
+			id: "3B4795606E29DFDF"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "545A1E3985DDCD80"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Prove it by building it."
+			tasks: [
+				{
+					id: "6717EA89A955C8FF"
+					item: "cataclysm_spellbooks:technomancy_rune"
+					title: "Technomancy Rune"
+					type: "item"
+				}
+				{
+					id: "2587F5122F39A70E"
+					item: "cataclysm_spellbooks:technomancy_upgrade_orb"
+					title: "Technomancy Upgrade Orb"
+					type: "item"
+				}
+			]
+			title: "Practising , The Technomancy School"
+			x: -10.1d
+			y: -8.1d
 		}
 		{
 			dependencies: ["7978BA3F5A81E29D"]
@@ -1093,6 +1214,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r Survivor Codex"
 			]
 			icon: "immersive_weathering:deepslate_brick"
 			id: "7E2C66C1F68FD6E6"
@@ -1303,6 +1425,12 @@
 					title: "Eldritch Manuscript"
 					type: "item"
 				}
+				{
+					id: "756E88D7E848C51D"
+					item: "cataclysm_spellbooks:mechanical_weapon_parts"
+					title: "Mechanical Weapon Parts"
+					type: "item"
+				}
 			]
 			title: "Practising , The Eldritch School"
 			x: 8.8d
@@ -1357,6 +1485,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r On Infernal Passage"
 			]
 			icon: "irons_spellbooks:artificer_cane"
 			id: "323026B3FBDCA4D7"
@@ -1400,6 +1529,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r On Infernal Passage"
 			]
 			icon: "irons_spellbooks:cinderous_soulcaller"
 			id: "6FD4A430D0B3BDBE"

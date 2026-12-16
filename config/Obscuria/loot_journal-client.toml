@@ -27,6 +27,7 @@
 	display_capacity = 9
 	#Range: 0 ~ 256
 	queue_size = 9
+	ignore_server_pickups = false
 
 [themes]
 	active_theme = "loot_journal:classic"

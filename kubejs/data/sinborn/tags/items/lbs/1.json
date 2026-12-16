@@ -1,0 +1,5921 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:advancement_tab_icon",
+   "required": false
+  },
+  {
+   "id": "alexscaves:dinosaur_train",
+   "required": false
+  },
+  {
+   "id": "alexscaves:galena_gauntlet",
+   "required": false
+  },
+  {
+   "id": "alexscaves:gazing_pearl",
+   "required": false
+  },
+  {
+   "id": "alexscaves:hazmat_mask",
+   "required": false
+  },
+  {
+   "id": "alexscaves:holocoder",
+   "required": false
+  },
+  {
+   "id": "alexscaves:hood_of_darkness",
+   "required": false
+  },
+  {
+   "id": "alexscaves:magic_conch",
+   "required": false
+  },
+  {
+   "id": "alexscaves:quarry_smasher",
+   "required": false
+  },
+  {
+   "id": "alexscaves:raygun",
+   "required": false
+  },
+  {
+   "id": "alexscaves:remote_detonator",
+   "required": false
+  },
+  {
+   "id": "alexscaves:shot_gum",
+   "required": false
+  },
+  {
+   "id": "alexscaves:submarine",
+   "required": false
+  },
+  {
+   "id": "alexscaves:totem_of_possession",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:candy_knife",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:caramel_knife",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:gingerbread_knife",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:pearl_knife",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:pure_darkness_knife",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:uranium_knife",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:ancient_dart",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:animal_dictionary",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:blood_sprayer",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:chorus_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:dimensional_carver",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:echolocator",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:endolocator",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:falconry_glove",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:frontier_cap",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:novelty_hat",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:pigshoes",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:pocket_sand",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:potted_flutter",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:pupfish_locator",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:shattered_dimensional_carver",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:shield_of_the_deep",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:stink_ray",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:straddleboard",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:vine_lasso",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:warped_mixture",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:seagull_wand",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:surflygfisk",
+   "required": false
+  },
+  {
+   "id": "animalweights:magnifying_glass",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:neptunium_knife",
+   "required": false
+  },
+  {
+   "id": "aquamirae:abyssal_tiara",
+   "required": false
+  },
+  {
+   "id": "aquamirae:maze_rose",
+   "required": false
+  },
+  {
+   "id": "aquamirae:oxygen_tank",
+   "required": false
+  },
+  {
+   "id": "aquamirae:poisoned_chakra",
+   "required": false
+  },
+  {
+   "id": "aquamirae:shell_horn",
+   "required": false
+  },
+  {
+   "id": "as_you_wish:copper_lamp",
+   "required": false
+  },
+  {
+   "id": "as_you_wish:fast_lamp",
+   "required": false
+  },
+  {
+   "id": "as_you_wish:immortal_lamp",
+   "required": false
+  },
+  {
+   "id": "as_you_wish:magic_lamp",
+   "required": false
+  },
+  {
+   "id": "as_you_wish:reset_lamp_cooldown",
+   "required": false
+  },
+  {
+   "id": "as_you_wish:super_lamp",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:barbeque_sauce",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:buffalo_sauce",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:chili_powder",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:cumin_powder",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:honey_mustard_sauce",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:pepper_powder",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:barnyard_buddies_icon",
+   "required": false
+  },
+  {
+   "id": "beachparty:beach_hat",
+   "required": false
+  },
+  {
+   "id": "bobo_lib:dev_tool",
+   "required": false
+  },
+  {
+   "id": "bountiful:bounty",
+   "required": false
+  },
+  {
+   "id": "bountiful:decree",
+   "required": false
+  },
+  {
+   "id": "breezy:hot_air_balloon",
+   "required": false
+  },
+  {
+   "id": "burnt:ember_projectile_item",
+   "required": false
+  },
+  {
+   "id": "burnt:extinguisher",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:gas_mask",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:rain_stick",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:fist_of_doom",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:mayan_calendar",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:wand_of_radiance",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:wooden_tecpatl",
+   "required": false
+  },
+  {
+   "id": "canonnukes:incomplete_nuke_shell",
+   "required": false
+  },
+  {
+   "id": "cataclysm:belt_of_beginner",
+   "required": false
+  },
+  {
+   "id": "cataclysm:belt_of_monstrosity",
+   "required": false
+  },
+  {
+   "id": "cataclysm:netherite_effigy",
+   "required": false
+  },
+  {
+   "id": "cataclysm:remnant_skull",
+   "required": false
+  },
+  {
+   "id": "cataclysm:sticky_gloves",
+   "required": false
+  },
+  {
+   "id": "cataclysm:sturdy_boots",
+   "required": false
+  },
+  {
+   "id": "cataclysm:void_assault_shoulder_weapon",
+   "required": false
+  },
+  {
+   "id": "cataclysm:wither_assault_shoulder_weapon",
+   "required": false
+  },
+  {
+   "id": "cataclysm:wrath_of_the_desert",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:abyss_spell_book",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:abyssal_warlock_mask",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:bloom_stone_hat",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:burning_manuscript",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:codex_of_malice_spell_book",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:cursium_mage_circlet",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:desert_spell_book",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:engineer_hood",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:engineers_power_glove",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:frozen_tablet",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:ignis_spell_book",
+   "required": false
+  },
+  {
+   "id": "cataclysm_spellbooks:monstrous_wizard_hat",
+   "required": false
+  },
+  {
+   "id": "cavedelight:grottoceratops_carcass",
+   "required": false
+  },
+  {
+   "id": "cavedelight:roasted_grottoceratops",
+   "required": false
+  },
+  {
+   "id": "cbbees:construction_planner",
+   "required": false
+  },
+  {
+   "id": "cbbees:deconstruction_planner",
+   "required": false
+  },
+  {
+   "id": "cbbees:drop_items",
+   "required": false
+  },
+  {
+   "id": "cbbees:honey_efficiency",
+   "required": false
+  },
+  {
+   "id": "cbbees:incomplete_mechanical_bee",
+   "required": false
+  },
+  {
+   "id": "cbbees:incomplete_mechanical_beehive",
+   "required": false
+  },
+  {
+   "id": "cbbees:incomplete_mechanical_bumble_bee",
+   "required": false
+  },
+  {
+   "id": "cbbees:soft_touch",
+   "required": false
+  },
+  {
+   "id": "cbbees:swarm_intelligence",
+   "required": false
+  },
+  {
+   "id": "celestisynth:aquaflora",
+   "required": false
+  },
+  {
+   "id": "celestisynth:celestial_spell_book",
+   "required": false
+  },
+  {
+   "id": "chalk:amber_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:aqua_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:beige_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:black_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:blue_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:brown_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:chalk_box",
+   "required": false
+  },
+  {
+   "id": "chalk:coral_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:cyan_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:forest_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:ginger_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:gray_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:green_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:indigo_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:light_blue_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:light_gray_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:lime_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:magenta_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:maroon_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:mint_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:navy_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:olive_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:orange_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:pink_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:purple_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:red_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:rose_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:slate_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:tan_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:teal_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:verdant_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:white_chalk",
+   "required": false
+  },
+  {
+   "id": "chalk:yellow_chalk",
+   "required": false
+  },
+  {
+   "id": "chromeware:adrenaline_booster",
+   "required": false
+  },
+  {
+   "id": "chromeware:adrenaline_converter",
+   "required": false
+  },
+  {
+   "id": "chromeware:adreno_trigger",
+   "required": false
+  },
+  {
+   "id": "chromeware:amplifier",
+   "required": false
+  },
+  {
+   "id": "chromeware:ankles_long_jump",
+   "required": false
+  },
+  {
+   "id": "chromeware:atomic_sensors",
+   "required": false
+  },
+  {
+   "id": "chromeware:axolotl",
+   "required": false
+  },
+  {
+   "id": "chromeware:berserk_adrenaline",
+   "required": false
+  },
+  {
+   "id": "chromeware:berserk_biodyne",
+   "required": false
+  },
+  {
+   "id": "chromeware:berserk_militech",
+   "required": false
+  },
+  {
+   "id": "chromeware:berserk_open_arms",
+   "required": false
+  },
+  {
+   "id": "chromeware:berserk_zetatech",
+   "required": false
+  },
+  {
+   "id": "chromeware:bioconductor",
+   "required": false
+  },
+  {
+   "id": "chromeware:biomonitor",
+   "required": false
+  },
+  {
+   "id": "chromeware:bionic_joints",
+   "required": false
+  },
+  {
+   "id": "chromeware:black_mamba",
+   "required": false
+  },
+  {
+   "id": "chromeware:blood_pump",
+   "required": false
+  },
+  {
+   "id": "chromeware:body",
+   "required": false
+  },
+  {
+   "id": "chromeware:built_in_cooker",
+   "required": false
+  },
+  {
+   "id": "chromeware:camillo_ram_manager",
+   "required": false
+  },
+  {
+   "id": "chromeware:carapace",
+   "required": false
+  },
+  {
+   "id": "chromeware:carapace_front_plate",
+   "required": false
+  },
+  {
+   "id": "chromeware:chitin",
+   "required": false
+  },
+  {
+   "id": "chromeware:chrome_compressor",
+   "required": false
+  },
+  {
+   "id": "chromeware:clairvoyant",
+   "required": false
+  },
+  {
+   "id": "chromeware:clutch_padding",
+   "required": false
+  },
+  {
+   "id": "chromeware:cockatrice",
+   "required": false
+  },
+  {
+   "id": "chromeware:cogito_lattice",
+   "required": false
+  },
+  {
+   "id": "chromeware:countershell",
+   "required": false
+  },
+  {
+   "id": "chromeware:cox_2_cybersomatic_optimizer",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyber_arm",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyber_head",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyber_leg",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyber_torso",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck_arasaka",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck_biotech",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck_canto",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck_microcyber",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck_netdriver",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck_paraline",
+   "required": false
+  },
+  {
+   "id": "chromeware:cyberdeck_rippler",
+   "required": false
+  },
+  {
+   "id": "chromeware:deep_field_visual_interface",
+   "required": false
+  },
+  {
+   "id": "chromeware:dense_marrow",
+   "required": false
+  },
+  {
+   "id": "chromeware:doomsayer",
+   "required": false
+  },
+  {
+   "id": "chromeware:electromag_recycler",
+   "required": false
+  },
+  {
+   "id": "chromeware:epimorphic_skeleton",
+   "required": false
+  },
+  {
+   "id": "chromeware:feedback_circuit",
+   "required": false
+  },
+  {
+   "id": "chromeware:feen_x",
+   "required": false
+  },
+  {
+   "id": "chromeware:fortified_ankles",
+   "required": false
+  },
+  {
+   "id": "chromeware:gorilla_arms",
+   "required": false
+  },
+  {
+   "id": "chromeware:gorilla_feedbacker",
+   "required": false
+  },
+  {
+   "id": "chromeware:gorilla_jackhammer",
+   "required": false
+  },
+  {
+   "id": "chromeware:gorilla_manhandler",
+   "required": false
+  },
+  {
+   "id": "chromeware:handle_wrap",
+   "required": false
+  },
+  {
+   "id": "chromeware:heal_on_kill",
+   "required": false
+  },
+  {
+   "id": "chromeware:heatsink",
+   "required": false
+  },
+  {
+   "id": "chromeware:ice_black",
+   "required": false
+  },
+  {
+   "id": "chromeware:ice_blue",
+   "required": false
+  },
+  {
+   "id": "chromeware:ice_green",
+   "required": false
+  },
+  {
+   "id": "chromeware:ice_purple",
+   "required": false
+  },
+  {
+   "id": "chromeware:ice_traceback",
+   "required": false
+  },
+  {
+   "id": "chromeware:ice_yellow",
+   "required": false
+  },
+  {
+   "id": "chromeware:identity_scrambler",
+   "required": false
+  },
+  {
+   "id": "chromeware:immovable_force",
+   "required": false
+  },
+  {
+   "id": "chromeware:immuno_pump",
+   "required": false
+  },
+  {
+   "id": "chromeware:incomplete_augment",
+   "required": false
+  },
+  {
+   "id": "chromeware:isometric_stabilizer",
+   "required": false
+  },
+  {
+   "id": "chromeware:jenkins_reverse",
+   "required": false
+  },
+  {
+   "id": "chromeware:jenkins_tendons",
+   "required": false
+  },
+  {
+   "id": "chromeware:kinetic_frame",
+   "required": false
+  },
+  {
+   "id": "chromeware:kiroshi_optics",
+   "required": false
+  },
+  {
+   "id": "chromeware:kiroshi_zoom",
+   "required": false
+  },
+  {
+   "id": "chromeware:leeroy_ligament_system",
+   "required": false
+  },
+  {
+   "id": "chromeware:limiter",
+   "required": false
+  },
+  {
+   "id": "chromeware:lynx_climbing_soles",
+   "required": false
+  },
+  {
+   "id": "chromeware:lynx_paws",
+   "required": false
+  },
+  {
+   "id": "chromeware:lynx_stabilizer",
+   "required": false
+  },
+  {
+   "id": "chromeware:mantis_blades",
+   "required": false
+  },
+  {
+   "id": "chromeware:mantis_long_long_man",
+   "required": false
+  },
+  {
+   "id": "chromeware:mantis_spin_to_win",
+   "required": false
+  },
+  {
+   "id": "chromeware:mantis_wallclimber",
+   "required": false
+  },
+  {
+   "id": "chromeware:memory_boost",
+   "required": false
+  },
+  {
+   "id": "chromeware:microgenerator",
+   "required": false
+  },
+  {
+   "id": "chromeware:microrotors",
+   "required": false
+  },
+  {
+   "id": "chromeware:military_grade_immunosuppressant",
+   "required": false
+  },
+  {
+   "id": "chromeware:monowire",
+   "required": false
+  },
+  {
+   "id": "chromeware:neofiber",
+   "required": false
+  },
+  {
+   "id": "chromeware:optical_camo",
+   "required": false
+  },
+  {
+   "id": "chromeware:os_automatic_activation",
+   "required": false
+  },
+  {
+   "id": "chromeware:os_chargeback",
+   "required": false
+  },
+  {
+   "id": "chromeware:overclock",
+   "required": false
+  },
+  {
+   "id": "chromeware:pain_editor",
+   "required": false
+  },
+  {
+   "id": "chromeware:painducer",
+   "required": false
+  },
+  {
+   "id": "chromeware:para_bellum",
+   "required": false
+  },
+  {
+   "id": "chromeware:peripheral_inverse",
+   "required": false
+  },
+  {
+   "id": "chromeware:projectile_launch_system",
+   "required": false
+  },
+  {
+   "id": "chromeware:proxishield",
+   "required": false
+  },
+  {
+   "id": "chromeware:quantum_tuner",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_bait",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_bait_t2",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_bait_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_bait_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_bait_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_blackwall_gateway",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_contagion",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_contagion_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_contagion_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_contagion_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cripple_movement",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cripple_movement_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cripple_movement_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cripple_movement_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cyberpsychosis",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cyberpsychosis_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cyberware_malfunction",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cyberware_malfunction_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cyberware_malfunction_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_cyberware_malfunction_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_detonate_grenade",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_detonate_grenade_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_memory_wipe",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_memory_wipe_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_memory_wipe_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_overheat",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_overheat_t2",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_overheat_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_overheat_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_overheat_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_reboot_optics",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_reboot_optics_t2",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_reboot_optics_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_reboot_optics_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_reboot_optics_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_request_backup",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_request_backup_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_request_backup_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_request_backup_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_short_circuit",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_short_circuit_t2",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_short_circuit_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_short_circuit_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_short_circuit_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_suicide",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_suicide_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_synapse_burnout",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_synapse_burnout_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_synapse_burnout_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_system_collapse",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_weapon_glitch",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_weapon_glitch_t3",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_weapon_glitch_t4",
+   "required": false
+  },
+  {
+   "id": "chromeware:quickhack_weapon_glitch_t5",
+   "required": false
+  },
+  {
+   "id": "chromeware:ram_reallocator",
+   "required": false
+  },
+  {
+   "id": "chromeware:ram_recoup",
+   "required": false
+  },
+  {
+   "id": "chromeware:rangeguard",
+   "required": false
+  },
+  {
+   "id": "chromeware:rara_avis",
+   "required": false
+  },
+  {
+   "id": "chromeware:reflex_tuner",
+   "required": false
+  },
+  {
+   "id": "chromeware:reinforced_tendons",
+   "required": false
+  },
+  {
+   "id": "chromeware:revulsor",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan_apogee",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan_blink",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan_falcon",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan_fast_forward",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan_limitbreaker",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan_warp_dancer",
+   "required": false
+  },
+  {
+   "id": "chromeware:sandevistan_zetatech",
+   "required": false
+  },
+  {
+   "id": "chromeware:scar_coalescer",
+   "required": false
+  },
+  {
+   "id": "chromeware:scarab",
+   "required": false
+  },
+  {
+   "id": "chromeware:self_ice",
+   "required": false
+  },
+  {
+   "id": "chromeware:sentry",
+   "required": false
+  },
+  {
+   "id": "chromeware:severed_limb",
+   "required": false
+  },
+  {
+   "id": "chromeware:shock_absorber",
+   "required": false
+  },
+  {
+   "id": "chromeware:shock_n_awe",
+   "required": false
+  },
+  {
+   "id": "chromeware:spring_joints",
+   "required": false
+  },
+  {
+   "id": "chromeware:stabber",
+   "required": false
+  },
+  {
+   "id": "chromeware:stalker",
+   "required": false
+  },
+  {
+   "id": "chromeware:standard_grade_immunosuppressant",
+   "required": false
+  },
+  {
+   "id": "chromeware:subdermal_armor",
+   "required": false
+  },
+  {
+   "id": "chromeware:tendons_extra_reserve",
+   "required": false
+  },
+  {
+   "id": "chromeware:the_oracle",
+   "required": false
+  },
+  {
+   "id": "chromeware:threat_evac",
+   "required": false
+  },
+  {
+   "id": "chromeware:time_clock",
+   "required": false
+  },
+  {
+   "id": "chromeware:titanium_bones",
+   "required": false
+  },
+  {
+   "id": "chromeware:trajectory_analysis",
+   "required": false
+  },
+  {
+   "id": "chromeware:tyrosine_injector",
+   "required": false
+  },
+  {
+   "id": "chromeware:universal_booster",
+   "required": false
+  },
+  {
+   "id": "chromeware:visual_cortex_support",
+   "required": false
+  },
+  {
+   "id": "chromeware:zetatech_berserk",
+   "required": false
+  },
+  {
+   "id": "citadel:effect_item",
+   "required": false
+  },
+  {
+   "id": "citadel:fancy_item",
+   "required": false
+  },
+  {
+   "id": "citadel:icon_item",
+   "required": false
+  },
+  {
+   "id": "cmpackagecouriers:location_transmitter",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:filled_waterskin",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:goat_fur_boots",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:goat_fur_helmet",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:soulspring_lamp",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:thermometer",
+   "required": false
+  },
+  {
+   "id": "companions:blade_arm",
+   "required": false
+  },
+  {
+   "id": "companions:eternal_lighter",
+   "required": false
+  },
+  {
+   "id": "companions:holy_robe_mask",
+   "required": false
+  },
+  {
+   "id": "companions:hourglass",
+   "required": false
+  },
+  {
+   "id": "companions:mage_hat",
+   "required": false
+  },
+  {
+   "id": "companions:mutant_arm",
+   "required": false
+  },
+  {
+   "id": "companions:shadow_bell",
+   "required": false
+  },
+  {
+   "id": "companions:whip_arm",
+   "required": false
+  },
+  {
+   "id": "compatdelight:bamboo_knife",
+   "required": false
+  },
+  {
+   "id": "corpsebutbetter:curios_inventory",
+   "required": false
+  },
+  {
+   "id": "create:cardboard_package_10x12",
+   "required": false
+  },
+  {
+   "id": "create:cardboard_package_10x8",
+   "required": false
+  },
+  {
+   "id": "create:cardboard_package_12x10",
+   "required": false
+  },
+  {
+   "id": "create:cardboard_package_12x12",
+   "required": false
+  },
+  {
+   "id": "create:extendo_grip",
+   "required": false
+  },
+  {
+   "id": "create:goggles",
+   "required": false
+  },
+  {
+   "id": "create:handheld_worldshaper",
+   "required": false
+  },
+  {
+   "id": "create:incomplete_precision_mechanism",
+   "required": false
+  },
+  {
+   "id": "create:incomplete_track",
+   "required": false
+  },
+  {
+   "id": "create:linked_controller",
+   "required": false
+  },
+  {
+   "id": "create:rare_creeper_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_darcy_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_evan_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_jinx_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_kryppers_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_simi_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_starlotte_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_thunder_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_up_package",
+   "required": false
+  },
+  {
+   "id": "create:rare_vector_package",
+   "required": false
+  },
+  {
+   "id": "create:shopping_list",
+   "required": false
+  },
+  {
+   "id": "create:super_glue",
+   "required": false
+  },
+  {
+   "id": "create:unprocessed_obsidian_sheet",
+   "required": false
+  },
+  {
+   "id": "create:wand_of_symmetry",
+   "required": false
+  },
+  {
+   "id": "create_factory_logistics:composite_package",
+   "required": false
+  },
+  {
+   "id": "create_factory_logistics:copper_jar_package_8x8",
+   "required": false
+  },
+  {
+   "id": "create_factory_logistics:incomplete_fluid_mechanism",
+   "required": false
+  },
+  {
+   "id": "create_mobile_packages:mobile_packager",
+   "required": false
+  },
+  {
+   "id": "create_mobile_packages:portable_stock_ticker",
+   "required": false
+  },
+  {
+   "id": "create_new_age:incomplete_enchanted_golden_apple",
+   "required": false
+  },
+  {
+   "id": "create_new_age:incomplete_fuel",
+   "required": false
+  },
+  {
+   "id": "create_new_age:incomplete_reactor_casing",
+   "required": false
+  },
+  {
+   "id": "create_new_age:incomplete_wire",
+   "required": false
+  },
+  {
+   "id": "create_radar:binoculars",
+   "required": false
+  },
+  {
+   "id": "create_sa:block_picker",
+   "required": false
+  },
+  {
+   "id": "create_sa:brass_drone_item",
+   "required": false
+  },
+  {
+   "id": "create_sa:chains",
+   "required": false
+  },
+  {
+   "id": "create_sa:copper_magnet",
+   "required": false
+  },
+  {
+   "id": "create_sa:creative_filling_tank",
+   "required": false
+  },
+  {
+   "id": "create_sa:drone_controller",
+   "required": false
+  },
+  {
+   "id": "create_sa:flamethrower",
+   "required": false
+  },
+  {
+   "id": "create_sa:grapplin_whisk",
+   "required": false
+  },
+  {
+   "id": "create_sa:incomplete_heat_engine",
+   "required": false
+  },
+  {
+   "id": "create_sa:incomplete_hydraulic_engine",
+   "required": false
+  },
+  {
+   "id": "create_sa:incomplete_steam_engine",
+   "required": false
+  },
+  {
+   "id": "create_sa:incomplete_web",
+   "required": false
+  },
+  {
+   "id": "create_sa:large_filling_tank",
+   "required": false
+  },
+  {
+   "id": "create_sa:large_fueling_tank",
+   "required": false
+  },
+  {
+   "id": "create_sa:medium_filling_tank",
+   "required": false
+  },
+  {
+   "id": "create_sa:medium_fueling_tank",
+   "required": false
+  },
+  {
+   "id": "create_sa:small_filling_tank",
+   "required": false
+  },
+  {
+   "id": "create_sa:small_fueling_tank",
+   "required": false
+  },
+  {
+   "id": "createadditionallogistics:sales_ledger",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:block_armor_inspection_tool",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:gas_mask",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:partial_bronze_autocannon_breech_extractor",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:partial_cast_iron_autocannon_breech_extractor",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:partial_recoil_spring",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:partial_steel_autocannon_breech_extractor",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:partially_filled_autocannon_cartridge",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:partially_formed_autocannon_cartridge",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:partially_formed_big_cartridge",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:worm",
+   "required": false
+  },
+  {
+   "id": "createrailwaysnavigator:navigator",
+   "required": false
+  },
+  {
+   "id": "createteleporters:adv_tplink",
+   "required": false
+  },
+  {
+   "id": "createteleporters:pocket_dimension_remote",
+   "required": false
+  },
+  {
+   "id": "createteleporters:tp_link",
+   "required": false
+  },
+  {
+   "id": "crittersandcompanions:acorn_hat",
+   "required": false
+  },
+  {
+   "id": "crittersandcompanions:diamond_dragonfly_armor",
+   "required": false
+  },
+  {
+   "id": "crittersandcompanions:gold_dragonfly_armor",
+   "required": false
+  },
+  {
+   "id": "crittersandcompanions:iron_dragonfly_armor",
+   "required": false
+  },
+  {
+   "id": "crittersandcompanions:netherite_dragonfly_armor",
+   "required": false
+  },
+  {
+   "id": "cuffed:fork",
+   "required": false
+  },
+  {
+   "id": "cuffed:fuzzy_handcuffs",
+   "required": false
+  },
+  {
+   "id": "cuffed:handcuffs",
+   "required": false
+  },
+  {
+   "id": "cuffed:knife",
+   "required": false
+  },
+  {
+   "id": "cuffed:lockpick",
+   "required": false
+  },
+  {
+   "id": "cuffed:possessions_box",
+   "required": false
+  },
+  {
+   "id": "cuffed:prisoner_tag",
+   "required": false
+  },
+  {
+   "id": "cuffed:shackles",
+   "required": false
+  },
+  {
+   "id": "cuffed:spoon",
+   "required": false
+  },
+  {
+   "id": "cuffed:weighted_anchor",
+   "required": false
+  },
+  {
+   "id": "dacxirons:blazymancer_hood",
+   "required": false
+  },
+  {
+   "id": "dacxirons:blessed_priest_boots",
+   "required": false
+  },
+  {
+   "id": "dacxirons:blessed_priest_hood",
+   "required": false
+  },
+  {
+   "id": "dacxirons:crimson_wizard_boots",
+   "required": false
+  },
+  {
+   "id": "dacxirons:crimson_wizard_hood",
+   "required": false
+  },
+  {
+   "id": "dacxirons:divine_manuscript_spell_book",
+   "required": false
+  },
+  {
+   "id": "dacxirons:ebony_wizard_boots",
+   "required": false
+  },
+  {
+   "id": "dacxirons:ebony_wizard_hood",
+   "required": false
+  },
+  {
+   "id": "dacxirons:gillager_spell_book",
+   "required": false
+  },
+  {
+   "id": "delightful:skyroot_knife",
+   "required": false
+  },
+  {
+   "id": "desert:dry_wand",
+   "required": false
+  },
+  {
+   "id": "desert:hell_embers",
+   "required": false
+  },
+  {
+   "id": "desert:sandshaper",
+   "required": false
+  },
+  {
+   "id": "desert:wand_o_grass",
+   "required": false
+  },
+  {
+   "id": "desert:wand_o_grass_no_dunes",
+   "required": false
+  },
+  {
+   "id": "dinnerware:gold_tray",
+   "required": false
+  },
+  {
+   "id": "dinnerware:iron_tray",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:copper_detonator",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:mendstone_chalk",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:repulsor",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:scorcher",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:skull_of_chaos",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:zone_wand",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:avarice_mask_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bloodymancer_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bronze_dagger",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:champion_belt",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cobalt_dagger",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:compat",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cursed_lamp",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:flaming_gloves",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:golden_sickle",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:hood_of_shame_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:hunter_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:hunter_cape",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:iron_dagger",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:mantle_of_the_demon_king_boots",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:mantle_of_the_demon_king_helmet",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:silver_shovel",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:slimy_knife",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:totem_of_sacrifice",
+   "required": false
+  },
+  {
+   "id": "echovoids:dash_item",
+   "required": false
+  },
+  {
+   "id": "echovoids:gum",
+   "required": false
+  },
+  {
+   "id": "echovoids:neon_gum",
+   "required": false
+  },
+  {
+   "id": "echovoids:squarrry_gum",
+   "required": false
+  },
+  {
+   "id": "endertrigon:dragon_horn",
+   "required": false
+  },
+  {
+   "id": "etched:album_cover",
+   "required": false
+  },
+  {
+   "id": "etched:boombox",
+   "required": false
+  },
+  {
+   "id": "exposure:album",
+   "required": false
+  },
+  {
+   "id": "exposure:camera",
+   "required": false
+  },
+  {
+   "id": "exposure:chromatic_sheet",
+   "required": false
+  },
+  {
+   "id": "exposure:signed_album",
+   "required": false
+  },
+  {
+   "id": "exposure_polaroid:instant_camera",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:wandering_wizard_boots",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:wandering_wizard_helmet",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:compost",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:golden_knife",
+   "required": false
+  },
+  {
+   "id": "festive_delight:festive_chicken_block",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:blocks_banner",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:creative_pad",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:framed_blocks_banner",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:hammer",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:items_banner",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:magnifying_glass",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:protractor",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:ruler",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:tweezer",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:amadou_cap",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:handbasket",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:strop",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:tapper",
+   "required": false
+  },
+  {
+   "id": "ftbquests:custom_icon",
+   "required": false
+  },
+  {
+   "id": "ftbquests:missing_item",
+   "required": false
+  },
+  {
+   "id": "gauntlets:gold_gauntlet",
+   "required": false
+  },
+  {
+   "id": "gauntlets:iron_gauntlet",
+   "required": false
+  },
+  {
+   "id": "gtbcs_spell_lib:gsl_example_lore_item",
+   "required": false
+  },
+  {
+   "id": "gtbcs_spell_lib:shader_debug_item",
+   "required": false
+  },
+  {
+   "id": "handcrafted:hammer",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:oil_can",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:farmers_hat",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:watering_can",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:top_hat",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:witch_hat",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:fire_dragon_priest_boots",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:fire_dragon_priest_helmet",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:ice_dragon_priest_boots",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:ice_dragon_priest_helmet",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:lightning_dragon_priest_boots",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:lightning_dragon_priest_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:amphithere_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:cockatrice_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:cyclops_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:deathworm_gauntlet_red",
+   "required": false
+  },
+  {
+   "id": "iceandfire:deathworm_gauntlet_white",
+   "required": false
+  },
+  {
+   "id": "iceandfire:deathworm_gauntlet_yellow",
+   "required": false
+  },
+  {
+   "id": "iceandfire:diamond_hippogryph_armor",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_flute",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_horn",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_skull_fire",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_skull_ice",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_skull_lightning",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_stick",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_amythest",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_black",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_blue",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_bronze",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_copper",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_electric",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_gray",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_green",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_red",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_sapphire",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_silver",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonegg_white",
+   "required": false
+  },
+  {
+   "id": "iceandfire:fishing_spear",
+   "required": false
+  },
+  {
+   "id": "iceandfire:forest_troll_leather_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:forest_troll_leather_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frost_troll_leather_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frost_troll_leather_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:gold_hippogryph_armor",
+   "required": false
+  },
+  {
+   "id": "iceandfire:gorgon_head",
+   "required": false
+  },
+  {
+   "id": "iceandfire:hippocampus_slapper",
+   "required": false
+  },
+  {
+   "id": "iceandfire:hippogryph_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:hydra_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:iron_hippogryph_armor",
+   "required": false
+  },
+  {
+   "id": "iceandfire:mountain_troll_leather_boots",
+   "required": false
+  },
+  {
+   "id": "iceandfire:mountain_troll_leather_helmet",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_desert_swarm",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_jungle_swarm",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_wand",
+   "required": false
+  },
+  {
+   "id": "iceandfire:seaserpent_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:siren_flute",
+   "required": false
+  },
+  {
+   "id": "iceandfire:stone_statue",
+   "required": false
+  },
+  {
+   "id": "iceandfire:stymphalian_skull",
+   "required": false
+  },
+  {
+   "id": "iceandfire:troll_skull",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:flower_crown",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:steel_wool",
+   "required": false
+  },
+  {
+   "id": "indestructible_blocks:destructibility_editor",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:blaze_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:chronicle",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cinderous_soulcaller",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:copper_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cursed_doll_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:diamond_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:dragonskin_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:druidic_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:electromancer_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:electromancer_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:evoker_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:fire_ale",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:gold_crown",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:gold_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:hither_thither_wand",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:ice_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:iron_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:legendary_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:necronomicon_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:netherite_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:plagued_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:plagued_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:priest_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:priest_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:rotten_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:shadowwalker_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:shadowwalker_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:tarnished_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:villager_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wandering_magician_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wandering_magician_helmet",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wimpy_spell_book",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_boots",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_hat",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_helmet",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:executioner_hood_helmet",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:molten_coal",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:nether_beast_totem",
+   "required": false
+  },
+  {
+   "id": "luminousworld:beast_totem",
+   "required": false
+  },
+  {
+   "id": "luminousworld:beastiary",
+   "required": false
+  },
+  {
+   "id": "luminousworld:bone_rattle",
+   "required": false
+  },
+  {
+   "id": "luminousworld:butterfly_net",
+   "required": false
+  },
+  {
+   "id": "luminousworld:dirt_ball_item",
+   "required": false
+  },
+  {
+   "id": "luminousworld:enchanted_root",
+   "required": false
+  },
+  {
+   "id": "luminousworld:frigid_horn",
+   "required": false
+  },
+  {
+   "id": "luminousworld:ironhammer",
+   "required": false
+  },
+  {
+   "id": "luminousworld:phoenix_fire_ball",
+   "required": false
+  },
+  {
+   "id": "luminousworld:vipertooth",
+   "required": false
+  },
+  {
+   "id": "luminousworld:wind_ball",
+   "required": false
+  },
+  {
+   "id": "mca:amber_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:amber_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:aqua_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:baby_boy",
+   "required": false
+  },
+  {
+   "id": "mca:baby_girl",
+   "required": false
+  },
+  {
+   "id": "mca:beige_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:beige_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:black_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:blue_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:brown_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:comb",
+   "required": false
+  },
+  {
+   "id": "mca:coral_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:coral_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:cyan_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:forest_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:ginger_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:gray_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:green_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:indigo_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_blue_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:light_gray_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:lime_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:magenta_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:maroon_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:mint_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:navy_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:needle_and_thread",
+   "required": false
+  },
+  {
+   "id": "mca:olive_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:olive_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:orange_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:pink_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:purple_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:red_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:rose_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:sirben_baby_boy",
+   "required": false
+  },
+  {
+   "id": "mca:sirben_baby_girl",
+   "required": false
+  },
+  {
+   "id": "mca:slate_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:slate_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:tan_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:teal_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:verdant_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:villager_tracker",
+   "required": false
+  },
+  {
+   "id": "mca:white_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:white_warped_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_acacia_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_bamboo_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_birch_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_cherry_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_crimson_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_dark_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_jungle_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_mangrove_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_oak_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_spruce_crib",
+   "required": false
+  },
+  {
+   "id": "mca:yellow_warped_crib",
+   "required": false
+  },
+  {
+   "id": "meadow:fur_boots",
+   "required": false
+  },
+  {
+   "id": "meadow:fur_helmet",
+   "required": false
+  },
+  {
+   "id": "messenger_crow:crow_skull_mask_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:bundle",
+   "required": false
+  },
+  {
+   "id": "minecraft:carrot_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "minecraft:debug_stick",
+   "required": false
+  },
+  {
+   "id": "minecraft:goat_horn",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather_helmet",
+   "required": false
+  },
+  {
+   "id": "minecraft:shulker_shell",
+   "required": false
+  },
+  {
+   "id": "minecraft:spyglass",
+   "required": false
+  },
+  {
+   "id": "minecraft:totem_of_undying",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_fungus_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_shovel",
+   "required": false
+  },
+  {
+   "id": "miners_delight:milk_cup",
+   "required": false
+  },
+  {
+   "id": "miners_delight:water_cup",
+   "required": false
+  },
+  {
+   "id": "mo_bubbles:bubble_net",
+   "required": false
+  },
+  {
+   "id": "mo_bubbles:bubble_wand",
+   "required": false
+  },
+  {
+   "id": "mo_bubbles:golden_bubble_wand",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:captured_grottol",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:elokosa_paw_crescent",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:elokosa_paw_full",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:elokosa_paw_gibbous",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:elokosa_paw_half",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:elokosa_paw_new",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:geomancer_beads",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:geomancer_sandals",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:grant_suns_blessing",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:sand_rake",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_mask_bliss",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_mask_faith",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_mask_fear",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_mask_fury",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_mask_misery",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:umvuthana_mask_rage",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:raw_stuffed_hoglin",
+   "required": false
+  },
+  {
+   "id": "netherexp:skull_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "nethervinery:crimson_nether_bag",
+   "required": false
+  },
+  {
+   "id": "nethervinery:warped_nether_bag",
+   "required": false
+  },
+  {
+   "id": "nirvana:bong",
+   "required": false
+  },
+  {
+   "id": "nirvana:deerstalker",
+   "required": false
+  },
+  {
+   "id": "nirvana:herbal_salve",
+   "required": false
+  },
+  {
+   "id": "nirvana:joint",
+   "required": false
+  },
+  {
+   "id": "nirvana:old_pipe",
+   "required": false
+  },
+  {
+   "id": "nirvana:stuffed_pipe",
+   "required": false
+  },
+  {
+   "id": "nirvana:suspicious_pipe",
+   "required": false
+  },
+  {
+   "id": "numismatics_utils:bank_meter",
+   "required": false
+  },
+  {
+   "id": "numismatics_utils:portable_bank_terminal",
+   "required": false
+  },
+  {
+   "id": "powergrid:electrobaton",
+   "required": false
+  },
+  {
+   "id": "powergrid:incomplete_battery",
+   "required": false
+  },
+  {
+   "id": "powergrid:incomplete_bjt_npn",
+   "required": false
+  },
+  {
+   "id": "powergrid:incomplete_bjt_pnp",
+   "required": false
+  },
+  {
+   "id": "powergrid:incomplete_circuit",
+   "required": false
+  },
+  {
+   "id": "powergrid:incomplete_electrical_gizmo",
+   "required": false
+  },
+  {
+   "id": "powergrid:incomplete_solar_panel",
+   "required": false
+  },
+  {
+   "id": "powergrid:incomplete_unetched_circuit",
+   "required": false
+  },
+  {
+   "id": "powergrid:multimeter",
+   "required": false
+  },
+  {
+   "id": "ptd:black_liquid",
+   "required": false
+  },
+  {
+   "id": "ptd:bloodbottle",
+   "required": false
+  },
+  {
+   "id": "ptd:matter",
+   "required": false
+  },
+  {
+   "id": "ptd:mysteriousfluid",
+   "required": false
+  },
+  {
+   "id": "ptd:philosopher_stone",
+   "required": false
+  },
+  {
+   "id": "ptd:shattered_philosopher_stone",
+   "required": false
+  },
+  {
+   "id": "quark:abacus",
+   "required": false
+  },
+  {
+   "id": "quark:forgotten_hat",
+   "required": false
+  },
+  {
+   "id": "quark:hammer",
+   "required": false
+  },
+  {
+   "id": "quark:pickarang",
+   "required": false
+  },
+  {
+   "id": "quark:trowel",
+   "required": false
+  },
+  {
+   "id": "railways:amber_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:amber_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:aqua_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:aqua_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:beige_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:beige_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:black_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:black_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:black_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:blue_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:blue_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:blue_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:brown_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:brown_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:brown_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:chartreuse_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:coral_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:coral_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:cyan_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:cyan_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:cyan_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:diorite_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:dripstone_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:forest_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:forest_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:ginger_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:ginger_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:granite_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:gray_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:gray_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:gray_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:green_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:green_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:green_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:indigo_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:indigo_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:light_blue_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:light_blue_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:light_blue_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:light_gray_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:light_gray_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:light_gray_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:lime_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:lime_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:lime_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:limestone_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:magenta_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:magenta_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:magenta_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:maroon_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:maroon_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:maroon_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:mint_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:mint_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:navy_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:navy_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:ochrum_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:olive_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:olive_green_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:olive_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:orange_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:orange_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:orange_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:pine_green_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:pink_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:pink_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:pink_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:purple_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:purple_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:purple_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:red_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:red_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:red_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:rose_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:rose_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:royal_blue_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:sandy_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:scorchia_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:sea_green_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:slate_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:slate_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:tan_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:tan_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:teal_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:teal_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_acacia",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_acacia_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_acacia_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_bamboo",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_bamboo_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_bamboo_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_birch",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_birch_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_birch_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_blackstone",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_blackstone_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_blackstone_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_cherry",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_cherry_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_cherry_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_create_andesite_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_create_andesite_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_crimson",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_crimson_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_crimson_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_dark_oak",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_dark_oak_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_dark_oak_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_ender",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_ender_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_ender_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_jungle",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_jungle_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_jungle_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_mangrove",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_mangrove_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_mangrove_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_monorail",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_oak",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_oak_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_oak_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_phantom",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_ancient",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_ancient_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_ancient_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_azalea",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_azalea_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_azalea_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_blossom",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_blossom_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_quark_blossom_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_spruce",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_spruce_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_spruce_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_stripped_bamboo",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_stripped_bamboo_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_stripped_bamboo_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_tieless",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_tieless_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_tieless_wide",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_warped",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_warped_narrow",
+   "required": false
+  },
+  {
+   "id": "railways:track_incomplete_warped_wide",
+   "required": false
+  },
+  {
+   "id": "railways:tuff_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:turquoise_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:verdant_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:verdant_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:vermilion_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:white_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:white_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:white_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "railways:yellow_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:yellow_incomplete_conductor_cap",
+   "required": false
+  },
+  {
+   "id": "railways:yellow_paint_pitcher",
+   "required": false
+  },
+  {
+   "id": "ratatouille:chef_hat",
+   "required": false
+  },
+  {
+   "id": "ratatouille:chef_hat_with_goggles",
+   "required": false
+  },
+  {
+   "id": "ratatouille:unprocessed_mature_matter_fold",
+   "required": false
+  },
+  {
+   "id": "ratatouille:unprocessed_ripen_matter_fold",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:unprocessed_cola",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:unprocessed_hotcake_meal",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:unprocessed_raw_apple_pie",
+   "required": false
+  },
+  {
+   "id": "realmrpg_balloons:balloon_clock",
+   "required": false
+  },
+  {
+   "id": "redeco:hammer",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:package",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:television_remote",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_medley",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:dark_bell_pepper_medley",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:pale_bell_pepper_medley",
+   "required": false
+  },
+  {
+   "id": "scarlet_king:banishing_chains",
+   "required": false
+  },
+  {
+   "id": "scarlet_king:scarlet_crown",
+   "required": false
+  },
+  {
+   "id": "scarlet_king:scarlet_king_trigger_item",
+   "required": false
+  },
+  {
+   "id": "sereneseasons:calendar",
+   "required": false
+  },
+  {
+   "id": "simpleradio:spuddie_talkie",
+   "required": false
+  },
+  {
+   "id": "simpleradio:transceiver",
+   "required": false
+  },
+  {
+   "id": "simpleradio:walkie_talkie",
+   "required": false
+  },
+  {
+   "id": "simplycataclysm:ignitium_sai",
+   "required": false
+  },
+  {
+   "id": "simplymore:diamond_dagger",
+   "required": false
+  },
+  {
+   "id": "simplymore:gold_backhand_blade",
+   "required": false
+  },
+  {
+   "id": "simplymore:gold_deer_horns",
+   "required": false
+  },
+  {
+   "id": "simplymore:gold_khopesh",
+   "required": false
+  },
+  {
+   "id": "simplymore:gold_quarterstaff",
+   "required": false
+  },
+  {
+   "id": "simplymore:netherfused_carver",
+   "required": false
+  },
+  {
+   "id": "simplymore:runefused_carver",
+   "required": false
+  },
+  {
+   "id": "simplymore:scarab_roller",
+   "required": false
+  },
+  {
+   "id": "simplyswords:contained_remnant",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_chakram",
+   "required": false
+  },
+  {
+   "id": "simplyswords:gold_rapier",
+   "required": false
+  },
+  {
+   "id": "simplyswords:netherite_sai",
+   "required": false
+  },
+  {
+   "id": "simplyswords:tampered_remnant",
+   "required": false
+  },
+  {
+   "id": "simplytents:black_half_tent_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:black_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:black_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:blue_half_tent_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:blue_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:blue_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:brown_half_tent_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:brown_tent_corner_on_han",
+   "required": false
+  },
+  {
+   "id": "simplytents:brown_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:brown_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:cyan_half_tent_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:cyan_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:cyan_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:green_half_tent_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:green_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:green_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:grey_half_tent_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:grey_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:grey_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_light_grey_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_lime_green_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_magenta_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_orange_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_pink_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_purple_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_red_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_white_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:half_tent_yellow_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:light_blue_half_tent_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:light_blue_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:light_blue_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:light_grey_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:light_grey_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:lime_green_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:lime_green_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:magenta_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:magenta_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:orange_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:orange_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:pink_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:pink_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:purple_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:purple_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:red_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:red_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:tent_lock",
+   "required": false
+  },
+  {
+   "id": "simplytents:white_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:white_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:yellow_tent_roof_on_hand",
+   "required": false
+  },
+  {
+   "id": "simplytents:yellow_tenton_hand",
+   "required": false
+  },
+  {
+   "id": "smallships:copper_plating",
+   "required": false
+  },
+  {
+   "id": "smallships:cotton_sails",
+   "required": false
+  },
+  {
+   "id": "smallships:iron_scantlings",
+   "required": false
+  },
+  {
+   "id": "spawn:captured_octopus",
+   "required": false
+  },
+  {
+   "id": "spawn:casting_net",
+   "required": false
+  },
+  {
+   "id": "spawn:clam",
+   "required": false
+  },
+  {
+   "id": "spawn:coastal_crab_claw",
+   "required": false
+  },
+  {
+   "id": "spawn:dodo_translator",
+   "required": false
+  },
+  {
+   "id": "spawn:spawn",
+   "required": false
+  },
+  {
+   "id": "sullysmod:jade_shield",
+   "required": false
+  },
+  {
+   "id": "sullysmod:lost_crown",
+   "required": false
+  },
+  {
+   "id": "sullysmod:miners_helmet",
+   "required": false
+  },
+  {
+   "id": "sullysmod:primitive_knife",
+   "required": false
+  },
+  {
+   "id": "sullysmod:small_dented_helmet",
+   "required": false
+  },
+  {
+   "id": "sullysmod:tortoise_shell",
+   "required": false
+  },
+  {
+   "id": "supplementaries:bubble_blower",
+   "required": false
+  },
+  {
+   "id": "supplementaries:flute",
+   "required": false
+  },
+  {
+   "id": "supplementaries:quiver",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_spool",
+   "required": false
+  },
+  {
+   "id": "tfmg:centrifuge",
+   "required": false
+  },
+  {
+   "id": "tfmg:constantan_spool",
+   "required": false
+  },
+  {
+   "id": "tfmg:copper_electrode",
+   "required": false
+  },
+  {
+   "id": "tfmg:copper_spool",
+   "required": false
+  },
+  {
+   "id": "tfmg:debug_cinderblock",
+   "required": false
+  },
+  {
+   "id": "tfmg:deposit_item",
+   "required": false
+  },
+  {
+   "id": "tfmg:electromagnetic_coil",
+   "required": false
+  },
+  {
+   "id": "tfmg:empty_spool",
+   "required": false
+  },
+  {
+   "id": "tfmg:fire_extinguisher",
+   "required": false
+  },
+  {
+   "id": "tfmg:flamethrower",
+   "required": false
+  },
+  {
+   "id": "tfmg:graphite_electrode",
+   "required": false
+  },
+  {
+   "id": "tfmg:mixer_blade",
+   "required": false
+  },
+  {
+   "id": "tfmg:oil_can",
+   "required": false
+  },
+  {
+   "id": "tfmg:transmission",
+   "required": false
+  },
+  {
+   "id": "tfmg:unfinished_capacitor",
+   "required": false
+  },
+  {
+   "id": "tfmg:unfinished_circuit_board",
+   "required": false
+  },
+  {
+   "id": "tfmg:unfinished_electric_motor",
+   "required": false
+  },
+  {
+   "id": "tfmg:unfinished_generator",
+   "required": false
+  },
+  {
+   "id": "tfmg:unfinished_potentiometer",
+   "required": false
+  },
+  {
+   "id": "tfmg:unfinished_steel_mechanism",
+   "required": false
+  },
+  {
+   "id": "tfmg:unfinished_transistor",
+   "required": false
+  },
+  {
+   "id": "tfmg:unprocessed_heavy_plate",
+   "required": false
+  },
+  {
+   "id": "tfmg:zinc_electrode",
+   "required": false
+  },
+  {
+   "id": "tide:amethyst_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:black_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:blue_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:brown_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:chorus_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:cyan_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:diamond_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:duck_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:echo_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:golden_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:grassy_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:gray_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:green_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:iron_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:lichen_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:light_blue_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:light_gray_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:lime_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:magenta_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:nautilus_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:netherite_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:orange_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:pearl_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:pink_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:purple_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:red_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:white_bobber",
+   "required": false
+  },
+  {
+   "id": "tide:yellow_bobber",
+   "required": false
+  },
+  {
+   "id": "timelessprison:banishing_hammer",
+   "required": false
+  },
+  {
+   "id": "timelessprison:creative_banishing_hammer",
+   "required": false
+  },
+  {
+   "id": "timelessprison:escaper",
+   "required": false
+  },
+  {
+   "id": "timelessprison:time_in_abottle",
+   "required": false
+  },
+  {
+   "id": "timelessprison:timeless_portal",
+   "required": false
+  },
+  {
+   "id": "traveloptics:abyssal_hide_armor_boots",
+   "required": false
+  },
+  {
+   "id": "traveloptics:abyssal_hide_armor_hat",
+   "required": false
+  },
+  {
+   "id": "traveloptics:ancient_experiment_log_seventeen",
+   "required": false
+  },
+  {
+   "id": "traveloptics:boss_phase_debugger",
+   "required": false
+  },
+  {
+   "id": "traveloptics:cursed_wraithguard_crown",
+   "required": false
+  },
+  {
+   "id": "traveloptics:forlorn_harbinger_hood",
+   "required": false
+  },
+  {
+   "id": "traveloptics:mechanized_catalyst",
+   "required": false
+  },
+  {
+   "id": "traveloptics:neodymium_infused_mechanized_catalyst",
+   "required": false
+  },
+  {
+   "id": "traveloptics:riptide_sovereign_hat",
+   "required": false
+  },
+  {
+   "id": "trotting_wagons:horse_whip",
+   "required": false
+  },
+  {
+   "id": "true_end:dreamers_compass",
+   "required": false
+  },
+  {
+   "id": "true_end:mysterious_cube",
+   "required": false
+  },
+  {
+   "id": "twm:cowboy_hat_helmet",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:enchanted_honeycomb",
+   "required": false
+  },
+  {
+   "id": "verdant:flower_crown",
+   "required": false
+  },
+  {
+   "id": "vinery:straw_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:black_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:blue_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:brown_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:cyan_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:gray_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:green_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:light_blue_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:light_gray_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:lime_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:magenta_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:orange_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:pink_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:purple_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:red_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:white_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:yellow_chefs_hat",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:armor_lootbox",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:bell",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:checkers_small_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:checkers_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:chromatic_dust",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_cape",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_pant_leg",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_sleeve_long",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_sleeve_short",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_upperwear_base",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_upperwear_base_buttons",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_upperwear_base_zipper",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cross_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:dirt_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_agender",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_aroace",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_aromantic",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_asexual",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_base",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_bisexual",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_demiboy",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_demigender",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_demigirl",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_gay",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_genderfluid",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_genderqueer",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_intersex",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_lesbian",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_nonbinary",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_pansexual",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_pride",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_trans",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_transfeminine",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flag_transmasculine",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:flower_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:half_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:jeans_pant_leg",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:leather_gloves",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:lines_big_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:lines_small_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:lines_vertical_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:mortar_and_pestle",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:needle",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:needle_with_thread",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:paws_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:pestle",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:pompon_hat",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:silk_cape",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:silk_pant_leg",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:silk_sleeve_long",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:silk_sleeve_short",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:silk_upperwear_base",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:silk_upperwear_base_buttons",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:silk_upperwear_base_zipper",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:star_stencil",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:wool_cape",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:wool_pant_leg",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:wool_sleeve_long",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:wool_sleeve_short",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:wool_upperwear_base",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:wool_upperwear_base_buttons",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:cyan_scarf",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:cyan_winter_hat",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:green_scarf",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:green_winter_hat",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:red_scarf",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:red_winter_hat",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:top_hat",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:yellow_scarf",
+   "required": false
+  },
+  {
+   "id": "winteroverhaul:yellow_winter_hat",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:formidiegg",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:gold_command_block_sword",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:phasometer",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:big_spoon",
+   "required": false
+  }
+ ]
+}

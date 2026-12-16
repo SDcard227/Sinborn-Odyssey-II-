@@ -6,6 +6,161 @@ tags: [sinborn-dev]
 
 > Format: see [[Changelog Template]]. Newest at top.
 
+## v2.0.0-beta.5.13 , Flesh and Brass (December 2026)
+
+> Chrome comes to the pack, the guillotine means business, and your home gets furniture and a Christmas tree. Six mods added, eight updated.
+
+
+### 🦾 Create: Chromeware
+- **Implants and cyber limbs for Create.** Mantis blades, gorilla arms, Sandevistans, cyberdecks, chrome arms and legs and more. Ripperdoc villagers trade them.
+- **Dismemberment is on.** A fight can cost you an arm or a leg. Lost limbs only grow back under Regeneration, or when you die. Chrome limbs stay with you through death.
+- **Scrolls only lock crafting.** Anyone can have chrome put in, use it, trade for it or find it.
+- **Less gore on players.** No more blood painted on your skin, and a lost limb bursts once instead of spraying for five seconds.
+- **Chrome gets dirty too,** the same as skin does.
+
+### 🧑‍🔬 Chrome crafting, split by skill
+- **Engineers:** limbs, arms and plating need **Kinetic Engineering**. Cyberdecks, optics, shards, Sandevistans and quickhacks also need **Redstone Principles**.
+- **New scroll: Pharmacopoeia,** for the meds: immunosuppressants, syringes, the biomonitor and the rest. Needs Alchemy, The Apothecary's Tonic and Field Medicine. Find it in village temples and chemist houses, and in the apothecarist's mangrove hut.
+- **Injectors take both skills:** Kinetic Engineering and Pharmacopoeia.
+- **New scroll: Flesh and Brass,** for the true body pieces: Second Heart, Blood Pump, Surgery Chair and Body Pod. Needs Kinetic Engineering, Carnal Anatomy and The Apothecary's Tonic. Found in Dwarven ruins and legendary Create vaults.
+- **Chrome made in Create machines takes one extra part:** a Kinetic Frame, a Feedback Circuit or a Blood Pump, and those are crafted with the matching scroll.
+- Chrome made from Nether, End or deep dark materials also needs that place's scroll, like all other gear.
+- Two new quests, Flesh and Brass in The Machine Age and Pharmacopoeia in The Apothecary. The pack has 172 scrolls now.
+- **Keeper of All Knowledge** and **The Five Vessels Apocrypha** now also need Flesh and Brass and Pharmacopoeia.
+
+### ⚔️ Cuffs and the guillotine
+- **Cuffs only go on a player under 30% health,** and only a cuffed player can be chained up. This is on for SIN.SMP and new worlds. On your own older world, set `Require Low Health To Restrain` and `Only Restrained Players Can Be Restrained` to `true` in the world's `serverconfig/cuffed-server.toml`.
+- **The guillotine is an execution.** It takes every heart, so the player stays out until someone brings them back. Their dropped head is the only way: place it and use a Revive Crystal on it. That head never despawns and can't burn or blow up.
+- **The guillotine works on whoever is locked in the pillory under it, and a pillory won't take anyone in handcuffs.** Use leg cuffs or a head restraint instead.
+- **Cuffed players can't use their implants.** Handcuffs block implant abilities. Leg cuffs and the pillory block implant jumps.
+- **Revive Crystals only work on someone who is out of hearts,** so nobody can be pulled to a head while they're still alive.
+- **Losing your torso to chrome no longer drops a player head.**
+
+### 🔨 The mace
+- **Craft it with an iron block, string and a blaze rod** in one column. It's on **The Master Arsenal: Polearms**.
+- **Its enchants are at the enchanting table,** with Chromeware's two:
+- Density I to V: obsidian, anvil, ancient debris, 2 netherite scrap, netherite ingot.
+- Breach I to IV: 3 blaze powder, blaze rod, echo shard, end rod.
+- Wind Burst I to III: piston, 2 phantom membranes, shulker shell.
+- Electric I to II: lightning rod, 2 ender pearls.
+- Venomous I to II: fermented spider eye, 2 pufferfish.
+- Electric and Venomous come from Chromeware, so they also need **Flesh and Brass**.
+
+### 🪑 Furniture
+- **MrCrayfish's Refurbished Furniture.** Hundreds of pieces, kitchens that cook, and electricity to run them. You build them at its Workbench, which needs **The Homestead's Comfort** and **Redstone Principles**. The generators, recycle bin and TV remote need Redstone Principles too.
+- **Hands-On Furniture.** Put things on the shelves by hand, anywhere on the shelf, turned and sized how you like.
+
+### 🎄 Deck the Fir
+- **A Christmas tree you decorate with your own things.** Hang items on its branches and it sways, glows and chimes. It's on **The Homestead's Comfort**. The Star Topper also needs **On Infernal Passage**, the baubles **Foundations of the Forge**.
+- **Bags, boxes and pouches can't hang on it.** Nothing that holds other items, so the tree is no secret chest.
+
+### 🚶 Looks
+- **Fresh Animations: Player Extension is on by default.** Walking, running and swimming use Fresh Animations' moves now. Turn it off and it stays off.
+- **Arrow In The Knee:** arrows stay stuck in the mobs and animals you shoot, not just in players.
+- **Glowing Eyes show on the moving faces now,** and keep your picture when you die.
+
+### 🔧 Fixes
+- **Players and mobs no longer turn invisible on carpet or wool.** Sculk Sickness did that to everyone. Now it only happens while you're deep in the sickness.
+- **Dirt, snow and wet marks on your skin no longer flicker,** and no dirt gets drawn where a lost limb used to be.
+- The over-the-shoulder camera hides you less in low rooms.
+
+### ⬆️ Mod updates
+- **History Stages 6.2.0 → 6.3.0.** The game and the server must both have it, so everyone has to update to join.
+- **MCA Reborn 7.7.3 → 7.7.5:** the village Blueprint's Refresh button no longer deletes buildings.
+- **Spider Overhaul 0.1.0 → 0.1.1:** fixes a crash from being webbed.
+- **Sophisticated Backpacks 3.26.26 → 3.26.27:** the backpack key places a backpack with a sleeping bag on more surfaces.
+- **Hands-On Let's Do 1.3.1 → 1.3.2 and Hands-On Delight 1.8.1 → 1.9.0:** the tea kettle and brewing cauldron take cups, not only glass bottles, and the recipe book stays on the dish you clicked.
+- **Diegesis beta.23 → beta.27:** a flint and steel in your hand no longer goes into a station as an ingredient, and a blocked click no longer takes your camera.
+- ImmediatelyFast 1.5.5 → 1.5.6, small fixes.
+
+**Updating:** CurseForge app → Sinborn Odyssey 2 → v2.0.0-beta.5.13. Works on your 5.9 to 5.12 worlds. On SIN.SMP, update before you join: a 5.12 game can't join anymore.
+
+
+## v2.0.0-beta.5.12 , Old Magic (December 2026)
+
+> Cataclysm magic is back, players have faces, and the scrolls and quest book got a big tidy. Five mods added, 28 updated.
+
+
+### 🔮 Cataclysm magic is back
+- **All 68 Cataclysm spells, with their armor and weapons.** They had to leave in 5.9.
+- **The Technomancy School scroll is back in chests,** with its two quests.
+
+### 🙂 Faces
+- **Your eyes move and blink now.** It works on Steve, Alex and any skin made for Just Expressions. Other skins look the same as before. In a new world, press **Vanilla** on the start screen to get one.
+- **Fresh Animations, Just Expressions and Ender Eyes turn themselves on** the first time you start. Turn one off and it stays off.
+
+### 📜 Scrolls and quests
+- **110 items moved to the scroll they belong on.** Mail and packages went from Kinetic Engineering to The Wayhouse Logistics. If you already read Kinetic Engineering, you get The Wayhouse Logistics free.
+- **Early scrolls show up in more chests.**
+- **75 quests now say which scroll they need,** and there are five new quests.
+- **The same ingredient from two mods works in the same recipes.** We matched up 166 of them.
+
+### 🤖 Dwarven ruins
+- **Soul gems, weapon poisons and lockpicks.** Some chests in the ruins are locked now. Two iron nuggets make a lockpick.
+
+### 💧 Water and heat
+- **Waterskins are back in the starter kit.** Right-click drinks. Sneak and right-click pours it over you.
+- **River water in a waterskin is dirty now.** Boil it in a furnace or on a campfire first.
+- **Overheating makes you thirsty,** up to twice as fast.
+
+### 🏘️ Start and skills
+- **More places to wake up:** Savanna, Jungle, Swamp and Beach, plus four hard starts (Desert, Mesa, Taiga, Snow). Random still picks somewhere mild.
+- **Combat points come slower.** Your first takes about six kills, not one. Points you already have are counted again, and the skills you bought stay yours.
+
+### 🔧 Fixes
+- **The time of day no longer jumps at random.**
+- **Single player shows the short list of start places now,** and you stay where you picked.
+- Dirt no longer floats off your hands, and snow no longer floats over tents.
+- The item list is wider.
+
+**Updating:** CurseForge app → Sinborn Odyssey 2 → v2.0.0-beta.5.12. Works on your 5.9, 5.10 and 5.11 worlds. On SIN.SMP, update before you join.
+
+
+## v2.0.0-beta.5.11 , Fair Weather (December 2026)
+
+> The temperature finally makes sense, you start somewhere livable, and there are two new skill trees. One mod added (Default Skill Trees), one updated (Cold Sweat).
+
+
+### 🌡️ Temperature that makes sense
+- **Campfires, fire, lava, magma and ice change the temperature around you again.** Our own settings had switched them off.
+- **Standing near water no longer swings the temperature at random**, and swimming cools you instead of heating you.
+- **Plains, forests and taigas are no longer freezing at night.**
+- **Waterskins cool you down and warm you up again.**
+- Cold Sweat 2.4.2 → 2.4.5.
+
+### 🏘️ A kinder start
+- **Five places to wake up, not 89:** Random, Plains Village, Walled Village, Grand Capital and Dark Forest Village, picked for mild weather.
+- **Your first landing steers clear of deserts, savannas, taigas, snow and stony peaks.** Land at random, die before you find a bed, and you come back where you landed.
+
+### 🌳 Two new skill trees
+- **Press K: Combat (148 skills) and Mining (85 skills)** sit next to the magic tree. You earn points by fighting and by mining.
+
+### 🪙 Every trader takes cogs
+- **Pyromancers and the other wizards too.** One emerald is one cog.
+
+### 🍔 Food, drink and weight
+- **914 foods and drinks quench your thirst.** It was 45.
+- **One craving system with 2,398 foods in it.** It was 713, and you no longer crave things that don't exist.
+- **Weights make sense.** Rings, potions, discs and books no longer weigh 10 pounds, and most modded weapons no longer cost three times the stamina to swing.
+
+### 🔧 Fixes
+- **Breaking a block shows proper cracks again**, not gray squares, when the sea is in view.
+- **Map pins save.** They used to vanish when you pressed Done.
+- **The blinking regeneration icon is gone.** It never healed anyone.
+- **New players get the pack's controls** on their first launch. If you already play, the pack moves only the keys you left on default.
+
+### 📜 Scrolls, sorted
+- **All 169 scrolls got a once-over, and over 500 items moved to the scroll they belong on.** Lamps, carpets, doors, music discs and drinks were filed in odd places.
+- **To craft gear from the Nether, the End or the deep dark, you also need that place's scroll.** It's about 300 pieces, nearly all modded netherite. You already needed On Infernal Passage to enter the Nether.
+- **Fairy Wings can be crafted now.** They're on The Evocation School. Sneak to float up.
+- **The Survivor's Codex is survival basics now.** The Totem of Undying moved to The Codex of Kukulkan, TNT and fireworks to Oddments & Devices, and a few other things to scrolls that fit them.
+
+### 🧹 Small things
+- Tavern chests no longer hold diamonds.
+
+**Updating:** CurseForge app → Sinborn Odyssey 2 → v2.0.0-beta.5.11. Works on your 5.9 and 5.10 worlds. On SIN.SMP, update before you join.
+
+
 ## v2.0.0-beta.5.10 , Turned Pages (December 2026)
 
 > A small fix update one day after New Winds. No mods added or removed. SIN.SMP already runs these fixes.

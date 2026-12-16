@@ -1,0 +1,29 @@
+
+[visuals]
+	#Show cyberpsychosis screen distortion. Does not disable episodes, sounds or involuntary attacks.
+	cyberpsychosis_vfx = true
+	#Show time slow filter and afterimages.
+	time_slow_vfx = true
+	#Show Sandevistan screen wobble and chromatic distortion. Requires Time Slow VFX.
+	sandevistan_distortion = true
+	#Show Sandevistan's green screen filter, scanlines, vignette and activation flash. Requires Time Slow VFX.
+	sandevistan_filter = true
+	#Play Sandevistan activation and deactivation sounds, independently of Time Slow VFX.
+	sandevistan_sounds = true
+	#Volume of Sandevistan activation and deactivation sounds. 0 mutes them; 1 is full volume.
+	#Range: 0.0 ~ 1.0
+	sandevistan_volume = 0.5
+	#Show screen filter for Berserk.
+	berserk_vfx = true
+	#Show screen effects when you are hit by a quickhack. World effects stay visible.
+	quickhack_vfx = true
+	#When Capri wears her Christmas hat. CHRISTMAS is December 1 to January 12, by this computer's date.
+	#Allowed Values: CHRISTMAS, ALWAYS, NEVER
+	capri_christmas_hat = "CHRISTMAS"
+
+[interface]
+	#Put a * after the name of implants and augments whose server settings differ from the defaults.
+	configured_marker = true
+	#Check Modrinth and CurseForge for a newer Chromeware when the game starts and show what changed.
+	check_for_updates = true
+

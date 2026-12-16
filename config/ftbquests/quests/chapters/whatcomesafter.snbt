@@ -37,6 +37,7 @@
 				"Nobody, in six thousand years of record, thought to cook it."
 				""
 				"This is the oldest thing a person does to a thing that tried to kill them."
+				"&dNeeds:&r The End Passage, The Feast at the World's Edge and The Memory of the Baobab"
 			]
 			icon: "ends_delight:roasted_dragon_steak"
 			id: "24F62B7B528131DA"
@@ -136,6 +137,7 @@
 			y: 12.0d
 		}
 		{
+			dependencies: ["18E0CEF43A4776A9"]
 			description: [
 				"A stone in pieces. It does nothing yet, and that is the point."
 				""
@@ -173,6 +175,7 @@
 			y: 17.0d
 		}
 		{
+			dependencies: ["18E0CEF43A4776A9"]
 			description: [
 				"The Crown inherits the First Mage's helmet and the habit that came with it:"
 				"write it down, leave it where the next one will look."
@@ -220,11 +223,13 @@
 			y: 17.0d
 		}
 		{
+			dependencies: ["18E0CEF43A4776A9"]
 			description: [
 				"Sixteen covenant-fragments fused into one eye that will not agree with itself"
 				"about anything except that you must keep moving."
 				""
 				"You will leave caches. Somebody will find one and not know whose it was."
+				"&dNeeds:&r Eye Synthesis"
 			]
 			icon: "end_remastered_promax:vault_eye"
 			id: "1B7AC50DEE854A6D"
@@ -255,6 +260,7 @@
 			y: 17.0d
 		}
 		{
+			dependencies: ["18E0CEF43A4776A9"]
 			description: [
 				"Keres erases the block, the armour and the healing alike."
 				"The legacy is negative architecture , the shape of what is no longer there."
@@ -344,6 +350,7 @@
 				"The archive records no one who has done it. It records a great many who began."
 				""
 				"You are the first Sinborn in any cycle who could plausibly reach the end of this."
+				"&dNeeds:&r Eye Synthesis"
 			]
 			icon: "ptd:shattered_philosopher_stone"
 			id: "33D25D6C426E8664"
@@ -469,6 +476,10 @@
 			y: 27.0d
 		}
 		{
+			dependencies: [
+				"33D25D6C426E8664"
+				"0A4ADA28A71BDA7B"
+			]
 			description: [
 				"A nether star, the Homunculus, and the pieces you have carried since the beginning."
 				""
@@ -510,6 +521,11 @@
 			y: 27.0d
 		}
 		{
+			dependencies: [
+				"33D25D6C426E8664"
+				"0A4ADA28A71BDA7B"
+				"13A25089A645C4C2"
+			]
 			description: [
 				"You are the full god now, and the first thing you learn is that the seals do not"
 				"care which of them you were. They only care that somebody is holding them."
@@ -681,6 +697,7 @@
 				""
 				"The Breaker is welcome nowhere for long. The world reads Keres in an inventory"
 				"the way a village reads a wolf in the treeline."
+				"&dNeeds:&r On Infernal Passage"
 			]
 			icon: "minecraft:tnt"
 			id: "6D09ABBEC023D840"
@@ -727,6 +744,7 @@
 				"and the puzzle stops being about the chests."
 				""
 				"Stand in all five. That is the whole requirement, and it is not a small one."
+				"&dNeeds:&r The Chorus Hearth"
 			]
 			icon: "minecraft:ender_chest"
 			id: "3023EB8FEFBFFA3B"
@@ -795,6 +813,7 @@
 				""
 				"This is the only path the archive says intentionally repeats."
 				"You are writing to someone who does not exist yet and will."
+				"&dNeeds:&r Bookshelf Mastery"
 			]
 			icon: "minecraft:lectern"
 			id: "4A03F86E13CB9952"
@@ -848,6 +867,7 @@
 				""
 				"It is the most legible thing anybody in this world has ever left behind,"
 				"and the only legacy of the five that a stranger can simply read and use."
+				"&dNeeds:&r The End Passage and The Feast at the World's Edge"
 			]
 			icon: "minecraft:writable_book"
 			id: "53A5FC9CA0FEFCE6"
@@ -1919,6 +1939,14 @@
 					type: "historystages:history_stage"
 				}
 				{
+					id: "1D30E098DD586918"
+					individual: true
+					negate: false
+					stage: "flesh_and_brass"
+					title: "Flesh and Brass"
+					type: "historystages:history_stage"
+				}
+				{
 					id: "7D5FAA5757F8599C"
 					individual: true
 					negate: false
@@ -2534,6 +2562,22 @@
 					title: "Woodworking"
 					type: "historystages:history_stage"
 				}
+				{
+					id: "5DC5C9987D4D20FB"
+					individual: true
+					negate: false
+					stage: "technomancy_school"
+					title: "The Technomancy School"
+					type: "historystages:history_stage"
+				}
+				{
+					id: "4BFCC1F19C725673"
+					individual: true
+					negate: false
+					stage: "pharmacopoeia"
+					title: "Pharmacopoeia"
+					type: "historystages:history_stage"
+				}
 			]
 			title: "Keeper of All Knowledge"
 			x: -6.0d
@@ -2553,6 +2597,7 @@
 				"The Crimson King was the first."
 				""
 				"&dOne thing still answers a Monarch:&r the Potion of Mortality."
+				"&dNeeds:&r Eye Synthesis"
 			]
 			icon: "dungeons_and_combat:monarch_chestplate"
 			id: "29C46F5B4D6E4369"

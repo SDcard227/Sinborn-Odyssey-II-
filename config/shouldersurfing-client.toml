@@ -2,7 +2,7 @@
 [camera]
 	#The distance multiplier on whether to hide the player model if the camera gets too close to it. Set to 0 to disable.
 	#Range: 0.0 ~ 1.7976931348623157E308
-	keep_camera_out_of_head_distance_multiplier = 0.75
+	keep_camera_out_of_head_distance_multiplier = 0.4
 	#The speed multiplier at which the camera transitions between positions.
 	#Range: 0.05 ~ 1.0
 	camera_transition_speed_multiplier = 0.25

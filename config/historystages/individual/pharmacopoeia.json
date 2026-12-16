@@ -1,0 +1,100 @@
+{
+  "display_name": "Pharmacopoeia",
+  "icon": "historystages:research_scroll",
+  "research_time": 540,
+  "items": [
+    "chromeware:adrenaline_booster",
+    "chromeware:adrenaline_converter",
+    "chromeware:adreno_trigger",
+    "chromeware:berserk_adrenaline",
+    "chromeware:berserk_biodyne",
+    "chromeware:black_mamba",
+    "chromeware:blood_syringe",
+    "chromeware:empty_syringe",
+    "chromeware:immuno_pump",
+    "chromeware:military_grade_immunosuppressant",
+    "chromeware:military_immunosuppressant_bucket",
+    "chromeware:relic_humanity_share",
+    "chromeware:standard_grade_immunosuppressant",
+    "chromeware:standard_immunosuppressant_bucket",
+    "chromeware:threat_evac",
+    "chromeware:tyrosine_injector",
+    "chromeware:zetatech_berserk",
+    "chromeware:biomonitor"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": [],
+  "entities": {
+    "attacklock": [],
+    "spawnlock": []
+  },
+  "fluids": [
+    "chromeware:standard_immunosuppressant",
+    "chromeware:flowing_standard_immunosuppressant",
+    "chromeware:military_immunosuppressant",
+    "chromeware:flowing_military_immunosuppressant"
+  ],
+  "fixed_lock_actions": {
+    "items": {
+      "use": false,
+      "attack": false,
+      "equip": false,
+      "pickup": false,
+      "place": false,
+      "break": false,
+      "gui": false,
+      "loot": false,
+      "trade": false,
+      "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
+      "icon": true
+    }
+  },
+  "dependencies": [
+    {
+      "id": "chemistry",
+      "logic": "OR",
+      "individual_stages": [
+        {
+          "stage_id": "alchemy",
+          "mode": "player"
+        }
+      ]
+    },
+    {
+      "id": "remedies",
+      "logic": "OR",
+      "individual_stages": [
+        {
+          "stage_id": "apothecarys_tonic",
+          "mode": "player"
+        }
+      ]
+    },
+    {
+      "id": "field_craft",
+      "logic": "OR",
+      "individual_stages": [
+        {
+          "stage_id": "field_medicine",
+          "mode": "player"
+        }
+      ]
+    }
+  ],
+  "scroll_completion": "open",
+  "min_pedestal_tier": 2,
+  "pedestal_tier_mode": "min"
+}

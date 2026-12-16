@@ -1,0 +1,965 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:primordial_pants",
+   "required": false
+  },
+  {
+   "id": "alexscaves:sack_of_sating",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:azure_neodymium_knife",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:scarlet_neodymium_knife",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:skelewag_sword",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:banana_bow",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:crocodile_knife",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:froststalker_horn_knife",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:skelewag_knife",
+   "required": false
+  },
+  {
+   "id": "aquamirae:remnants_saber",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:remnants_knife",
+   "required": false
+  },
+  {
+   "id": "beachparty:bikini",
+   "required": false
+  },
+  {
+   "id": "beachparty:rubber_ring_axolotl",
+   "required": false
+  },
+  {
+   "id": "beachparty:rubber_ring_blue",
+   "required": false
+  },
+  {
+   "id": "beachparty:rubber_ring_pelican",
+   "required": false
+  },
+  {
+   "id": "beachparty:rubber_ring_pink",
+   "required": false
+  },
+  {
+   "id": "beachparty:rubber_ring_stripped",
+   "required": false
+  },
+  {
+   "id": "beachparty:swim_wings",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:flint_bow",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:nether_weave_armor_leggings",
+   "required": false
+  },
+  {
+   "id": "celestisynth:rainfall_serenity",
+   "required": false
+  },
+  {
+   "id": "cold_sweat:goat_fur_leggings",
+   "required": false
+  },
+  {
+   "id": "companions:holy_robe_leggings",
+   "required": false
+  },
+  {
+   "id": "compatdelight:arcane_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:ash_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:brain_coral_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:coconut_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:dripstone_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:fire_coral_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:horn_coral_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:ice_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:moss_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:sculk_vein_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:suns_knife",
+   "required": false
+  },
+  {
+   "id": "compatdelight:tube_coral_knife",
+   "required": false
+  },
+  {
+   "id": "create:cardboard_chestplate",
+   "required": false
+  },
+  {
+   "id": "dacxirons:blessed_priest_leggings",
+   "required": false
+  },
+  {
+   "id": "dacxirons:crimson_wizard_leggings",
+   "required": false
+  },
+  {
+   "id": "dacxirons:ebony_wizard_leggings",
+   "required": false
+  },
+  {
+   "id": "delightful:adamantium_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:aluminum_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:amethyst_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:bone_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:brass_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:bronze_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:certus_quartz_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:cloggrum_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:constantan_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:copper_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:electrum_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:elementium_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:emerald_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:experience_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:fluix_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:froststeel_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:holystone_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:infused_veridium_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:invar_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:ironwood_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:kiwano_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:lapis_lazuli_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:lead_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:leaf_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:living_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:manasteel_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:mythril_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:nether_quartz_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:nickel_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:refined_glowstone_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:rose_gold_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:silver_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:skyjade_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:steel_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:stratus_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:terra_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:tin_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:veridium_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:zanite_knife",
+   "required": false
+  },
+  {
+   "id": "delightful:zinc_knife",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:vertex_bow",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:acid_molten_blazing_fists",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:blacksmith_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:blessed_gold_fist",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:ceremonial_dagger",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:copper_hoe",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:copper_shovel",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:crystal_fists",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cursed_molten_blazing_fist",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:dragon_dagger_bone",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:elden_sensu_dagger",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:linen_bundle",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:mantle_of_the_demon_king_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_blazing_fists",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:molten_dark_steel_dagger",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:netherite_dagger",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:rogue_leggings",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:sandstone_fist",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:vagabond_chestplate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:wooden_greathammer",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:wooden_hammer",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:golden_cleaver",
+   "required": false
+  },
+  {
+   "id": "dye_depot:amber_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:aqua_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:beige_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:coral_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:forest_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:ginger_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:indigo_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:maroon_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:mint_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:navy_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:olive_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:rose_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:slate_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:tan_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:teal_shulker_box",
+   "required": false
+  },
+  {
+   "id": "dye_depot:verdant_shulker_box",
+   "required": false
+  },
+  {
+   "id": "ends_delight:dragon_egg_shell_knife",
+   "required": false
+  },
+  {
+   "id": "ends_delight:end_stone_knife",
+   "required": false
+  },
+  {
+   "id": "ends_delight:purpur_knife",
+   "required": false
+  },
+  {
+   "id": "fantasy_armor:wandering_wizard_leggings",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:dungarees",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:flint_knife",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:iron_knife",
+   "required": false
+  },
+  {
+   "id": "fiahi:food_pouch",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:gold_mallet",
+   "required": false
+  },
+  {
+   "id": "frightsdelight:jack_o_lantern_candy_basket",
+   "required": false
+  },
+  {
+   "id": "frightsdelight:melon_candy_basket",
+   "required": false
+  },
+  {
+   "id": "frightsdelight:pumpkin_candy_basket",
+   "required": false
+  },
+  {
+   "id": "gtbcs_spell_lib:treasure_pouch",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:fertilizer_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:golden_cleaver",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:seed_pouch",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:fire_dragon_priest_leggings",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:ice_dragon_priest_leggings",
+   "required": false
+  },
+  {
+   "id": "ice_and_fire_spellbooks:lightning_dragon_priest_leggings",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonbone_bow",
+   "required": false
+  },
+  {
+   "id": "iceandfire:forest_troll_leather_leggings",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frost_troll_leather_leggings",
+   "required": false
+  },
+  {
+   "id": "iceandfire:mountain_troll_leather_leggings",
+   "required": false
+  },
+  {
+   "id": "iceandfire:sheep_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:electromancer_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:plagued_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:priest_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:shadowwalker_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wandering_magician_leggings",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:wizard_leggings",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:gilded_bundle",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:spore_bundle",
+   "required": false
+  },
+  {
+   "id": "meadow:fur_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:bow",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:golden_pickaxe",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_hoe",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_shulker_box",
+   "required": false
+  },
+  {
+   "id": "minecraft:wooden_pickaxe",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_shulker_box",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:blowgun",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:geomancer_belt",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:naga_fang_dagger",
+   "required": false
+  },
+  {
+   "id": "overpacked:amber_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:aqua_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:beige_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:black_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:blue_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:brown_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:coral_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:cyan_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:forest_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:ginger_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:gray_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:green_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:indigo_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:light_blue_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:light_gray_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:lime_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:magenta_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:maroon_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:mint_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:navy_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:olive_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:orange_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:pink_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:purple_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:red_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:rose_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:slate_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:tan_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:teal_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:verdant_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:white_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "overpacked:yellow_giant_backpack",
+   "required": false
+  },
+  {
+   "id": "quark:seed_pouch",
+   "required": false
+  },
+  {
+   "id": "simplycataclysm:ancient_metal_rapier",
+   "required": false
+  },
+  {
+   "id": "simplycataclysm:black_steel_rapier",
+   "required": false
+  },
+  {
+   "id": "simplymore:gold_great_katana",
+   "required": false
+  },
+  {
+   "id": "simplymore:mimicry_sai",
+   "required": false
+  },
+  {
+   "id": "simplymore:runic_dagger",
+   "required": false
+  },
+  {
+   "id": "simplyswords:iron_rapier",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:copper_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:diamond_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:gold_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:iron_backpack",
+   "required": false
+  },
+  {
+   "id": "sophisticatedbackpacks:netherite_backpack",
+   "required": false
+  },
+  {
+   "id": "supplementaries:lunch_basket",
+   "required": false
+  },
+  {
+   "id": "supplementaries:sack",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_hoe",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_shovel",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_sword",
+   "required": false
+  },
+  {
+   "id": "tide:fish_satchel",
+   "required": false
+  },
+  {
+   "id": "tide:starlight_bow",
+   "required": false
+  },
+  {
+   "id": "traveloptics:abyssal_hide_armor_leggings",
+   "required": false
+  },
+  {
+   "id": "vinery:basket",
+   "required": false
+  },
+  {
+   "id": "vinery:winemaker_leggings",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:flint_command_block_knife",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:gold_command_block_knife",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:gold_command_block_hoe",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:gold_command_block_shovel",
+   "required": false
+  }
+ ]
+}

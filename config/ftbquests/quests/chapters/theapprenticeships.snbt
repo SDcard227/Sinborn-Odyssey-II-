@@ -31,7 +31,6 @@
 		{
 			description: [
 				"Consume all monster foods and drinks... you monster"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:monster_cake"
 			id: "33923B5F530C05D7"
@@ -57,7 +56,6 @@
 		{
 			description: [
 				"Destroy a spawner to obtain a stained scrap, a piece of metal with lively capabilities"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:stained_scrap"
 			id: "4719A9D03F951807"
@@ -83,7 +81,6 @@
 		{
 			description: [
 				"Put down a Monster Pot and start preparing monstrous meals!"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:monster_pot"
 			id: "5D4C350F0D0054BA"
@@ -109,7 +106,6 @@
 		{
 			description: [
 				"Plant a rotbulbling, a disgusting plant that spells like death"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:rotbulb_crop"
 			id: "2CAD157D77DE6C54"
@@ -135,7 +131,6 @@
 		{
 			description: [
 				"Throw a Cleaver to pierce and scavenge extra goods from foes"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -167,7 +162,6 @@
 		{
 			description: [
 				"Obtain a Stained Knife or Stained Cleaver and grasp the life essence of foes to charge it."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -199,7 +193,6 @@
 		{
 			description: [
 				"Place down a dungeon stove which it's flame can heat a monster pot"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:dungeon_stove"
 			id: "5B45525905B5C3FB"
@@ -226,7 +219,6 @@
 			dependencies: ["5D4C350F0D0054BA"]
 			description: [
 				"Combine monsters and ingredients together to create your first monster food"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:ghoulash"
 			id: "309C1193C2983639"
@@ -253,7 +245,6 @@
 			dependencies: ["5D4C350F0D0054BA"]
 			description: [
 				"Use an amethyst rock candy to imprison a Vex or Silverfish"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:candied_vex_sucker"
 			id: "6E368BEA52660F34"
@@ -279,7 +270,6 @@
 		{
 			description: [
 				"Rot foods will make your absorption hearts take additional damage but explode on entities that hit you, transforms the Absorption effect"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:taro_milk_tea"
 			id: "5B7692DDF22F680F"
@@ -305,7 +295,6 @@
 		{
 			description: [
 				"Shoot a Gunk Arrow at something"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:gunk_arrow"
 			id: "276981CFB6CC1953"
@@ -332,7 +321,6 @@
 			dependencies: ["0E8A9FA7B16731D7"]
 			description: [
 				"Consume a bottle of Ghastly Spirits, a drink that can help you quickly escape your enemies!"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:ghastly_spirits"
 			id: "48DD14CA5744B58F"
@@ -359,7 +347,6 @@
 			dependencies: ["0E8A9FA7B16731D7"]
 			description: [
 				"Consume a Sniffer food... you monster"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:sniffer_shank"
 			id: "65B7C5F2BFA257BE"
@@ -386,7 +373,6 @@
 			dependencies: ["0E8A9FA7B16731D7"]
 			description: [
 				"Cut a chunk of sculk into a sculk polyp"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:sculk_polyp"
 			id: "033D79F1F5AE85C9"
@@ -413,7 +399,6 @@
 			dependencies: ["0E8A9FA7B16731D7"]
 			description: [
 				"Cut a slab of slime into gooey noodles"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:slime_noodles"
 			id: "0D6B34EC56D66C1A"
@@ -439,7 +424,6 @@
 		{
 			description: [
 				"Biteable foods will allow you to eat from it multiple times and refill it with specific items"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -471,7 +455,6 @@
 		{
 			description: [
 				"Consume the disgusting concoction known as a bloody mary"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:bloody_mary"
 			id: "4CAB87CC20D23AA1"
@@ -497,7 +480,6 @@
 		{
 			description: [
 				"Feed a Wormouth and let it expel you a reward"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:wormouth"
 			id: "18923DA8B202FB26"
@@ -523,7 +505,6 @@
 		{
 			description: [
 				"Spider foods will allow you to climb and slide down blocks, transforms the Leaping effect"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:spider_tanghulu"
 			id: "082C06621952BD29"
@@ -549,7 +530,6 @@
 		{
 			description: [
 				"Bowled monster foods naturally heal based on how hungry you are, transforms the Comfort effect"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:salt_soaked_stew"
 			id: "518E8FDA49968E41"
@@ -575,7 +555,6 @@
 		{
 			description: [
 				"Stick held monster foods have a chance to land 1.75x critical hits, transforms the Strength effect"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:soaked_skewer"
 			id: "21E9BCD20BEE566F"
@@ -602,7 +581,6 @@
 			dependencies: ["033D79F1F5AE85C9"]
 			description: [
 				"Combine eggs into a pile of sculk and let it fester"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:embedded_eggs"
 			id: "19CCB90E3656DA81"
@@ -629,7 +607,6 @@
 			dependencies: ["0D6B34EC56D66C1A"]
 			description: [
 				"Obtain all monster knife drops"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -662,7 +639,6 @@
 			dependencies: ["0D6B34EC56D66C1A"]
 			description: [
 				"Upgrade your cleaver using netherite and prepare to slice and dice like a master chef"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -695,7 +671,6 @@
 			dependencies: ["0D6B34EC56D66C1A"]
 			description: [
 				"Slime foods have a chance to bounce back out of your stomach and not be consumed"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:gelled_salad"
 			id: "040F1ADBA19F7DEF"
@@ -721,7 +696,6 @@
 		{
 			description: [
 				"Shoot a Gunk Arrow at a Monster Yam and have it's own horde attack it"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:rotbulb_plant"
 			id: "1EB03050718D0930"
@@ -748,7 +722,6 @@
 			dependencies: ["14D0F79259BED86F"]
 			description: [
 				"Fully consume a Bubblegunk, a sludge of rot that can decrease hunger"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -780,7 +753,6 @@
 		{
 			description: [
 				"Silverfish foods will allow you to consume blocks by destroying them but only can eat monster foods, transforms the Haste effect"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:silverfish_fried_rice"
 			id: "6BD17D5ABC01FF81"
@@ -806,7 +778,6 @@
 		{
 			description: [
 				"Plated monster foods will allow you to eat monsters alive but only can eat monster foods, transforms the Nourishment effect"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:guardian_angel"
 			id: "4A24AE79C2E4B873"
@@ -833,7 +804,6 @@
 			dependencies: ["19CCB90E3656DA81"]
 			description: [
 				"Sculk foods grant a varying amount of experience based on the amount of sculk ingredients"
-				"Pops the moment the advancement does."
 			]
 			icon: "dungeonsdelight:cleaved_ancient_egg"
 			id: "0C71CAEE9CBFC69A"
@@ -859,7 +829,6 @@
 		{
 			description: [
 				"Consume an entire horse alive using the voracity effect"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:saddle"
 			id: "61ADADA0FC1E96F6"
@@ -905,7 +874,6 @@
 		{
 			description: [
 				"Find Tea Blossoms by carefully breaking flowers with shears."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:tea_blossom"
 			id: "31AC755DD0A39AB8"
@@ -931,7 +899,6 @@
 		{
 			description: [
 				"Begin your journey as a master brewer by crafting a magical Brewing Cauldron."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:cauldron"
 			id: "2A576449D89A6DDA"
@@ -957,7 +924,6 @@
 		{
 			description: [
 				"Prepare the perfect heat for your brewing adventures with a Stove."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:stove"
 			id: "065AB63B1B5FE051"
@@ -983,7 +949,6 @@
 		{
 			description: [
 				"Seek out the soothing scent of lavender in the cool embrace of the mountains."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:lavender"
 			id: "4EBA0F08C7087E12"
@@ -1009,7 +974,6 @@
 		{
 			description: [
 				"Discover the secrets of green tea by drying leaves under the sun."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:green_tea_leaf_block"
 			id: "407E7F5BCBB0A5C6"
@@ -1035,7 +999,6 @@
 		{
 			description: [
 				"Unleash the essence of herbs in your first brewed Flask."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:flask"
 			id: "35A10959B18E790D"
@@ -1061,7 +1024,6 @@
 		{
 			description: [
 				"Channel your inner witch by finding or crafting a Witch Hat."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -1093,7 +1055,6 @@
 		{
 			description: [
 				"Set the stage for the perfect brew with a Tea Kettle."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:copper_tea_kettle"
 			id: "368608AC8D4E4752"
@@ -1119,7 +1080,6 @@
 		{
 			description: [
 				"Dark and bold. Experience the next level of tea craftsmanship."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:black_tea_leaf_block"
 			id: "079F8AE02833954F"
@@ -1145,7 +1105,6 @@
 		{
 			description: [
 				"Savor the joy of brewing by crafting every tea and coffee blend. Become the ultimate brewer!"
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:herbalbrews_banner"
 			id: "67CAE8AD8CEF60EB"
@@ -1171,7 +1130,6 @@
 		{
 			description: [
 				"Enjoy a warm cup of freshly brewed coffee."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:coffee"
 			id: "4476A77E56CCB841"
@@ -1197,7 +1155,6 @@
 		{
 			description: [
 				"Craft a Jug and start filling it with your finest brews."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -1229,7 +1186,6 @@
 		{
 			description: [
 				"Combine a cup of coffee with a milk bucket to brew the perfect drink."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:milk_coffee"
 			id: "7217EFC627413CA5"
@@ -1256,7 +1212,6 @@
 			dependencies: ["079F8AE02833954F"]
 			description: [
 				"When opposites meet: a harmonious blend of green and black tea."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:mixed_tea_leaf_block"
 			id: "4161B5A6DFA348DA"
@@ -1283,7 +1238,6 @@
 			dependencies: ["6E0797095D66A9C6"]
 			description: [
 				"Experience the potent effects of all brews at once."
-				"Pops the moment the advancement does."
 			]
 			icon: "herbalbrews:flask"
 			id: "657B39276668FDF8"
@@ -1330,7 +1284,6 @@
 			dependencies: ["5CDCD4AD80580A51"]
 			description: [
 				"Get some Nuggets of Experience from crushing ores or killing mobs using deployer"
-				"Pops the moment the advancement does."
 			]
 			icon: "create:experience_nugget"
 			id: "5E0F5C8361FB528C"
@@ -1357,7 +1310,6 @@
 			dependencies: ["5E0F5C8361FB528C"]
 			description: [
 				"Get a bucket of Ink for your publishing business"
-				"Pops the moment the advancement does."
 			]
 			icon: "create_enchantment_industry:ink_bucket"
 			id: "3B99EAFB37E35734"
@@ -1384,7 +1336,6 @@
 			dependencies: ["5E0F5C8361FB528C"]
 			description: [
 				"Give your Blaze Burner a Enchanting Guide and turn it into a Blaze Enchanter"
-				"Pops the moment the advancement does."
 			]
 			icon: "create_enchantment_industry:enchanting_guide"
 			id: "5E26E33528477666"
@@ -1411,7 +1362,6 @@
 			dependencies: ["5E0F5C8361FB528C"]
 			description: [
 				"Get some Liquid Experience for your enchanting experiment!"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:experience_bottle"
 			id: "43CEFB180CEEACE8"
@@ -1438,7 +1388,6 @@
 			dependencies: ["3B99EAFB37E35734"]
 			description: [
 				"Copy a Written Book using Printer"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:written_book"
 			id: "108C32791775A547"
@@ -1464,7 +1413,6 @@
 		{
 			description: [
 				"Watch an enchanted item be disenchanted by a Disenchanter"
-				"Pops the moment the advancement does."
 			]
 			icon: "create_enchantment_industry:disenchanter"
 			id: "4430544265E6FCF2"
@@ -1490,7 +1438,6 @@
 		{
 			description: [
 				"Copy a Enchanted Book using Printer"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:enchanted_book"
 			id: "4470DD06ED738C0B"
@@ -1516,7 +1463,6 @@
 		{
 			description: [
 				"Using the printer to name items"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:name_tag"
 			id: "0E104AC539924B03"
@@ -1542,7 +1488,6 @@
 		{
 			description: [
 				"Get your experience absorbed by a Disenchanter"
-				"Pops the moment the advancement does."
 			]
 			icon: "create:mechanical_pump"
 			id: "706ABF155C3019AB"
@@ -1569,7 +1514,6 @@
 			dependencies: ["4470DD06ED738C0B"]
 			description: [
 				"Make brand new copy from a tattered book"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:writable_book"
 			id: "0A4C5B1C752AA69F"
@@ -1595,7 +1539,6 @@
 		{
 			description: [
 				"Break a Fluid Pipe and bathe in the leaked experience"
-				"Pops the moment the advancement does."
 			]
 			icon: "create:fluid_pipe"
 			id: "74EC653A06700B32"
@@ -1622,7 +1565,6 @@
 			dependencies: ["74EC653A06700B32"]
 			description: [
 				"Recycle 1,000,000 mB of experience from Disenchanter"
-				"Pops the moment the advancement does."
 			]
 			icon: "create:copper_valve_handle"
 			id: "794DADF7AB5AE8CD"
@@ -1649,7 +1591,6 @@
 			dependencies: ["0A4C5B1C752AA69F"]
 			description: [
 				"Copy 1000 books using Printer"
-				"Pops the moment the advancement does."
 			]
 			icon: "create_enchantment_industry:printer"
 			id: "6608F365E0B95E92"
@@ -1695,7 +1636,6 @@
 		{
 			description: [
 				"Apple and Cherry Trees now grow in Plains Biomes."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:apple_tree_sapling"
 			id: "476271D086315601"
@@ -1721,7 +1661,6 @@
 		{
 			description: [
 				"Place a Grapevine Pot."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:grapevine_pot"
 			id: "3517921C05441377"
@@ -1747,7 +1686,6 @@
 		{
 			description: [
 				"Find and collect any Grape Seed."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:jungle_grape_seeds_red"
 			id: "070B68E075ED3421"
@@ -1773,7 +1711,6 @@
 		{
 			description: [
 				"Harvest your first Cherry."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:cherry"
 			id: "68DCD2EB515A5B5F"
@@ -1799,7 +1736,6 @@
 		{
 			description: [
 				"Harvest an Apple."
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:apple"
 			id: "7935483F2041119A"
@@ -1825,7 +1761,6 @@
 		{
 			description: [
 				"Obtain any Grape Juice variant."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:red_taiga_grapejuice"
 			id: "34FD2E08CA2B40EF"
@@ -1851,7 +1786,6 @@
 		{
 			description: [
 				"Grow Jungle Seeds on a Oak Lattice.."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:oak_lattice"
 			id: "4AC9DE5C381A6CEA"
@@ -1877,7 +1811,6 @@
 		{
 			description: [
 				"Boost your grape yield by planting seeds on Grapevine Stems."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:grapevine_stem"
 			id: "03F0299205E7E8C4"
@@ -1903,7 +1836,6 @@
 		{
 			description: [
 				"Collect all Grape variants."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:savanna_grapes_white"
 			id: "1F40D47F2438B637"
@@ -1929,7 +1861,6 @@
 		{
 			description: [
 				"Place an Apple Press."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:apple_press"
 			id: "1764AD8C1E08E5DD"
@@ -1955,7 +1886,6 @@
 		{
 			description: [
 				"Collect all Grapejuice variants."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:white_taiga_grapejuice"
 			id: "4382C650C665977B"
@@ -1981,7 +1911,6 @@
 		{
 			description: [
 				"Place an Fermentation Barrel."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:fermentation_barrel"
 			id: "64225A0F0E36266E"
@@ -2008,7 +1937,6 @@
 			dependencies: ["4AC9DE5C381A6CEA"]
 			description: [
 				"Harvest Red and White Jungle Grapes."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:jungle_grapes_red"
 			id: "704D770946D07DAB"
@@ -2034,7 +1962,6 @@
 		{
 			description: [
 				"Harvest Red, White, Taiga, and Savanna Grape variants."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:taiga_grapes_red"
 			id: "755E63C643001726"
@@ -2061,7 +1988,6 @@
 			dependencies: ["1764AD8C1E08E5DD"]
 			description: [
 				"Produce Apple Mash by processing Apples in an Apple Press."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:apple_mash"
 			id: "756156AB2BEF3B51"
@@ -2088,7 +2014,6 @@
 			dependencies: ["1764AD8C1E08E5DD"]
 			description: [
 				"Collect Apple Juice."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:apple_juice"
 			id: "7B6071E18C3197B0"
@@ -2115,7 +2040,6 @@
 			dependencies: ["64225A0F0E36266E"]
 			description: [
 				"Harvest any Wine."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:red_wine"
 			id: "18454AEC47622487"
@@ -2142,7 +2066,6 @@
 			dependencies: ["18454AEC47622487"]
 			description: [
 				"Collect all Wine variants."
-				"Pops the moment the advancement does."
 			]
 			icon: "vinery:jellie_wine"
 			id: "2C235D96CDACF2C7"
@@ -2188,7 +2111,6 @@
 		{
 			description: [
 				"Kill a villager with the scythe"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:skeleton_skull"
 			id: "6B102C218B1D2673"
@@ -2214,7 +2136,6 @@
 		{
 			description: [
 				"Use the staff of life to revive a fallen comrade"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2246,7 +2167,6 @@
 		{
 			description: [
 				"Enter a village. Your new social journey awaits!"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:cake"
 			id: "4A8CD54E6701A36B"
@@ -2272,7 +2192,6 @@
 		{
 			description: [
 				"Use a charged scythe to revive a villager"
-				"Pops the moment the advancement does."
 			]
 			icon: "mca:upright_headstone"
 			id: "0DCB04CF13EB476D"
@@ -2299,7 +2218,6 @@
 			dependencies: ["4A8CD54E6701A36B"]
 			description: [
 				"Explore the lore of the Sirbens and disturb the slumber of the ancient cultists."
-				"Pops the moment the advancement does."
 			]
 			icon: "mca:book_cult_ancient"
 			id: "2D2F8BED2A0C527C"
@@ -2326,7 +2244,6 @@
 			dependencies: ["4A8CD54E6701A36B"]
 			description: [
 				"Have your first baby"
-				"Pops the moment the advancement does."
 			]
 			icon: "mca:baby_boy"
 			id: "098B8DE62F619CB7"
@@ -2353,7 +2270,6 @@
 			dependencies: ["4A8CD54E6701A36B"]
 			description: [
 				"Abort a baby by unconventional means."
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:furnace"
 			id: "5E4920E01A205A0E"
@@ -2380,7 +2296,6 @@
 			dependencies: ["4A8CD54E6701A36B"]
 			description: [
 				"Achieve 50 hearts"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:emerald"
 			id: "48053EC0B3A7CFD2"
@@ -2407,7 +2322,6 @@
 			dependencies: ["098B8DE62F619CB7"]
 			description: [
 				"Let your children do the work."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2440,7 +2354,6 @@
 			dependencies: ["098B8DE62F619CB7"]
 			description: [
 				"Your baby has become a child!"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2473,7 +2386,6 @@
 			dependencies: ["098B8DE62F619CB7"]
 			description: [
 				"Have two babies for the price of one!"
-				"Pops the moment the advancement does."
 			]
 			icon: "mca:baby_girl"
 			id: "22BB2A633DA4D15F"
@@ -2500,7 +2412,6 @@
 			dependencies: ["48053EC0B3A7CFD2"]
 			description: [
 				"Achieve 200 hearts in a relationship"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:emerald_block"
 			id: "067ED3FF29C6D23A"
@@ -2527,7 +2438,6 @@
 			dependencies: ["48053EC0B3A7CFD2"]
 			description: [
 				"Give a perfect gift"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2560,7 +2470,6 @@
 			dependencies: ["48053EC0B3A7CFD2"]
 			description: [
 				"Get engaged and marry a villager"
-				"Pops the moment the advancement does."
 			]
 			icon: "mca:wedding_ring"
 			id: "49B5C544D9D39B28"
@@ -2587,7 +2496,6 @@
 			dependencies: ["48053EC0B3A7CFD2"]
 			description: [
 				"Get your first rank in a village."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2620,7 +2528,6 @@
 			dependencies: ["33FC079E1DABF54B"]
 			description: [
 				"Successfully raise a functioning adult"
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2652,7 +2559,6 @@
 		{
 			description: [
 				"Get the Noble rank."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2684,7 +2590,6 @@
 		{
 			description: [
 				"Start a family with a villager"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:bread"
 			id: "47C82BCD7238FC39"
@@ -2710,7 +2615,6 @@
 		{
 			description: [
 				"Father at least two generations of off-spring"
-				"Pops the moment the advancement does."
 			]
 			icon: "minecraft:clock"
 			id: "03E165FB1EF0C741"
@@ -2736,7 +2640,6 @@
 		{
 			description: [
 				"Get promoted to the Mayor."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1
@@ -2768,7 +2671,6 @@
 		{
 			description: [
 				"Become a Monarch."
-				"Pops the moment the advancement does."
 			]
 			icon: {
 				Count: 1

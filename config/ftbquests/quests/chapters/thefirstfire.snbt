@@ -12,7 +12,7 @@
 			description: [
 				"You woke four and a half thousand years late into a world that finished without you."
 				"Nine civilisations left their knowledge lying around in pieces. None of it was left for you."
-				"First, survive the week. The reading comes after."
+				"First, read the scroll in your pack. The week starts after that."
 			]
 			icon: "minecraft:campfire"
 			id: "223503805E7BCDB0"
@@ -29,7 +29,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["223503805E7BCDB0"]
+			dependencies: ["6CB4BAFD6B632898"]
 			description: [
 				"A torch that stays lit is a decision somebody has to keep making."
 				"This world does not hand you permanent light. It lends it."
@@ -51,11 +51,11 @@
 				type: "item"
 			}]
 			title: "Something To Burn"
-			x: -3.0d
-			y: 3.0d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["4121929587CA2F6F"]
+			dependencies: ["668E8A444E9A0155"]
 			description: [
 				"Every civilisation in the archive begins its record with a wall."
 				"Not a god, not a king. A wall, and the date they finished it."
@@ -84,8 +84,8 @@
 				}
 			]
 			title: "Four Walls"
-			x: -1.0d
-			y: 5.5d
+			x: 6.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7920F8E2795B8D4C"]
@@ -110,11 +110,11 @@
 				type: "item"
 			}]
 			title: "Somewhere To Wake Up"
-			x: 1.0d
-			y: 8.0d
+			x: 12.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["668E8A444E9A0155"]
+			dependencies: ["4433FE12AE359878"]
 			description: [
 				"Temperature in this world is a system with opinions."
 				"The Hoarfrost built an entire preservation-architecture around not being warm enough,"
@@ -137,12 +137,14 @@
 				type: "checkmark"
 			}]
 			title: "Against The Cold"
-			x: -1.0d
-			y: 3.0d
+			x: 14.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["7084CF1BA7CAFD18"]
-			description: ["Fur first, cleverness later. Every civilisation did it in that order."]
+			dependencies: ["79B359683972F0DB"]
+			description: [
+				"Fur first, cleverness later. Every civilisation did it in that order."
+			]
 			icon: "cold_sweat:goat_fur"
 			id: "2BBB6AFD4D86CD2B"
 			optional: true
@@ -161,12 +163,15 @@
 				type: "item"
 			}]
 			title: "Wear The Animal"
-			x: 1.0d
-			y: 5.5d
+			x: 16.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["2A17CFE97D0AA83C"]
-			description: ["The Forgesworn's whole doctrine in one object: if the world is the wrong temperature, bring your own."]
+			dependencies: ["79B359683972F0DB"]
+			description: [
+				"The Forgesworn's whole doctrine in one object: if the world is the wrong temperature, bring your own."
+				"&dNeeds:&r Stoneworking"
+			]
 			icon: "cold_sweat:boiler"
 			id: "4E34BF49EBE9CD60"
 			optional: true
@@ -185,17 +190,18 @@
 				type: "item"
 			}]
 			title: "Heat You Can Carry"
-			x: 3.0d
-			y: 8.0d
+			x: 18.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["1EB5135576AD55FD"]
+			dependencies: ["79B359683972F0DB"]
 			description: [
 				"Thirst is the quietest of the systems and the fastest."
 				"The Gilded Sands priced a caravan route by how much of it was between wells."
 			]
 			icon: "thirst:clay_bowl"
 			id: "7448B2A67040E2E2"
+			optional: true
 			rewards: [{
 				count: 24
 				id: "3258FE2201CA489B"
@@ -211,17 +217,18 @@
 				type: "item"
 			}]
 			title: "Something To Drink From"
-			x: 1.0d
-			y: 3.0d
+			x: 16.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["2BBB6AFD4D86CD2B"]
+			dependencies: ["731BE6E07AF2A915"]
 			description: [
 				"Standing water is a decision. Boiled water is a discipline."
 				"The difference between those two sentences is most of the early archive."
 			]
 			icon: "thirst:terracotta_water_bowl"
 			id: "7B6C9F10CFFE3D83"
+			optional: true
 			rewards: [{
 				count: 32
 				id: "2570A03C14196B0F"
@@ -237,12 +244,14 @@
 				type: "item"
 			}]
 			title: "Water You Can Trust"
-			x: 3.0d
-			y: 5.5d
+			x: 20.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["4E34BF49EBE9CD60"]
-			description: ["Clay, fired, holds water without opinions. This is the oldest craft in the record and nobody signed it."]
+			dependencies: ["7448B2A67040E2E2"]
+			description: [
+				"Clay, fired, holds water without opinions. This is the oldest craft in the record and nobody signed it."
+			]
 			icon: "thirst:terracotta_bowl"
 			id: "731BE6E07AF2A915"
 			optional: true
@@ -261,17 +270,18 @@
 				type: "item"
 			}]
 			title: "The Fired Bowl"
-			x: -3.0d
-			y: 10.5d
+			x: 18.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["7448B2A67040E2E2"]
+			dependencies: ["7920F8E2795B8D4C"]
 			description: [
 				"Fire changes food permanently, which is the same principle behind every furnace in this world."
 				"The Long Table chapter is four thousand years of people noticing that."
 			]
 			icon: "minecraft:cooked_beef"
 			id: "4AAFBF3B92198132"
+			optional: true
 			rewards: [{
 				count: 24
 				id: "01B4C7239D5FCB62"
@@ -287,15 +297,17 @@
 				type: "item"
 			}]
 			title: "The First Meal"
-			x: 3.0d
-			y: 3.0d
+			x: 10.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["7B6C9F10CFFE3D83"]
-			description: ["Grain, ground, wetted, heated. Four steps, nine civilisations, one answer."]
+			dependencies: ["2A17CFE97D0AA83C"]
+			description: [
+				"Grain, ground, wetted, heated. Four steps, nine civilisations, one answer."
+				"Your pack already holds five."
+			]
 			icon: "minecraft:bread"
 			id: "4433FE12AE359878"
-			optional: true
 			rewards: [{
 				count: 32
 				id: "11611D308A5C74FF"
@@ -311,11 +323,11 @@
 				type: "item"
 			}]
 			title: "Bread Is A Technology"
-			x: -3.0d
-			y: 8.0d
+			x: 14.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["4AAFBF3B92198132"]
+			dependencies: ["7084CF1BA7CAFD18"]
 			description: ["Stoneworking is a discipline with a scroll of its own and this is the entrance exam."]
 			icon: {
 				Count: 1
@@ -346,11 +358,11 @@
 				type: "item"
 			}]
 			title: "Tools Of Stone"
-			x: -3.0d
-			y: 5.5d
+			x: 8.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["4433FE12AE359878"]
+			dependencies: ["4121929587CA2F6F"]
 			description: [
 				"Heat applied to the right material changes it permanently."
 				"This is the principle behind every machine that comes later, and the Forgesworn never found a better one."
@@ -372,17 +384,18 @@
 				type: "item"
 			}]
 			title: "Fire Eats Everything"
-			x: -1.0d
-			y: 8.0d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["731BE6E07AF2A915"]
+			dependencies: ["4121929587CA2F6F"]
 			description: [
 				"The Cathedral copied cooking freely and guarded metallurgy."
 				"Ask why and the answer is every war in the record."
 			]
 			icon: "minecraft:raw_iron"
 			id: "42D3A0ADCAC36177"
+			optional: true
 			rewards: [{
 				count: 32
 				id: "6CCC6A84CD60BB3C"
@@ -398,16 +411,17 @@
 				type: "item"
 			}]
 			title: "The First Metal"
-			x: -1.0d
-			y: 10.5d
+			x: 8.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["04377AE588E14EC4"]
+			dependencies: ["223503805E7BCDB0"]
 			description: [
 				"A scroll. Water-damaged, unsigned, and older than every ruin you have walked past."
 				"The Convent suppressed authorship for its first three centuries , *the Cathedral wrote it* was the"
 				"standard formula , so most of these have no name on them."
 				"Most of the people who wrote them died young. That is not a metaphor; it is in the personnel records."
+				"Yours is already in your pack."
 			]
 			icon: "historystages:research_scroll"
 			id: "39C5C0DE4AD43CD0"
@@ -426,12 +440,15 @@
 				type: "item"
 			}]
 			title: "Somebody Wrote This Down"
-			x: 3.0d
-			y: 10.5d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["329B7DA181DFF005"]
+			dependencies: ["223503805E7BCDB0"]
 			description: [
+				"Read the scroll in your pack. Set your Research Pedestal down, lay the Survivor Codex on it and wait about two minutes."
+				"Until you have, the world keeps the torch, the table, the chest, the pickaxe, the furnace and the bed shut. Whatever you find still works in your hands."
+				""
 				"Nothing in this world is locked by a key. It is locked because you have not read the thing that explains it."
 				"That is the whole system. Find the text, study it, and the world quietly admits it knew how all along."
 			]
@@ -454,18 +471,19 @@
 				type: "historystages:history_stage"
 			}]
 			title: "Reading Is The Mechanic"
-			x: 1.0d
-			y: 13.0d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["39C5C0DE4AD43CD0"]
+			dependencies: ["4433FE12AE359878"]
 			description: [
 				"The Field Guide fills itself in when you look at something properly through glass."
 				"The Umvuthana recorded a creature before they fought it. They considered the order important."
+				"There is one in your pack."
+				"&dNeeds:&r Glassworking"
 			]
 			icon: "minecraft:spyglass"
 			id: "76CAD53E0384CFA9"
-			optional: true
 			rewards: [{
 				count: 32
 				id: "4AA06DE087BCB49C"
@@ -481,11 +499,11 @@
 				type: "item"
 			}]
 			title: "Look Before You Fight"
-			x: -3.0d
-			y: 13.0d
+			x: 16.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["76CAD53E0384CFA9"]
+			dependencies: ["7084CF1BA7CAFD18"]
 			description: [
 				"The stone changes at depth. Darker, harder, more honest."
 				"Every civilisation that built something lasting went down first."
@@ -509,11 +527,11 @@
 				type: "advancement"
 			}]
 			title: "The Mountain Opens"
-			x: -1.0d
-			y: 13.0d
+			x: 6.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["42D3A0ADCAC36177"]
+			dependencies: ["2A17CFE97D0AA83C"]
 			description: ["Something came for you and did not succeed, which is the entire content of most people's first week."]
 			icon: "minecraft:campfire"
 			id: "04377AE588E14EC4"
@@ -534,11 +552,11 @@
 				type: "advancement"
 			}]
 			title: "The First Night"
-			x: 1.0d
-			y: 10.5d
+			x: 12.5d
+			y: 2.5d
 		}
 		{
-			dependencies: ["223503805E7BCDB0"]
+			dependencies: ["1EB5135576AD55FD"]
 			description: [
 				"Hoarfrost work, by people who expected the cold to outlast them. It did."
 				""
@@ -583,16 +601,16 @@
 				}
 			]
 			title: "The Wayfarer's Endurance"
-			x: 6.0d
-			y: 3.0d
+			x: 14.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["223503805E7BCDB0"]
+			dependencies: ["668E8A444E9A0155"]
 			description: [
 				"The oldest kind of scroll: how to keep a light going when the world will not do it for you."
 				""
 				"&6Found in:&r chest loot, gingerbread town, grave loot and 6 more &8(35% a chest)"
-				"&bOpens:&r 378 entries and 1 whole body of work"
+				"&bOpens:&r 430 entries and 1 whole body of work"
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 3 minutes"
 			]
@@ -632,11 +650,11 @@
 				}
 			]
 			title: "Torch & Lantern Craft"
-			x: 6.0d
-			y: 5.5d
+			x: 4.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["223503805E7BCDB0"]
+			dependencies: ["2A17CFE97D0AA83C"]
 			description: [
 				"How to sleep somewhere that is not yours and wake up anyway."
 				""
@@ -681,8 +699,8 @@
 				}
 			]
 			title: "The Wilderness Camping Manual"
-			x: 6.0d
-			y: 8.0d
+			x: 12.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["223503805E7BCDB0"]

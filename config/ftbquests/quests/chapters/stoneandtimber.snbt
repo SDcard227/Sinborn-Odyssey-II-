@@ -30,7 +30,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abyssal ruins additions, caveman house, desert common and 6 more &8(25% a chest)"
-				"&bOpens:&r 1178 entries"
+				"&bOpens:&r 1133 entries"
 				"&dNeeds:&r one of The Dye Loom, Glassworking, Stoneworking, Woodworking"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -78,7 +78,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, basic loot and 39 more &8(14% a chest)"
-				"&bOpens:&r 847 entries"
+				"&bOpens:&r 816 entries"
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 3 minutes"
 			]
@@ -126,7 +126,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r aqua, caveman house, desert common and 5 more &8(25% a chest)"
-				"&bOpens:&r 1461 entries and 2 whole bodies of work"
+				"&bOpens:&r 1519 entries and 2 whole bodies of work"
 				"&dNeeds:&r one of The Dye Loom, Glassworking, Stoneworking, Woodworking"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -174,7 +174,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r dark forest warehouse, jungle warehouse, village dark forest house and 3 more &8(35% a chest)"
-				"&bOpens:&r 450 entries"
+				"&bOpens:&r 475 entries"
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 3 minutes"
 			]
@@ -270,7 +270,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r construction, village desert house, village library and 2 more &8(35% a chest)"
-				"&bOpens:&r 227 entries and 1 whole body of work"
+				"&bOpens:&r 236 entries and 1 whole body of work"
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 3 minutes"
 			]
@@ -319,7 +319,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r acropolis treasure, acropolis treasure additions, additional library loot and 5 more &8(25% a chest)"
-				"&bOpens:&r 216 entries and 1 whole body of work"
+				"&bOpens:&r 220 entries and 1 whole body of work"
 				"&dNeeds:&r one of The Dye Loom, Glassworking, Stoneworking, Woodworking"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -412,12 +412,40 @@
 			y: 3.2d
 		}
 		{
+			dependencies: ["62A9D24BA498F878"]
+			description: [
+				"Three wool over one Upgrade Base. It slots into a backpack like any other upgrade."
+				"&bHow:&r look at the ground and press Place Sleeping Bag in the backpack. Pick it up again before you go."
+			]
+			icon: "sophisticatedbackpacks:sleeping_upgrade"
+			id: "5E17C18641D46053"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "11E73177D7192238"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Carry the bed. Leave the house."
+			tasks: [{
+				id: "157360963B7F3D06"
+				item: "sophisticatedbackpacks:sleeping_upgrade"
+				title: "Sleeping Upgrade"
+				type: "item"
+			}]
+			title: "A Bed on Your Back"
+			x: -6.0d
+			y: 2.7d
+		}
+		{
 			dependencies: ["3244DBA5EA43DD8C"]
 			description: [
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r additional library loot, library, library higher basic and 4 more &8(25% a chest)"
-				"&bOpens:&r 21 entries"
+				"&bOpens:&r 26 entries"
 				"&dNeeds:&r Woodworking"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -515,7 +543,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r badlands warehouse, beach warehouse, dark forest warehouse and 18 more &8(25% a chest)"
-				"&bOpens:&r 385 entries and 1 whole body of work"
+				"&bOpens:&r 385 entries and 3 whole bodies of work"
 				"&dNeeds:&r one of The Dye Loom, Glassworking, Stoneworking, Woodworking"
 				"&aPedestal:&r Tier I, about 5 minutes"
 			]

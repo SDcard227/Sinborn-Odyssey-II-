@@ -50,6 +50,9 @@
 	fitOnOpen = true
 	#Play hover, open and drop animations? [Default: true]
 	animations = true
+	#Let reachable stages breathe: their border brightens and fades.
+	#Off while animations is off. [Default: true]
+	pulseReachable = true
 
 #How much of the map the PLAYER view reveals. The editor ignores this.
 [visibility]
@@ -130,8 +133,8 @@
 	[style.global]
 
 		[style.global.unlocked]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "ROUNDED"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -162,8 +165,8 @@
 			checkmark = true
 
 		[style.global.reachable]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "ROUNDED"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -194,8 +197,8 @@
 			checkmark = false
 
 		[style.global.locked]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "ROUNDED"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -226,8 +229,8 @@
 			checkmark = false
 
 		[style.global.blocked]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "ROUNDED"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -260,8 +263,8 @@
 	[style.individual]
 
 		[style.individual.unlocked]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "DIAMOND"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -292,8 +295,8 @@
 			checkmark = true
 
 		[style.individual.reachable]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "DIAMOND"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -324,8 +327,8 @@
 			checkmark = false
 
 		[style.individual.locked]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "DIAMOND"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -356,8 +359,8 @@
 			checkmark = false
 
 		[style.individual.blocked]
-			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND or HEXAGON.
-			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON
+			#Node outline: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, or NONE (icon only).
+			#Allowed Values: RECT, ROUNDED, CIRCLE, DIAMOND, HEXAGON, OCTAGON, PENTAGON, SHIELD, STAR, NONE
 			shape = "DIAMOND"
 			#Scale relative to the base node size.
 			#Range: 0.25 ~ 4.0
@@ -386,4 +389,166 @@
 			#Draw the status badge on the node? A tick on unlocked stages,
 			#a red no-entry sign on stages blocked by their logic.
 			checkmark = true
+
+#How the graph screen and the stage window look. Edited with the three
+#look editors (Config > Graph). In [look.view] and [look.window] an empty
+#colour or INHERIT means: use the value from [look.base].
+[look]
+
+	[look.base]
+		accentColor = "#FFCC00"
+		boxColor = "#1A1A1A"
+		borderColor = "#3D3D3D"
+		textColor = "#DDDDDD"
+		dimColor = "#7C7C7C"
+		#Allowed Values: LINE, VANILLA, NONE
+		borderKind = "LINE"
+		#Allowed Values: SQUARE, BEVELED
+		corners = "SQUARE"
+		#Allowed Values: HARD, SOFT, NONE
+		shadow = "HARD"
+		#Allowed Values: BAR, VANILLA, OUTLINE
+		buttonKind = "BAR"
+		buttonColor = "#4A4126"
+
+	[look.view]
+		gridColor = "#FFFFFF"
+		#Range: 0 ~ 80
+		canvasDarken = 0
+		#Allowed Values: OFF, LIGHT, STRONG
+		vignette = "OFF"
+		#Allowed Values: HIGHLIGHT, NOTHING
+		hoverLines = "HIGHLIGHT"
+		lineShadow = false
+		labelColor = ""
+		#Allowed Values: SMALL, NORMAL, LARGE
+		labelSize = "NORMAL"
+		labelShadow = false
+		#Allowed Values: NONE, BAND
+		labelBackground = "NONE"
+		#Allowed Values: OFF, NAME, NAME_STATE, NAME_STATE_DESCRIPTION
+		tooltipContent = "OFF"
+		#Allowed Values: BASE, VANILLA
+		tooltipBox = "BASE"
+		titleColor = "#FFFFFF"
+		#Allowed Values: NORMAL, LARGE
+		titleSize = "NORMAL"
+		#Allowed Values: LEFT, CENTER
+		titleAlign = "CENTER"
+		#Allowed Values: NONE, BAND
+		barBackground = "NONE"
+		barColor = "#141416"
+		#Allowed Values: NONE, ACCENT, SUBTLE
+		divider = "NONE"
+		accentColor = ""
+		#Allowed Values: BAR, NUMBER, OFF
+		progress = "BAR"
+		#Allowed Values: BAR, VANILLA, OUTLINE, INHERIT
+		buttonKind = "INHERIT"
+		buttonColor = ""
+		#Allowed Values: TITLE_BAR, BOTTOM
+		buttonPlacement = "TITLE_BAR"
+		zoomButtons = false
+		#Allowed Values: LEFT, RIGHT
+		sidebarSide = "LEFT"
+		#Range: 100 ~ 260
+		sidebarWidth = 165
+		boxColor = ""
+		#Range: 30 ~ 100
+		sidebarOpacity = 100
+		#Allowed Values: PLAIN, STRIPED, CARDS
+		rowStyle = "PLAIN"
+		#Allowed Values: BAR, FILL
+		selection = "BAR"
+		#Allowed Values: DIAMOND, STAGE_ICON, NONE
+		sidebarSymbol = "DIAMOND"
+		#Allowed Values: NAME, GRAPH, STATE
+		sidebarSort = "NAME"
+		groupByState = false
+		sidebarSearch = true
+		textColor = ""
+		dimColor = ""
+		#Allowed Values: BOTTOM_RIGHT, BOTTOM_LEFT, TOP_RIGHT
+		legendPos = "BOTTOM_RIGHT"
+		#Allowed Values: NORMAL, SMALL
+		legendSize = "NORMAL"
+		#Allowed Values: BOX, FREE
+		legendBox = "BOX"
+		#Allowed Values: LINE, VANILLA, NONE, INHERIT
+		borderKind = "INHERIT"
+		borderColor = ""
+		#Allowed Values: SQUARE, BEVELED, INHERIT
+		corners = "INHERIT"
+		#Allowed Values: HARD, SOFT, NONE, INHERIT
+		shadow = "NONE"
+
+	[look.window]
+		#Allowed Values: COLOR, TEXTURE
+		background = "COLOR"
+		boxColor = ""
+		texture = "minecraft:textures/block/deepslate_tiles.png"
+		#Range: 0 ~ 90
+		textureDarken = 40
+		#Allowed Values: X1, X2, X4
+		tileScale = "X1"
+		#Range: 30 ~ 100
+		opacity = 100
+		#Allowed Values: LINE, VANILLA, NONE, INHERIT
+		borderKind = "INHERIT"
+		borderColor = ""
+		#Range: 0 ~ 4
+		borderWidth = 1
+		#Allowed Values: SQUARE, BEVELED, INHERIT
+		corners = "INHERIT"
+		#Allowed Values: TOP, LEFT, NONE
+		accentEdge = "TOP"
+		accentColor = ""
+		#Allowed Values: HARD, SOFT, NONE, INHERIT
+		shadow = "INHERIT"
+		#Allowed Values: LARGE, COMPACT, TITLE_ONLY
+		headerLayout = "LARGE"
+		#Allowed Values: STAGE_SHAPE, SQUARE, ICON_ONLY, NONE
+		iconTile = "STAGE_SHAPE"
+		#Allowed Values: LEFT, CENTER
+		tilePosition = "LEFT"
+		#Allowed Values: NONE, BAND, TEXTURE
+		headerBackground = "NONE"
+		#Allowed Values: OUTLINE, FILLED, TEXT
+		stateStyle = "OUTLINE"
+		showStageId = false
+		#Allowed Values: NORMAL, LARGE
+		titleSize = "LARGE"
+		titleColor = "#FFFFFF"
+		textColor = ""
+		headingColor = ""
+		dimColor = ""
+		#Allowed Values: RULE, BAR, BAND, PLAIN
+		headingKind = "RULE"
+		#Allowed Values: LEFT, CENTER
+		headingAlign = "LEFT"
+		counters = true
+		#Allowed Values: BOX, INDENT, QUOTE, PLAIN
+		description = "BOX"
+		#Allowed Values: CHIPS, ROWS, TILES
+		stageEntries = "CHIPS"
+		#Allowed Values: DIAMOND, DOT, STRIPE
+		stateMarker = "DIAMOND"
+		#Allowed Values: SLOTS, LIST, GRID
+		itemEntries = "SLOTS"
+		#Allowed Values: VANILLA, DARK, BORDERLESS
+		slotStyle = "VANILLA"
+		#Allowed Values: NORMAL, TIGHT, WIDE
+		spacing = "NORMAL"
+		#Allowed Values: GRAPH, OWN
+		stateColors = "GRAPH"
+		unlockedColor = "#44CC99"
+		reachableColor = "#DDBB44"
+		lockedColor = "#999999"
+		blockedColor = "#FF5555"
+		#Allowed Values: BAR, VANILLA, OUTLINE, INHERIT
+		buttonKind = "INHERIT"
+		#Allowed Values: CENTER, RIGHT, FULL
+		buttonPosition = "CENTER"
+		buttonColor = ""
+		buttonAccent = ""
 

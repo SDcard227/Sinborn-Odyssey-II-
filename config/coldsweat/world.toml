@@ -1,14 +1,4 @@
 
-#─────────────────────────────────────────────────────────────────────────
-# Anywhere that uses IDs, such as blocks, biomes, dimensions, and structures, also supports:
-# • Tags (e.g. "#minecraft:is_underground")
-# • Comma-separated lists (e.g. "minecraft:desert,#minecraft:is_badlands")
-#     Applies the setting to all listed IDs. Can use tags, regular IDs, and negation interchangeably
-# • Negation (e.g. "!minecraft:jungle_leaves")
-#     Useful with lists/tags. Excludes the listed IDs from the setting
-#     i.e. "#minecraft:leaves,!minecraft:jungle_leaves" (all leaves EXCEPT jungle leaves)
-# Settings with "//v" will list elements vertically. Removing "//v" will list elements in one line
-#─────────────────────────────────────────────────────────────────────────
 [Dimensions]
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Applies an offset to the world's temperature across an entire dimension
@@ -33,129 +23,208 @@
 [Biomes]
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Applies an offset to the temperature of a biome
-	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp], [...], etc]
+	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp, *freezingPoint], [...], etc]
 	# └── [* = optional]
 	# • biome_id: The ID of the biome (e.g. "minecraft:desert")
 	# • lowTemp: The temperature offset at midnight
 	# • highTemp: The temperature offset at noon
 	# • *units: The units of the temperature ("f", "c", or "mc"). Defaults to Minecraft units (mc))
 	# • *waterTemp: Offsets the temperature of water in the biome
-	"Biome Temperature Offsets" = [
-	    ["minecraft:frozen_ocean", 0, 0, "f", -90],
-	    ["minecraft:deep_frozen_ocean", 0, 0, "f", -90],
-	    ["minecraft:frozen_river", 0, 0, "f", -90],
-	    ["minecraft:ice_spikes", 0, 0, "f", -90],
-	    ["minecraft:frozen_peaks", 0, 0, "f", -90],
-	    ["minecraft:jagged_peaks", 0, 0, "f", -90],
-	    ["minecraft:snowy_plains", 0, 0, "f", -85],
-	    ["minecraft:snowy_taiga", 0, 0, "f", -85],
-	    ["minecraft:snowy_beach", 0, 0, "f", -85],
-	    ["minecraft:snowy_slopes", 0, 0, "f", -85],
-	    ["minecraft:grove", 0, 0, "f", -85],
-	    ["minecraft:cold_ocean", 0, 0, "f", -80],
-	    ["minecraft:deep_cold_ocean", 0, 0, "f", -80],
-	    ["minecraft:stony_peaks", 0, 0, "f", -80],
-	    ["minecraft:stony_shore", 0, 0, "f", -80],
-	    ["minecraft:taiga", 0, 0, "f", -75],
-	    ["minecraft:old_growth_pine_taiga", 0, 0, "f", -75],
-	    ["minecraft:old_growth_spruce_taiga", 0, 0, "f", -75],
-	    ["minecraft:windswept_hills", 0, 0, "f", -70],
-	    ["minecraft:windswept_gravelly_hills", 0, 0, "f", -70],
-	    ["minecraft:windswept_forest", 0, 0, "f", -70],
-	    ["minecraft:plains", 0, 0, "f", -65],
-	    ["minecraft:forest", 0, 0, "f", -65],
-	    ["minecraft:birch_forest", 0, 0, "f", -65],
-	    ["minecraft:old_growth_birch_forest", 0, 0, "f", -65],
-	    ["minecraft:dark_forest", 0, 0, "f", -65],
-	    ["minecraft:flower_forest", 0, 0, "f", -65],
-	    ["minecraft:meadow", 0, 0, "f", -65],
-	    ["minecraft:river", 0, 0, "f", -65],
-	    ["minecraft:ocean", 0, 0, "f", -65],
-	    ["minecraft:deep_ocean", 0, 0, "f", -65],
-	    ["minecraft:beach", 0, 0, "f", -65],
-	    ["minecraft:cherry_grove", 0, 0, "f", -65],
-	    ["minecraft:mushroom_fields", 0, 0, "f", -65],
-	    ["minecraft:lukewarm_ocean", 0, 0, "f", -55],
-	    ["minecraft:deep_lukewarm_ocean", 0, 0, "f", -55],
-	    ["minecraft:swamp", 0, 0, "f", -55],
-	    ["minecraft:mangrove_swamp", 0, 0, "f", -50],
-	    ["minecraft:warm_ocean", 0, 0, "f", -45],
-	    ["minecraft:jungle", 0, 0, "f", -50],
-	    ["minecraft:sparse_jungle", 0, 0, "f", -50],
-	    ["minecraft:bamboo_jungle", 0, 0, "f", -50],
-	    ["minecraft:desert", 0, 0, "f", -80],
-	    ["minecraft:badlands", 0, 0, "f", -80],
-	    ["minecraft:eroded_badlands", 0, 0, "f", -80],
-	    ["minecraft:wooded_badlands", 0, 0, "f", -80],
-	    ["minecraft:savanna", 0, 0, "f", -70],
-	    ["minecraft:savanna_plateau", 0, 0, "f", -70],
-	    ["minecraft:windswept_savanna", 0, 0, "f", -70],
-	    ["desert:desert", 0, 0, "f", -80],
-	    ["desert:desert_rainy", -5, -5, "f", -75],
-	    ["desert:desert_trees", -10, -10, "f", -85]
-	]
+	# • *freezingPoint: Offsets the temperature at which water freezes in the biome
+	"Biome Temperature Offsets" = []
 	#─────────────────────────────────────────────────────────────────────────//v
 	# Defines the temperature of a biome, overriding the biome's default temperature
-	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp], [...], etc]
+	# ├── Format: [["biome_id", lowTemp, highTemp, *units, *waterTemp, *freezingPoint], [...], etc]
 	# └── [* = optional]
 	# • biome_id: The ID of the biome (e.g. "minecraft:desert")
 	# • lowTemp: The temperature of the biome at midnight
 	# • highTemp: The temperature of the biome at noon
 	# • *units: The units of the temperature ("f", "c", or "mc"). Defaults to Minecraft units (mc))
 	# • *waterTemp: The temperature of water in the biome
+	# • *freezingPoint: The temperature at which water freezes in the biome
 	"Biome Temperatures" = [
-	    ["minecraft:frozen_ocean", 10, 25, "f", 32],
-	    ["minecraft:deep_frozen_ocean", 5, 20, "f", 30],
-	    ["minecraft:frozen_river", 10, 25, "f", 32],
-	    ["minecraft:ice_spikes", 0, 15, "f", 30],
-	    ["minecraft:frozen_peaks", -5, 15, "f", 28],
-	    ["minecraft:jagged_peaks", -5, 15, "f", 28],
-	    ["minecraft:snowy_plains", 5, 25, "f", 33],
-	    ["minecraft:snowy_taiga", 5, 22, "f", 34],
-	    ["minecraft:snowy_beach", 10, 28, "f", 33],
-	    ["minecraft:snowy_slopes", 0, 20, "f", 32],
-	    ["minecraft:grove", 10, 28, "f", 35],
-	    ["minecraft:cold_ocean", 30, 45, "f", 40],
-	    ["minecraft:deep_cold_ocean", 28, 40, "f", 38],
-	    ["minecraft:stony_peaks", 25, 45, "f", 40],
-	    ["minecraft:stony_shore", 30, 48, "f", 42],
-	    ["minecraft:taiga", 30, 50, "f", 44],
-	    ["minecraft:old_growth_pine_taiga", 28, 48, "f", 43],
-	    ["minecraft:old_growth_spruce_taiga", 28, 48, "f", 43],
-	    ["minecraft:windswept_hills", 32, 52, "f", 46],
-	    ["minecraft:windswept_gravelly_hills", 32, 52, "f", 46],
-	    ["minecraft:windswept_forest", 35, 55, "f", 48],
-	    ["minecraft:plains", 45, 78, "f", 55],
-	    ["minecraft:forest", 42, 72, "f", 52],
-	    ["minecraft:birch_forest", 42, 72, "f", 52],
-	    ["minecraft:old_growth_birch_forest", 42, 72, "f", 52],
-	    ["minecraft:dark_forest", 40, 68, "f", 50],
-	    ["minecraft:flower_forest", 44, 74, "f", 53],
-	    ["minecraft:meadow", 40, 70, "f", 52],
-	    ["minecraft:river", 42, 70, "f", 55],
-	    ["minecraft:ocean", 40, 60, "f", 50],
-	    ["minecraft:deep_ocean", 38, 55, "f", 45],
-	    ["minecraft:beach", 50, 80, "f", 58],
-	    ["minecraft:cherry_grove", 45, 72, "f", 53],
-	    ["minecraft:mushroom_fields", 50, 70, "f", 55],
-	    ["minecraft:lukewarm_ocean", 55, 75, "f", 68],
-	    ["minecraft:deep_lukewarm_ocean", 52, 70, "f", 65],
-	    ["minecraft:swamp", 55, 82, "f", 65],
-	    ["minecraft:mangrove_swamp", 65, 88, "f", 72],
-	    ["minecraft:warm_ocean", 70, 85, "f", 78],
-	    ["minecraft:jungle", 70, 92, "f", 76],
-	    ["minecraft:sparse_jungle", 68, 88, "f", 74],
-	    ["minecraft:bamboo_jungle", 70, 92, "f", 76],
-	    ["minecraft:desert", 55, 120, "f", 62],
-	    ["minecraft:badlands", 55, 115, "f", 60],
-	    ["minecraft:eroded_badlands", 55, 115, "f", 60],
-	    ["minecraft:wooded_badlands", 55, 110, "f", 62],
-	    ["minecraft:savanna", 60, 95, "f", 70],
-	    ["minecraft:savanna_plateau", 58, 92, "f", 68],
-	    ["minecraft:windswept_savanna", 55, 88, "f", 66],
-	    ["netherexp:black_ice_glaciers", -10, 10, "f", 25],
-	    ["minecraft:soul_sand_valley", 25, 50, "f", 40],
-	    ["luminous_nether:ash_forest", 30, 55, "f", 42]
+	    ["minecraft:badlands", 84, 120, "F"],
+	    ["minecraft:bamboo_jungle", 76, 87, "F"],
+	    ["minecraft:beach", 52, 84, "F"],
+	    ["minecraft:birch_forest", 47, 77, "F"],
+	    ["minecraft:cherry_grove", 42, 67, "F"],
+	    ["minecraft:cold_ocean", 39, 70, "F"],
+	    ["minecraft:dark_forest", 53, 80, "F"],
+	    ["minecraft:deep_cold_ocean", 39, 70, "F"],
+	    ["minecraft:deep_dark", 63, 63, "F"],
+	    ["minecraft:deep_frozen_ocean", 8, 31, "F"],
+	    ["minecraft:deep_lukewarm_ocean", 39, 70, "F"],
+	    ["minecraft:deep_ocean", 39, 70, "F"],
+	    ["minecraft:desert", 48, 115, "F"],
+	    ["minecraft:dripstone_caves", "disable"],
+	    ["minecraft:eroded_badlands", 88, 120, "F"],
+	    ["minecraft:flower_forest", 51, 76, "F"],
+	    ["minecraft:forest", 51, 76, "F"],
+	    ["minecraft:frozen_ocean", 15, 31, "F"],
+	    ["minecraft:frozen_peaks", 8, 31, "F"],
+	    ["minecraft:frozen_river", 15, 31, "F"],
+	    ["minecraft:grove", 10, 36, "F"],
+	    ["minecraft:ice_spikes", 17, 47, "F"],
+	    ["minecraft:jagged_peaks", -11, 12, "F"],
+	    ["minecraft:jungle", 76, 89, "F"],
+	    ["minecraft:lukewarm_ocean", 39, 70, "F"],
+	    ["minecraft:lush_caves", 39, 70, "F"],
+	    ["minecraft:mangrove_swamp", 56, 80, "F"],
+	    ["minecraft:meadow", 42, 67, "F"],
+	    ["minecraft:mushroom_fields", 61, 84, "F"],
+	    ["minecraft:ocean", 39, 70, "F"],
+	    ["minecraft:old_growth_birch_forest", 58, 72, "F"],
+	    ["minecraft:old_growth_pine_taiga", 48, 62, "F"],
+	    ["minecraft:old_growth_spruce_taiga", 48, 62, "F"],
+	    ["minecraft:plains", 52, 84, "F"],
+	    ["minecraft:river", "disable"],
+	    ["minecraft:savanna", 70, 95, "F"],
+	    ["minecraft:savanna_plateau", 76, 98, "F"],
+	    ["minecraft:small_end_islands", 39, 70, "F"],
+	    ["minecraft:snowy_beach", 8, 30, "F"],
+	    ["minecraft:snowy_plains", 8, 30, "F"],
+	    ["minecraft:snowy_slopes", 24, 32, "F"],
+	    ["minecraft:snowy_taiga", 8, 30, "F"],
+	    ["minecraft:soul_sand_valley", 53, 53, "F"],
+	    ["minecraft:sparse_jungle", 62, 87, "F"],
+	    ["minecraft:stony_peaks", 60, 94, "F"],
+	    ["minecraft:stony_shore", 50, 64, "F"],
+	    ["minecraft:sunflower_plains", 52, 84, "F"],
+	    ["minecraft:swamp", 72, 84, "F"],
+	    ["minecraft:taiga", 44, 62, "F"],
+	    ["minecraft:warm_ocean", 67, 76, "F"],
+	    ["minecraft:windswept_forest", 48, 66, "F"],
+	    ["minecraft:windswept_gravelly_hills", 24, 58, "F"],
+	    ["minecraft:windswept_hills", 24, 58, "F"],
+	    ["minecraft:windswept_savanna", 67, 90, "F"],
+	    ["minecraft:wooded_badlands", 80, 108, "F"],
+	    ["terralith:alpine_grove", 16, 53, "F"],
+	    ["terralith:amethyst_rainforest", 69, 84, "F"],
+	    ["terralith:ancient_sands", 83, 130, "F"],
+	    ["terralith:arid_highlands", 74, 102, "F"],
+	    ["terralith:basalt_cliffs", 76, 122, "F"],
+	    ["terralith:birch_taiga", 40, 62, "F"],
+	    ["terralith:blooming_plateau", 49, 78, "F"],
+	    ["terralith:brushland", 64, 89, "F"],
+	    ["terralith:bryce_canyon", 72, 110, "F"],
+	    ["terralith:caldera", 58, 71, "F"],
+	    ["terralith:cloud_forest", 38, 58, "F"],
+	    ["terralith:desert_canyon", 73, 121, "F"],
+	    ["terralith:desert_spires", 60, 121, "F"],
+	    ["terralith:forested_highlands", 43, 70, "F"],
+	    ["terralith:fractured_savanna", 65, 92, "F"],
+	    ["terralith:granite_cliffs", 65, 85, "F"],
+	    ["terralith:haze_mountain", 62, 74, "F"],
+	    ["terralith:highlands", 62, 74, "F"],
+	    ["terralith:lavender_forest", 56, 75, "F"],
+	    ["terralith:lavender_valley", 59, 76, "F"],
+	    ["terralith:moonlight_valley", 57, 76, "F"],
+	    ["terralith:orchid_swamp", 62, 81, "F"],
+	    ["terralith:red_oasis", 58, 94, "F"],
+	    ["terralith:rocky_mountains", 45, 73, "F"],
+	    ["terralith:sandstone_valley", 78, 114, "F"],
+	    ["terralith:savanna_badlands", 68, 99, "F"],
+	    ["terralith:shield", 48, 68, "F"],
+	    ["terralith:shield_clearing", 28, 80, "F"],
+	    ["terralith:steppe", 44, 78, "F"],
+	    ["terralith:temperate_highlands", 54, 80, "F"],
+	    ["terralith:volcanic_crater", 96, 162, "F"],
+	    ["terralith:volcanic_peaks", 76, 122, "F"],
+	    ["terralith:warped_mesa", 66, 84, "F"],
+	    ["terralith:yellowstone", 47, 68, "F"],
+	    ["alexscaves:abyssal_chasm", 40, 70, "F"],
+	    ["alexscaves:candy_cavity", 41, 86, "F"],
+	    ["alexscaves:forlorn_hollows", 45, 82, "F"],
+	    ["alexscaves:magnetic_caves", 43, 75, "F"],
+	    ["alexscaves:primordial_caves", 59, 91, "F"],
+	    ["alexscaves:toxic_caves", 38, 71, "F"],
+	    ["desert:desert", 48, 115, "F"],
+	    ["desert:desert_rainy", 48, 108, "F"],
+	    ["desert:desert_trees", 52, 105, "F"],
+	    ["foragersinsight:dark_woodlands", 51, 76, "F"],
+	    ["incision:eroded_yard", 40, 70, "F"],
+	    ["incision:gravelfalls", 40, 70, "F"],
+	    ["luminousworld:auburn_forest", 40, 70, "F"],
+	    ["quark:glimmering_weald", 52, 84, "F"],
+	    ["spawn:ant_gardens", 52, 84, "F"],
+	    ["spawn:cold_island", 52, 84, "F"],
+	    ["spawn:deep_warm_ocean", 40, 70, "F"],
+	    ["spawn:dodo_island", 52, 84, "F"],
+	    ["spawn:rocky_shore", 52, 84, "F"],
+	    ["spawn:sandy_island", 52, 84, "F"],
+	    ["spawn:seagrass_meadow", 40, 70, "F"],
+	    ["spawn:tide_pool", 52, 84, "F"],
+	    ["spawn:tropical_island", 52, 84, "F"],
+	    ["spawn:volcanic_island", 52, 84, "F"],
+	    ["terralith:alpha_islands", 51, 76, "F"],
+	    ["terralith:alpha_islands_winter", 19, 45, "F"],
+	    ["terralith:alpine_highlands", 40, 66, "F"],
+	    ["terralith:amethyst_canyon", 63, 87, "F"],
+	    ["terralith:ashen_savanna", 54, 100, "F"],
+	    ["terralith:blooming_valley", 51, 76, "F"],
+	    ["terralith:cave/andesite_caves", 60, 94, "F"],
+	    ["terralith:cave/crystal_caves", 60, 94, "F"],
+	    ["terralith:cave/deep_caves", 42, 76, "F"],
+	    ["terralith:cave/desert_caves", 52, 84, "F"],
+	    ["terralith:cave/diorite_caves", 60, 94, "F"],
+	    ["terralith:cave/frostfire_caves", 52, 84, "F"],
+	    ["terralith:cave/fungal_caves", 60, 94, "F"],
+	    ["terralith:cave/granite_caves", 60, 94, "F"],
+	    ["terralith:cave/ice_caves", 60, 94, "F"],
+	    ["terralith:cave/infested_caves", 60, 94, "F"],
+	    ["terralith:cave/mantle_caves", 100, 144, "F"],
+	    ["terralith:cave/thermal_caves", 52, 84, "F"],
+	    ["terralith:cave/tuff_caves", 60, 94, "F"],
+	    ["terralith:cave/underground_jungle", 40, 70, "F"],
+	    ["terralith:cold_shrubland", 16, 61, "F"],
+	    ["terralith:desert_oasis", 58, 94, "F"],
+	    ["terralith:emerald_peaks", 20, 53, "F"],
+	    ["terralith:frozen_cliffs", 17, 47, "F"],
+	    ["terralith:glacial_chasm", 17, 47, "F"],
+	    ["terralith:gravel_beach", 52, 84, "F"],
+	    ["terralith:gravel_desert", 23, 53, "F"],
+	    ["terralith:hot_shrubland", 52, 84, "F"],
+	    ["terralith:ice_marsh", 26, 50, "F"],
+	    ["terralith:jungle_mountains", 63, 87, "F"],
+	    ["terralith:lush_desert", 52, 105, "F"],
+	    ["terralith:lush_valley", 38, 62, "F"],
+	    ["terralith:mirage_isles", 51, 76, "F"],
+	    ["terralith:moonlight_grove", 51, 76, "F"],
+	    ["terralith:mountain_steppe", 35, 66, "F"],
+	    ["terralith:painted_mountains", 60, 94, "F"],
+	    ["terralith:rocky_jungle", 63, 87, "F"],
+	    ["terralith:rocky_shrubland", 16, 61, "F"],
+	    ["terralith:sakura_grove", 51, 76, "F"],
+	    ["terralith:sakura_valley", 51, 76, "F"],
+	    ["terralith:savanna_slopes", 54, 100, "F"],
+	    ["terralith:scarlet_mountains", 20, 53, "F"],
+	    ["terralith:shrubland", 64, 108, "F"],
+	    ["terralith:siberian_grove", 25, 50, "F"],
+	    ["terralith:siberian_taiga", 28, 48, "F"],
+	    ["terralith:skylands", 40, 70, "F"],
+	    ["terralith:skylands_autumn", 40, 70, "F"],
+	    ["terralith:skylands_spring", 40, 70, "F"],
+	    ["terralith:skylands_summer", 40, 70, "F"],
+	    ["terralith:skylands_winter", 26, 56, "F"],
+	    ["terralith:snowy_badlands", 17, 47, "F"],
+	    ["terralith:snowy_cherry_grove", 24, 49, "F"],
+	    ["terralith:snowy_maple_forest", 18, 55, "F"],
+	    ["terralith:snowy_shield", 24, 49, "F"],
+	    ["terralith:stony_spires", 46, 81, "F"],
+	    ["terralith:tropical_jungle", 63, 87, "F"],
+	    ["terralith:valley_clearing", 44, 78, "F"],
+	    ["terralith:warm_river", 40, 70, "F"],
+	    ["terralith:white_cliffs", 33, 67, "F"],
+	    ["terralith:white_mesa", 72, 110, "F"],
+	    ["terralith:windswept_spires", 24, 58, "F"],
+	    ["terralith:wintry_forest", -7, 26, "F"],
+	    ["terralith:wintry_lowlands", -7, 26, "F"],
+	    ["terralith:yosemite_cliffs", 36, 61, "F"],
+	    ["terralith:yosemite_lowlands", 31, 56, "F"],
+	    ["youkaisfeasts:animal_path", 51, 76, "F"],
+	    ["youkaisfeasts:sakura_birch_forest", 51, 76, "F"],
+	    ["youkaisfeasts:sakura_forest", 51, 76, "F"],
+	    ["youkaisfeasts:sakura_taiga", 51, 76, "F"]
 	]
 
 [Blocks]
@@ -174,9 +243,23 @@
 	# • *tempLimit: The maximum world temperature at which this block temp will have any effect.
 	#   (Represents the minimum temp if the block temp is negative)
 	"Block Temperatures" = [
-	    ["minecraft:water", -0.4, 3, "mc", -0.8],
-	    ["netherexp:soul_magma_block", -0.5, 3, "mc", -1.0],
-	    ["netherexp:black_ice", -1.0, 4, "mc", -2.5]
+	    ["cold_sweat:boiler", 15, 7, "f", 36, "lit=true", "", 212],
+	    ["cold_sweat:icebox", -0.33333, 7, "mc", 0.8, "frosted=true", "", 0.0],
+	    ["minecraft:lava", 30, 7, "f", 200, "", "", 1000, true],
+	    ["#minecraft:fire", 25, 7, "f", 50, "", "", 400],
+	    ["#minecraft:campfires", 25, 7, "f", 50, "lit=true", "", 400],
+	    ["minecraft:magma_block", 20, 3, "f", 48],
+	    ["minecraft:lava_cauldron", 30, 7, "f", 200, "", "", 1000, true],
+	    ["minecraft:ice", -0.22222, 4, "mc", 0.53333, "", "", 0.02222],
+	    ["minecraft:packed_ice", -0.33333, 4, "mc", 1.06667, "", "", -0.35556],
+	    ["minecraft:blue_ice", -0.44444, 4, "mc", 1.42222, "", "", -0.71111],
+	    ["#minecraft:ice", -0.13333, 4, "mc", 0.6, "", "", 0.02222],
+	    ["create:blaze_burner", 5, 3, "f", 30, "blaze=smouldering", "", 400],
+	    ["create:blaze_burner", 12, 4, "f", 30, "blaze=fading", "", 400],
+	    ["create:blaze_burner", 20, 5, "f", 45, "blaze=kindled", "", 400],
+	    ["create:blaze_burner", 30, 6, "f", 60, "blaze=seething", "", 400],
+	    ["netherexp:soul_magma_block", -0.5, 3, "mc", 1.0],
+	    ["netherexp:black_ice", -0.5, 4, "mc", 1.0]
 	]
 	#─────────────────────────────────────────────────────────────────────────
 	# The maximum range of blocks' area of effect
@@ -207,7 +290,7 @@
 	#Range: 0.0 ~ Infinity
 	"Rain Soak Speed" = 0.0125
 	#─────────────────────────────────────────────────────────────────────────
-	# The maximum soak level a player can reach from rain alone (0.0 - 1.0)
+	# The maximum temperature effect of rain soaking on the player, in MC units
 	#Range: 0.0 ~ Infinity
 	"Max Rain Soak" = 0.2
 
@@ -368,4 +451,26 @@
 		Autumn = [0.2, 0, -0.2]
 		Winter = [-0.4, -0.6, -0.4]
 		Spring = [-0.2, 0, 0.2]
+
+#─────────────────────────────────────────────────────────────────────────
+# Anywhere that uses IDs, such as blocks, biomes, dimensions, and structures, also supports:
+# • Tags (e.g. "#minecraft:is_underground")
+# • Comma-separated lists (e.g. "minecraft:desert,#minecraft:is_badlands")
+#     Applies the setting to all listed IDs. Can use tags, regular IDs, and negation interchangeably
+# • Negation (e.g. "!minecraft:jungle_leaves")
+#     Useful with lists/tags. Excludes the listed IDs from the setting
+#     i.e. "#minecraft:leaves,!minecraft:jungle_leaves" (all leaves EXCEPT jungle leaves)
+# Settings with "//v" will list elements vertically. Removing "//v" will list elements in one line
+#─────────────────────────────────────────────────────────────────────────
+[General]
+	#─────────────────────────────────────────────────────────────────────────//v
+	# The time of day when the world is at its hottest, in ticks
+	# └── 0 = sunrise, 6000 = noon, 12000 = sunset, 18000 = midnight
+	#Range: 0 ~ 24000
+	"Hottest Time" = 6000
+	#─────────────────────────────────────────────────────────────────────────//v
+	# The time of day when the world is at its coldest, in ticks
+	# └── 0 = sunrise, 6000 = noon, 12000 = sunset, 18000 = midnight
+	#Range: 0 ~ 24000
+	"Coldest Time" = 18000
 

@@ -42,7 +42,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abyssal ruins, caveman house, cooker and 38 more &8(17% a chest)"
-				"&bOpens:&r 907 entries"
+				"&bOpens:&r 913 entries"
 				"&dNeeds:&r one of The Agronomist Path, The Larder's Methods, The Pantry"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -90,7 +90,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r bastion other, chapel, infernal fortress and 2 more &8(17% a chest)"
-				"&bOpens:&r 369 entries"
+				"&bOpens:&r 310 entries"
 				"&dNeeds:&r On Infernal Passage"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -187,7 +187,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r caveman house, underground cabin, underground cabin primordial caves &8(17% a chest)"
-				"&bOpens:&r 341 entries"
+				"&bOpens:&r 342 entries"
 				"&dNeeds:&r one of Archaeology Mastery, The Wild Study; any one of 34 other scrolls"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -236,7 +236,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r forlorn ruins, forlorn ruins additions new, underground cabin forlorn hollows &8(17% a chest)"
-				"&bOpens:&r 73 entries"
+				"&bOpens:&r 74 entries"
 				"&dNeeds:&r one of Archaeology Mastery, The Wild Study; any one of 33 other scrolls"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -383,7 +383,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r dwemer ruin common, dwemer ruin epic, dwemer ruin rare and 1 more &8(4% a chest)"
-				"&bOpens:&r 15 entries and 1 whole body of work"
+				"&bOpens:&r 23 entries and 1 whole body of work"
 				"&dNeeds:&r any one of 15 other scrolls; 35 levels of experience, spent"
 				"&aPedestal:&r Tier IV, about 30 minutes"
 			]
@@ -432,7 +432,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r acropolis treasure, ancient city, ancient city additions and 2 more &8(12% a chest)"
-				"&bOpens:&r 87 entries"
+				"&bOpens:&r 101 entries"
 				"&dNeeds:&r Archaeology Mastery; any one of 33 other scrolls"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -1647,6 +1647,7 @@
 				}
 			}
 			id: "7F57E3053363BF8F"
+			invisible: true
 			optional: true
 			rewards: [{
 				count: 16
@@ -1662,7 +1663,7 @@
 				structure: "alexscaves:forlorn_canyon"
 				type: "structure"
 			}]
-			title: "Forlorn Canyon"
+			title: "Forlorn Canyon (second entry)"
 			x: 2.0d
 			y: 18.0d
 		}
@@ -1898,7 +1899,7 @@
 			y: 20.0d
 		}
 		{
-			dependencies: ["7F57E3053363BF8F"]
+			dependencies: ["7FB4937387DC3C5E"]
 			description: [
 				"Death-court architecture. The Gilded Sands built filing systems and called them tombs."
 				"Everything old is underneath something new."

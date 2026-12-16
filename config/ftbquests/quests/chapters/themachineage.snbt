@@ -78,7 +78,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft, abandoned mineshaft bc, abandoned mineshaft chalk loot and 8 more &8(17% a chest)"
-				"&bOpens:&r 779 entries and 6 whole bodies of work"
+				"&bOpens:&r 904 entries and 5 whole bodies of work"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -121,12 +121,60 @@
 			y: -5.7d
 		}
 		{
+			dependencies: ["0EE2DC348C521B51"]
+			description: [
+				"Copied out by a field surgeon who also kept a forge. The margins are full of measurements for hands."
+				""
+				"&6Found in:&r dwemer ruins and legendary Create vaults &8(10-12% a chest)"
+				"&bOpens:&r 1 whole body of work"
+				"&dNeeds:&r Kinetic Engineering; Carnal Anatomy; The Apothecary's Tonic"
+				"&aPedestal:&r Tier III, about 12 minutes"
+			]
+			icon: "chromeware:cyber_arm"
+			id: "4E00E572178F3196"
+			rewards: [{
+				count: 12
+				id: "1280F160579783C2"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "The body, rebuilt in brass."
+			tasks: [
+				{
+					id: "09B9083EE1A96F46"
+					item: {
+						Count: 1
+						id: "historystages:research_scroll"
+						tag: {
+							StageResearch: "flesh_and_brass"
+						}
+					}
+					match_nbt: true
+					title: "Find the scroll"
+					type: "item"
+				}
+				{
+					id: "2A3DA60D3D12BB74"
+					individual: true
+					negate: false
+					stage: "flesh_and_brass"
+					title: "Research it"
+					type: "historystages:history_stage"
+				}
+			]
+			title: "Flesh and Brass"
+			x: 5.8d
+			y: -12.0d
+		}
+		{
 			dependencies: ["20491185E0CEA39D"]
 			description: [
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r basic loot, legend loot, rare loot and 1 more &8(18% a chest)"
-				"&bOpens:&r 391 entries and 1 whole body of work"
+				"&bOpens:&r 390 entries and 1 whole body of work"
 				"&dNeeds:&r Kinetic Engineering"
 				"&aPedestal:&r Tier II, about 12 minutes"
 			]
@@ -223,7 +271,7 @@
 				"A Forgesworn technical scroll, catalogued by a named scholar in Era VI."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, basic loot and 34 more &8(14% a chest)"
-				"&bOpens:&r 129 entries"
+				"&bOpens:&r 278 entries"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 9 minutes"
 			]
@@ -272,7 +320,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r acropolis treasure, dwemer ruin rare, dwemer tower and 1 more &8(11% a chest)"
-				"&bOpens:&r 189 entries and 1 whole body of work"
+				"&bOpens:&r 186 entries and 1 whole body of work"
 				"&dNeeds:&r Kinetic Engineering; 25 levels of experience, spent"
 				"&aPedestal:&r Tier III, about 18 minutes"
 			]
@@ -370,7 +418,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r lab, library, pharaoh hidden and 6 more &8(25% a chest)"
-				"&bOpens:&r 107 entries"
+				"&bOpens:&r 112 entries"
 				"&dNeeds:&r Woodworking"
 				"&aPedestal:&r Tier I, about 5 minutes"
 			]
@@ -517,7 +565,7 @@
 				"A Forgesworn technical scroll, catalogued by a named scholar in Era VI."
 				""
 				"&6Found in:&r acropolis treasure, additional ancient city loot, ancient city and 10 more &8(11% a chest)"
-				"&bOpens:&r 14 entries and 1 whole body of work"
+				"&bOpens:&r 17 entries and 1 whole body of work"
 				"&dNeeds:&r Electrical Engineering; one of Gravitic Engineering, The Iron Road, Redstone Principles, The Chorus Hearth; 25 levels of experience, spent"
 				"&aPedestal:&r Tier III, about 18 minutes"
 			]
@@ -566,7 +614,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r aqua mage basic storage, badlands warehouse, beach warehouse and 5 more &8(35% a chest)"
-				"&bOpens:&r 5 entries and 1 whole body of work"
+				"&bOpens:&r 67 entries and 1 whole body of work"
 				"&dNeeds:&r Kinetic Engineering"
 				"&aPedestal:&r Tier II, about 8 minutes"
 			]
@@ -615,7 +663,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft, abandoned mineshaft bc, abandoned mineshaft chalk loot and 3 more &8(17% a chest)"
-				"&bOpens:&r 7 entries"
+				"&bOpens:&r 8 entries"
 				"&dNeeds:&r Kinetic Engineering"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -799,6 +847,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r Kinetic Engineering"
 			]
 			icon: {
 				Count: 1
@@ -1069,6 +1118,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r The Mercantile Ledger"
 			]
 			icon: {
 				Count: 1

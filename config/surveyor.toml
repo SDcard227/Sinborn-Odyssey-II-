@@ -12,7 +12,7 @@ structures = "DISABLED"
 # DISABLED prevents loading, FROZEN loads but prevents updates, DYNAMIC loads with addons or on servers, ENABLED always loads
 # options: DISABLED, FROZEN, DYNAMIC, ENABLED
 # default: DYNAMIC
-landmarks = "DISABLED"
+landmarks = "DYNAMIC"
 # Logs structure discovery to the action bar.
 # E.g. 'Discovered Village Plains at [91, 63, -54]'
 # default: false
@@ -78,7 +78,7 @@ forceUpdateLandmarks = true
 	# Which block entities to preserve data for when creating block landmarks.
 	allowedBlockEntities = ["minecraft:banner"]
 	# Which points of interest to automatically add block landmarks for.
-	poiLandmarks = ["minecraft:lodestone"]
+	poiLandmarks = []
 	# Whether to automatically add specialised nether portal POI landmarks.
 	# Creates one landmark for each nether portal, instead of one per portal block.
 	# default: true

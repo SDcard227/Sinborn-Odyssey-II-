@@ -1,44 +1,155 @@
+// Realistic Waves settings. Lines starting with // explain the setting under them and are rewritten
+// whenever the game saves this file; the values are yours to edit.
+// Most settings are also on the Whitecap page of Sodium's video settings. After editing this file by
+// hand, type /whitecap reload in the game (or restart).
 {
+  // Which defaults this file was written against. Leave it alone.
   "configVersion": 2,
+
+  // Master switch. Off: no waves, no surf, plain vanilla water. Default: true.
   "enabled": true,
+
+  // "vanilla": the sea is Minecraft's own water texture and tint, moving (the Style row on the Sodium
+  // page). "cinematic": a smooth tinted sea with a sky reflection and a sun glint. Default: vanilla.
   "style": "vanilla",
+
+  // Height of the open-ocean swell in calm weather, in blocks, 0 to 3. Rain and thunder raise it.
+  // Default: 0.9.
   "swellHeight": 0.9,
+
+  // How much taller the swell gets in rain, as a multiple of the calm swell, 1 to 2. Default: 1.4.
   "rainSwell": 1.4,
+
+  // How much taller the swell gets in a thunderstorm, as a multiple of the calm swell, 1 to 3. Default:
+  // 2.0.
   "thunderSwell": 2.0,
+
+  // Seconds between the main swell's crests, 5 to 16. Longer swells are longer and travel faster.
+  // Default: 10.0.
   "swellPeriod": 10.0,
+
+  // The way the main swell travels, in degrees clockwise from east (0 east, 90 south), 0 to 360.
+  // Default: 25.0.
   "swellDirection": 25.0,
+
+  // How far the waves fan out around that direction, 0 to 1: 0 long straight crests, 1 a confused sea.
+  // Default: 0.5.
   "swellSpread": 0.5,
+
+  // Strength of a second swell crossing the first, 0 to 1. Default: 0.45.
   "crossSwell": 0.45,
+
+  // Strength of the short steep wind waves riding on the swell, 0 to 1. Rain and thunder add to it.
+  // Default: 0.4.
   "windSea": 0.4,
+
+  // How much the sea differs from place to place and drifts over time, 0 to 1. 0 is the same sea
+  // everywhere. Default: 0.6.
   "variety": 0.6,
+
+  // Average seconds between waves breaking on a shore, 4 to 18. Default: 10.0.
   "surfInterval": 10.0,
+
+  // How much the surf comes in sets, a few big waves and then a lull, 0 to 1. Default: 0.6.
   "surfSets": 0.6,
+
+  // How uneven the surf's timing and size are from one wave to the next, 0 to 1. Default: 0.5.
   "surfIrregularity": 0.5,
+
+  // true: swell and surf only on the sea (ocean and beach biomes). false: any open, deep enough water
+  // has them, for worlds whose seas are not tagged as oceans. Default: true.
   "oceanOnly": true,
+
+  // How often crests out on the open sea break into foam, 0 to 1. 0 is none, in any weather. Default:
+  // 0.0.
   "whitecaps": 0.0,
+
+  // Whether your own boat really rides the waves: "auto" (really in singleplayer and on a world you
+  // host, drawn only on other servers), "always", "visual" (only drawn, you and your camera included) or
+  // "off" (boats sit on the flat water as in vanilla). Default: auto.
   "boatPhysics": "auto",
+
+  // How far a boat leans with the slope of the wave under it, 0 to 1.5. Only the picture. Default: 1.0.
   "boatTilt": 1.0,
+
+  // Dropped items, fishing floats, swimming mobs and other people's boats float on the drawn waves.
+  // Default: true.
   "entityBobbing": true,
+
+  // Other swimming players bob on the waves too. Off by default: it can occasionally lift one twice.
+  // Default: false.
   "bobOtherPlayers": false,
+
+  // How hard a passing surf band pushes your boat or you toward the beach, 0 to 1. 0 is off. Default:
+  // 0.3.
   "surfPush": 0.3,
+
+  // Spray where the surf breaks near you and off your bow when your boat meets a breaking wave. Default:
+  // true.
   "surfSpray": true,
+
+  // The most opaque the water may get, 0 to 1. Lower it to keep seeing the seabed through deep water.
+  // Default: 1.0.
   "sheetOpacity": 1.0,
+
+  // Height and reach of the surf bands running into the shore, 0 to 2. 0 is no surf. Default: 1.0.
   "surfStrength": 1.0,
+
+  // Peak whiteness of the foam, 0 to 1. Default: 0.92.
   "foamIntensity": 0.92,
+
+  // Strength of the sky reflection on the water, 0 to 1.5. Default: 1.0.
   "fresnelStrength": 1.0,
+
+  // Strength of the sun and moon glitter on the waves, 0 to 1. 0 keeps the sky reflection without it.
+  // Default: 1.0.
   "sunGlint": 1.0,
+
+  // Light and shade on the waves' faces by the sun, and the green glow through thin crests. Default:
+  // true.
   "waveLight": true,
+
+  // Foam lace where the sea meets the land, washing up and back with every wave. Default: true.
   "shoreFoam": true,
+
+  // Rain rings on open water, and in a thunderstorm whitecaps and streaks of foam. Default: true.
   "weatherEffects": true,
+
+  // Moving lines of light on a shallow, sunlit floor. Default: true.
   "caustics": true,
+
+  // See through the sea to what is under it, by the real thickness of water. Off: the older, more opaque
+  // water. Costs one screen copy a frame and its video memory. Default: true.
   "clearWater": true,
+
+  // How far light carries through clear water, in blocks, 3 to 40. Default: 12.0.
   "waterClarity": 12.0,
+
+  // How strongly the waves bend what you see through clear water, 0 to 2. 0 is off. Default: 1.0.
   "refraction": 1.0,
+
+  // Volume of the sea's own sounds (open sea, storm, surf), 0 to 1. Default: 1.0.
   "oceanSounds": 1.0,
+
+  // How far from the camera the ocean is drawn, in blocks, 96 to 512. 512 fills the whole render
+  // distance. A change needs /whitecap rebuild. Default: 512.
   "radius": 512,
+
+  // Detail of the swell: 2 low, 3 medium, 4 high. Default: 3.
   "quality": 3,
+
+  // With an Iris or Oculus shader pack, the pack's own water carries the swell and the surf. Off:
+  // Whitecap stands down under a pack and the water lies flat. Default: true.
   "shaderPackWaves": false,
+
+  // With a shader pack, draw the surf's foam and the whitecaps on the pack's water. Default: true.
   "shaderPackFoam": false,
+
+  // With Streams Reflowing, rivers keep their current in the drawn water. Changing it regrows the field.
+  // Default: true.
   "streamCurrents": true,
+
+  // A chat line when Whitecap switches itself off (a shader failed, or a shader pack draws the water).
+  // Default: true.
   "chatNotices": true
 }

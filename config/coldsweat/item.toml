@@ -188,7 +188,8 @@
 	# • *stack_limit: If set, consuming multiple of the same item will apply stacking effects up to this limit.
 	# ⌄ 
 	"Temperature-Affecting Foods" = [
-	    ["cold_sweat:soul_sprout", -20, "{}", 1200]
+	    ["cold_sweat:soul_sprout", -20, "{}", 1200],
+	    ["cold_sweat:filled_waterskin", "{item:Temperature}"]
 	]
 	#─────────────────────────────────────────────────────────────────────────
 	# Defines how much a waterskin will change the player's body temperature when used
@@ -240,7 +241,10 @@
 	#   (Based on the given trait. Represents the minimum temp if the item temp is negative)
 	# • *hide_if_unmet: Only show the tooltip if the NBT check passes. Default to false.
 	# ⌄ 
-	"Item Temperatures" = []
+	"Item Temperatures" = [
+	    ["cold_sweat:filled_waterskin", 0.025, "hand,hotbar", "core", "{'Temperature':'0.1:'}", 999, true],
+	    ["cold_sweat:filled_waterskin", -0.025, "hand,hotbar", "core", "{'Temperature':':-0.1'}", 999, true]
+	]
 
 ["Item Functions"]
 	#─────────────────────────────────────────────────────────────────────────

@@ -30,7 +30,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, armorer and 40 more &8(15% a chest)"
-				"&bOpens:&r 899 entries and 2 whole bodies of work"
+				"&bOpens:&r 917 entries and 2 whole bodies of work"
 				"&dNeeds:&r Stoneworking"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -78,7 +78,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft, abandoned mineshaft bc, abandoned mineshaft chalk loot and 5 more &8(17% a chest)"
-				"&bOpens:&r 914 entries"
+				"&bOpens:&r 949 entries"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 6 minutes"
 			]
@@ -126,7 +126,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft chalk loot, abyssal ruins, caveman house and 19 more &8(17% a chest)"
-				"&bOpens:&r 474 entries"
+				"&bOpens:&r 478 entries"
 				"&dNeeds:&r one of The Dragonslayer’s Codex, The Bulwark Doctrine"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -169,12 +169,59 @@
 			y: -2.7d
 		}
 		{
+			dependencies: ["0D4CBBC03652B259"]
+			description: [
+				"The Forgesworn wore what their machines wore. The archive files the mail under the machines."
+				"&dNeeds both:&r Scales and Steel and Dwemer Observatory Looting."
+				"&bWaiting on both:&r the Dwarven Mail set, made straight from Dwemer Metal Scrap. No furnace needed."
+			]
+			icon: "mebahelcreaturesdwarven:armor/dwemer/dwarven_mail_chestplate"
+			id: "10307F60AF6D9FB7"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "1702FFC86E75E24B"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "The machines drop the metal. You do the linking."
+			tasks: [
+				{
+					id: "72C280A573E35975"
+					individual: true
+					negate: false
+					stage: "scales_and_steel"
+					title: "Scales and Steel"
+					type: "historystages:history_stage"
+				}
+				{
+					id: "7B03549036A5FD00"
+					individual: true
+					negate: false
+					stage: "dwemer_observatory"
+					title: "Dwemer Observatory Looting"
+					type: "historystages:history_stage"
+				}
+				{
+					id: "5B1C4A6AFE39ED83"
+					item: "mebahelcreaturesdwarven:armor/dwemer/dwarven_mail_chestplate"
+					title: "Dwarven Mail Chestplate"
+					type: "item"
+				}
+			]
+			title: "Two Keys , Dwarven Mail"
+			x: 6.3d
+			y: -3.5d
+		}
+		{
 			dependencies: ["36869C7556A23366"]
 			description: [
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, basic loot and 52 more &8(14% a chest)"
-				"&bOpens:&r 291 entries"
+				"&bOpens:&r 304 entries"
 				"&dNeeds:&r nothing. Open from the start."
 				"&aPedestal:&r Tier I, about 3 minutes"
 			]
@@ -228,7 +275,7 @@
 				"Cipher work: the method survives and the reasoning does not."
 				""
 				"&6Found in:&r ancient vestiges chest, archer, armory and 38 more &8(12% a chest)"
-				"&bOpens:&r 132 entries"
+				"&bOpens:&r 149 entries"
 				"&dNeeds:&r one of The Dye Loom, Glassworking, Stoneworking, Woodworking; The Long Road"
 				"&aPedestal:&r Tier I, about 5 minutes"
 			]
@@ -277,7 +324,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r acropolis treasure, ancient vestiges chest, archer and 47 more &8(12% a chest)"
-				"&bOpens:&r 52 entries"
+				"&bOpens:&r 57 entries"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -534,7 +581,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r arrows, bastion bridge, bastion hoglin stable and 5 more &8(35% a chest)"
-				"&bOpens:&r 30 entries"
+				"&bOpens:&r 31 entries"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 6 minutes"
 			]
@@ -584,12 +631,41 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["3080EFC079F8DCBA"]
+			description: [
+				"Some chests in the dwarven ruins are locked. Whoever locked them is not coming back."
+				"&bHow:&r two iron nuggets make a lockpick. Keep a few in your bags and open the chest."
+				"&bWorth it:&r a lock you pick yourself pays something extra on top."
+			]
+			icon: "mebahelelderscrollscore:lockpick"
+			id: "36A3C1BA60C69653"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "7E04C8AF1DD7D6F2"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Two nuggets. Carry spares."
+			tasks: [{
+				id: "1D28B3CD578C8536"
+				item: "mebahelelderscrollscore:lockpick"
+				title: "Lockpick"
+				type: "item"
+			}]
+			title: "A Pick and a Steady Hand"
+			x: -7.1d
+			y: -1.4d
+		}
+		{
 			dependencies: ["36869C7556A23366"]
 			description: [
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r additional end city loot, bedroom, brewing and 29 more &8(17% a chest)"
-				"&bOpens:&r 20 entries"
+				"&bOpens:&r 24 entries"
 				"&dNeeds:&r Foundations of the Forge"
 				"&aPedestal:&r Tier II, about 10 minutes"
 			]
@@ -785,6 +861,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r On Infernal Passage"
 			]
 			icon: "netherexp:shotgun_core"
 			id: "5AA1147E4E841A6D"
@@ -1097,6 +1174,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r On Infernal Passage and Foundations of the Forge"
 			]
 			icon: {
 				Count: 1
@@ -1158,6 +1236,7 @@
 				"Reading it is not the same as knowing it. The Convent examined its students."
 				"Three pieces of work from this discipline. Any three would do; these are the three"
 				"the archive happens to name."
+				"&dNeeds:&r On Infernal Passage and Foundations of the Forge"
 			]
 			icon: {
 				Count: 1

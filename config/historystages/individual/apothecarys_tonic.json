@@ -27,10 +27,7 @@
     "minecraft:poisonous_potato",
     "minecraft:rabbit_foot",
     "minecraft:spider_eye",
-    "quark:golden_apple_crate",
-    "quark:golden_carrot_crate",
     "twm:ancient_tonic",
-    "twm:antidoto",
     "twm:apple_drink",
     "twm:beladona",
     "twm:beladona_fruits",
@@ -74,14 +71,22 @@
     "farmersdelight:horse_feed",
     "some_assembly_required:chopped_golden_carrot",
     "some_assembly_required:enchanted_golden_apple_slices",
-    "some_assembly_required:golden_apple_slices"
+    "some_assembly_required:golden_apple_slices",
+    "quark:golden_apple_crate",
+    "quark:golden_carrot_crate",
+    "chromeware:military_grade_immunosuppressant",
+    "chromeware:military_immunosuppressant_bucket",
+    "chromeware:standard_grade_immunosuppressant",
+    "chromeware:standard_immunosuppressant_bucket"
   ],
   "tags": [],
   "mods": [
     "sculksickness",
     "nirvana"
   ],
-  "mod_exceptions": [],
+  "mod_exceptions": [
+    "nirvana:herbal_salve"
+  ],
   "recipes": [],
   "dimensions": [],
   "structures": [],
@@ -89,6 +94,12 @@
     "attacklock": [],
     "spawnlock": []
   },
+  "fluids": [
+    "chromeware:standard_immunosuppressant",
+    "chromeware:flowing_standard_immunosuppressant",
+    "chromeware:military_immunosuppressant",
+    "chromeware:flowing_military_immunosuppressant"
+  ],
   "fixed_lock_actions": {
     "items": {
       "use": false,
@@ -101,6 +112,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   },

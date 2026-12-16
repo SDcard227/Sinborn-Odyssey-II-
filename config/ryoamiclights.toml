@@ -116,6 +116,7 @@
 				eye_of_ender = true
 				shulker_bullet = true
 				dragon_fireball = true
+				villager = true
 
 			[light_sources.settings.entities.alexsmobs]
 				grizzly_bear = true
@@ -298,6 +299,11 @@
 				wither_homing_missile = true
 				amethyst_crab = true
 				amethyst_cluster_projectile = true
+				abyss_blast = true
+				blazing_bone = true
+				accretion = true
+				abyss_mine = true
+				axe_blade = true
 
 			[light_sources.settings.entities.mca]
 				male_villager = true
@@ -576,6 +582,7 @@
 				frost_field = true
 				ice_tomb = true
 				dead_king = true
+				fireball = true
 
 			[light_sources.settings.entities.knightquest]
 				ratman = true
@@ -942,6 +949,17 @@
 				summoned_elite_draugur = true
 				summoned_draugur = true
 				summoned_clawdian = true
+				summoned_amethyst_crab = true
+				summoned_coral_golem = true
+				summoned_coralssus = true
+				summoned_ignited_revenant = true
+				summoned_koboldiator = true
+				summoned_counterspell_watcher = true
+				hellish_blade = true
+				blazing_aoe = true
+				infernal_blade = true
+				extended_laser_beam = true
+				summoned_ignited_berserker = true
 
 			[light_sources.settings.entities.yo_hooks]
 				hook_entity = true

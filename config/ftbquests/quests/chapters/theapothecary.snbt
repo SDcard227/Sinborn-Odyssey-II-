@@ -30,7 +30,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r fd village taiga house, hidden potion storage, mixed seeds and 6 more &8(25% a chest)"
-				"&bOpens:&r 201 entries"
+				"&bOpens:&r 212 entries"
 				"&dNeeds:&r one of The Agronomist Path, The Larder's Methods, The Pantry"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -79,7 +79,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r fd village snowy house, fd village taiga house, mixed seeds and 7 more &8(25% a chest)"
-				"&bOpens:&r 109 entries"
+				"&bOpens:&r 111 entries"
 				"&dNeeds:&r one of The Agronomist Path, The Larder's Methods, The Pantry"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -128,7 +128,7 @@
 				"A Sirben copy. The heretics preserved what the Cathedral would not."
 				""
 				"&6Found in:&r additional library loot, ancient vestiges chest, archer and 36 more &8(14% a chest)"
-				"&bOpens:&r 70 entries and 1 whole body of work"
+				"&bOpens:&r 97 entries and 1 whole body of work"
 				"&dNeeds:&r one of The Apothecary's Tonic, The Brewer's Cellar, Field Medicine"
 				"&aPedestal:&r Tier I, about 6 minutes"
 			]
@@ -172,12 +172,53 @@
 			y: 3.2d
 		}
 		{
+			dependencies: ["2A543AD2D6C52190"]
+			description: [
+				"Poison does not have to be thrown."
+				"&bHow:&r right click a poison or harming potion in your bags, say yes, then click the weapon. It wears off hit by hit."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:poison"
+				}
+			}
+			id: "76FD2AEE86DAB73D"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "7C88D144077F02AB"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Drink the good ones. Spend the bad ones."
+			tasks: [{
+				id: "53D4C579A35C8323"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:poison"
+					}
+				}
+				match_nbt: true
+				title: "Potion of Poison"
+				type: "item"
+			}]
+			title: "The Wet Blade"
+			x: 4.9d
+			y: 3.7d
+		}
+		{
 			dependencies: ["26DD4A5C83B28EB2"]
 			description: [
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft, additional ancient city loot, aqua mage basic storage and 5 more &8(25% a chest)"
-				"&bOpens:&r 72 entries and 2 whole bodies of work"
+				"&bOpens:&r 75 entries and 2 whole bodies of work"
 				"&dNeeds:&r one of The Agronomist Path, The Larder's Methods, The Pantry"
 				"&aPedestal:&r Tier I, about 4 minutes"
 			]
@@ -226,7 +267,7 @@
 				"Convent-attributed, no author named , the Cathedral suppressed authorship for its first three centuries. Most of the people who wrote these died young."
 				""
 				"&6Found in:&r abandoned mineshaft chalk loot, caveman house, food storage and 2 more &8(22% a chest)"
-				"&bOpens:&r 6 entries and 1 whole body of work"
+				"&bOpens:&r 10 entries and 1 whole body of work"
 				"&dNeeds:&r one of The Agronomist Path, The Larder's Methods, The Pantry"
 				"&aPedestal:&r Tier I, about 5 minutes"
 			]
@@ -446,6 +487,59 @@
 			title: "Practising , The Steeping Kettle"
 			x: 7.1d
 			y: -2.3d
+		}
+		{
+			dependencies: [
+				"2A543AD2D6C52190"
+				"5D9D8CEDB4784480"
+				"5DD4500F0ECFD093"
+			]
+			description: [
+				"Kept behind a village chemist's counter. Every dose is written twice: what it treats, and what the body is trying to reject."
+				""
+				"&6Found in:&r village chemists' houses and the apothecarist's mangrove hut &8(9-12% a chest)"
+				"&bOpens:&r 18 entries"
+				"&dNeeds:&r Alchemy; The Apothecary's Tonic; Field Medicine"
+				"&aPedestal:&r Tier II, about 9 minutes"
+			]
+			icon: "chromeware:standard_grade_immunosuppressant"
+			id: "7BA0D239CF668594"
+			optional: true
+			rewards: [{
+				count: 12
+				id: "57049FF73308329D"
+				item: "numismatics:cog"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "Doses for a body that is part brass."
+			tasks: [
+				{
+					id: "5193C9C37607E36A"
+					item: {
+						Count: 1
+						id: "historystages:research_scroll"
+						tag: {
+							StageResearch: "pharmacopoeia"
+						}
+					}
+					match_nbt: true
+					title: "Find the scroll"
+					type: "item"
+				}
+				{
+					id: "7CEF304219605093"
+					individual: true
+					negate: false
+					stage: "pharmacopoeia"
+					title: "Research it"
+					type: "historystages:history_stage"
+				}
+			]
+			title: "Pharmacopoeia"
+			x: 0.0d
+			y: 5.2d
 		}
 	]
 	subtitle: ["Medicine and poison were never separate subjects."]

@@ -391,9 +391,28 @@
   ],
   "tags": [],
   "mods": [
-    "toomanypaintings"
+    "toomanypaintings",
+    "deck_the_fir",
+    "refurbished_furniture"
   ],
-  "mod_exceptions": [],
+  "mod_exceptions": [
+    "deck_the_fir:amber_bauble",
+    "deck_the_fir:aqua_bauble",
+    "deck_the_fir:beige_bauble",
+    "deck_the_fir:coral_bauble",
+    "deck_the_fir:forest_bauble",
+    "deck_the_fir:ginger_bauble",
+    "deck_the_fir:indigo_bauble",
+    "deck_the_fir:maroon_bauble",
+    "deck_the_fir:mint_bauble",
+    "deck_the_fir:navy_bauble",
+    "deck_the_fir:olive_bauble",
+    "deck_the_fir:rose_bauble",
+    "deck_the_fir:slate_bauble",
+    "deck_the_fir:tan_bauble",
+    "deck_the_fir:teal_bauble",
+    "deck_the_fir:verdant_bauble"
+  ],
   "recipes": [],
   "dimensions": [],
   "structures": [],

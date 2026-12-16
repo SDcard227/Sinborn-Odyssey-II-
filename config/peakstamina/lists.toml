@@ -1,5 +1,5 @@
 #Internal version of the config. DO NOT CHANGE.
-configVersion = "0.0.0"
+configVersion = "2.2.2"
 
 ["Exhaustion Attribute Penalties"]
 	# List of Status Effects that grant infinite stamina (No stamina depletion).
@@ -22,7 +22,7 @@ configVersion = "0.0.0"
 	# Format: "EffectRegistryName;Amplifier;DurationTicks"
 	# Example: "minecraft:speed;0;30" (Speed 1 for 1.5 seconds)
 	# 
-	customFullStaminaBuffs = ["minecraft:generic.movement_speed;0.05;2", "minecraft:regeneration;0;5"]
+	customFullStaminaBuffs = ["minecraft:generic.movement_speed;0.05;2"]
 
 ["Weight Lists"]
 	# Custom Container NBT Paths.
@@ -60,7 +60,7 @@ configVersion = "0.0.0"
 	# 
 	# Example: 'forge:obsidian;1.2'
 	# 
-	customTagWeights = ["forge:ores;0.25", "forge:storage_blocks;0.15", "minecraft:logs;0.15", "minecraft:planks;0.1", "forge:stone;0.1", "forge:cobblestone;0.1", "forge:sand;0.1", "forge:gravel;0.1", "forge:ingots;0.2", "forge:gems;0.1", "forge:obsidian;1.2", "forge:armors;8.0", "c:swords;4.0", "simplyswords:swords;4.5"]
+	customTagWeights = ["forge:ores;0.25", "forge:storage_blocks;0.15", "minecraft:logs;0.15", "minecraft:planks;0.1", "forge:stone;0.1", "forge:cobblestone;0.1", "forge:sand;0.1", "forge:gravel;0.1", "forge:ingots;0.2", "forge:gems;0.1", "forge:obsidian;1.2", "sinborn:lbs/0_1;0.1", "sinborn:lbs/0_3;0.3", "sinborn:lbs/0_5;0.5", "sinborn:lbs/1;1.0", "sinborn:lbs/1_5;1.5", "sinborn:lbs/2;2.0", "sinborn:lbs/2_5;2.5", "sinborn:lbs/3;3.0", "sinborn:lbs/3_5;3.5", "sinborn:lbs/4;4.0", "sinborn:lbs/4_5;4.5", "sinborn:lbs/5;5.0", "sinborn:lbs/5_5;5.5", "sinborn:lbs/6;6.0", "sinborn:lbs/7;7.0", "sinborn:lbs/8;8.0", "sinborn:lbs/10;10.0", "sinborn:lbs/12;12.0", "sinborn:lbs/14;14.0", "sinborn:lbs/16;16.0", "sinborn:lbs/18;18.0"]
 
 	["Weight Lists"."Special NBT paths"]
 		# 

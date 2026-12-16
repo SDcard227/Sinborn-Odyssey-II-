@@ -1,0 +1,435 @@
+{
+    "blend": {
+        "func": "add",
+        "srcrgb": "srcalpha",
+        "dstrgb": "1-srcalpha"
+    },
+    "vertex": "whitecap:whitecap_sheet",
+    "fragment": "whitecap:whitecap_sheet",
+    "samplers": [
+        {
+            "name": "Sampler0"
+        },
+        {
+            "name": "Sampler1"
+        },
+        {
+            "name": "Sampler2"
+        },
+        {
+            "name": "Sampler3"
+        },
+        {
+            "name": "Sampler5"
+        },
+        {
+            "name": "Sampler6"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "ModelViewMat",
+            "type": "matrix4x4",
+            "count": 16,
+            "values": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        {
+            "name": "ProjMat",
+            "type": "matrix4x4",
+            "count": 16,
+            "values": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        {
+            "name": "ColorModulator",
+            "type": "float",
+            "count": 4,
+            "values": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "name": "FogStart",
+            "type": "float",
+            "count": 1,
+            "values": [
+                0.0
+            ]
+        },
+        {
+            "name": "FogEnd",
+            "type": "float",
+            "count": 1,
+            "values": [
+                1.0
+            ]
+        },
+        {
+            "name": "FogColor",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "FogShape",
+            "type": "int",
+            "count": 1,
+            "values": [
+                0
+            ]
+        },
+        {
+            "name": "Origin",
+            "type": "float",
+            "count": 3,
+            "values": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "SeaOrigin",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "FoamOrigin",
+            "type": "float",
+            "count": 2,
+            "values": [
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "NoiseOrigin",
+            "type": "float",
+            "count": 2,
+            "values": [
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "SurfTravel",
+            "type": "float",
+            "count": 1,
+            "values": [
+                0.0
+            ]
+        },
+        {
+            "name": "SunDir",
+            "type": "float",
+            "count": 3,
+            "values": [
+                0.0,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "name": "SkyColor",
+            "type": "float",
+            "count": 3,
+            "values": [
+                0.4,
+                0.6,
+                1.0
+            ]
+        },
+        {
+            "name": "Tuning",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.7,
+                1.0,
+                0.92,
+                160.0
+            ]
+        },
+        {
+            "name": "Tuning2",
+            "type": "float",
+            "count": 4,
+            "values": [
+                1.0,
+                1.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "DebugMode",
+            "type": "int",
+            "count": 1,
+            "values": [
+                0
+            ]
+        },
+        {
+            "name": "LidPass",
+            "type": "int",
+            "count": 1,
+            "values": [
+                0
+            ]
+        },
+        {
+            "name": "WaterSpriteUV",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "name": "FlowSpriteUV",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "name": "SpriteScale",
+            "type": "int",
+            "count": 1,
+            "values": [
+                1
+            ]
+        },
+        {
+            "name": "SpriteOrigin",
+            "type": "int",
+            "count": 2,
+            "values": [
+                0,
+                0
+            ]
+        },
+        {
+            "name": "Style",
+            "type": "int",
+            "count": 1,
+            "values": [
+                0
+            ]
+        },
+        {
+            "name": "Weather",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+            ]
+        },
+        {
+            "name": "Effects",
+            "type": "float",
+            "count": 4,
+            "values": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "name": "SceneMode",
+            "type": "int",
+            "count": 1,
+            "values": [
+                0
+            ]
+        },
+        {
+            "name": "SceneSize",
+            "type": "float",
+            "count": 2,
+            "values": [
+                1.0,
+                1.0
+            ]
+        },
+        {
+            "name": "InvProjMat",
+            "type": "matrix4x4",
+            "count": 16,
+            "values": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        {
+            "name": "WaterParams",
+            "type": "float",
+            "count": 4,
+            "values": [
+                12.0,
+                1.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "TileFade",
+            "type": "float",
+            "count": 1,
+            "values": [
+                1.0
+            ]
+        },
+        {
+            "name": "TileRain",
+            "type": "float",
+            "count": 1,
+            "values": [
+                1.0
+            ]
+        },
+        {
+            "name": "SeaWaves",
+            "type": "matrix4x4",
+            "count": 64,
+            "values": [
+                0.0
+            ]
+        },
+        {
+            "name": "SeaOmega",
+            "type": "matrix4x4",
+            "count": 16,
+            "values": [
+                0.0
+            ]
+        },
+        {
+            "name": "SeaInfo",
+            "type": "float",
+            "count": 4,
+            "values": [
+                1.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        },
+        {
+            "name": "SeaRegion",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "SeaSurf",
+            "type": "float",
+            "count": 4,
+            "values": [
+                34.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "SeaLook",
+            "type": "float",
+            "count": 4,
+            "values": [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "name": "SeaMod",
+            "type": "float",
+            "count": 4,
+            "values": [
+                128.0,
+                0.0,
+                0.0,
+                0.0
+            ]
+        }
+    ]
+}

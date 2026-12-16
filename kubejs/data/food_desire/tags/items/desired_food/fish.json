@@ -1,373 +1,1073 @@
 {
-  "replace": false,
-  "values": [
-    {
-      "id": "alexsmobs:blobfish",
-      "required": false
-    },
-    {
-      "id": "alexsmobs:lobster_tail",
-      "required": false
-    },
-    {
-      "id": "alexsmobs:shrimp_fried_rice",
-      "required": false
-    },
-    {
-      "id": "animalium:piranha_steak",
-      "required": false
-    },
-    {
-      "id": "aquaculture:fish_fillet_raw",
-      "required": false
-    },
-    {
-      "id": "bettas:betta_fish",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:calamari_raw",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:crab_meat_raw",
-      "required": false
-    },
-    {
-      "id": "betteranimalsplus:eel_meat_raw",
-      "required": false
-    },
-    {
-      "id": "betterendforge:end_fish_raw",
-      "required": false
-    },
-    {
-      "id": "charcoal_pit:calamari",
-      "required": false
-    },
-    {
-      "id": "combustivefishing:cooled_bill",
-      "required": false
-    },
-    {
-      "id": "combustivefishing:cooled_cod",
-      "required": false
-    },
-    {
-      "id": "compatdelight:angler_fish",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cooked_angler_fish",
-      "required": false
-    },
-    {
-      "id": "compatdelight:crab_meat",
-      "required": false
-    },
-    {
-      "id": "compatdelight:crab_stew",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_angler_fish",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_bass",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_catfish",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_angler_fish",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_bass",
-      "required": false
-    },
-    {
-      "id": "compatdelight:cut_cooked_catfish",
-      "required": false
-    },
-    {
-      "id": "compatdelight:smoked_fish_sandwich",
-      "required": false
-    },
-    {
-      "id": "compatdelight:smokedfish_roll",
-      "required": false
-    },
-    {
-      "id": "crockpot:fish_sticks",
-      "required": false
-    },
-    {
-      "id": "crockpot:fish_tacos",
-      "required": false
-    },
-    {
-      "id": "crockpot:seafood_gumbo",
-      "required": false
-    },
-    {
-      "id": "croptopia:tuna_sandwich",
-      "required": false
-    },
-    {
-      "id": "culturaldelights:glow_squid",
-      "required": false
-    },
-    {
-      "id": "culturaldelights:squid",
-      "required": false
-    },
-    {
-      "id": "delightful:crab_rangoon",
-      "required": false
-    },
-    {
-      "id": "dropthemeat:raw_squid",
-      "required": false
-    },
-    {
-      "id": "ecologics:crab_meat",
-      "required": false
-    },
-    {
-      "id": "ediblebugs:carpenterant",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_bowers_parrotfish",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_clown_fish",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_dusky_batfish",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:cooked_porcupine_fish",
-      "required": false
-    },
-    {
-      "id": "endlessoceans:fish_oil",
-      "required": false
-    },
-    {
-      "id": "exoticbirds:kingfisher_egg",
-      "required": false
-    },
-    {
-      "id": "fins:banded_redback_shrimp",
-      "required": false
-    },
-    {
-      "id": "fins:luminous_calamari",
-      "required": false
-    },
-    {
-      "id": "fins:night_light_squid",
-      "required": false
-    },
-    {
-      "id": "fins:ornate_bugfish",
-      "required": false
-    },
-    {
-      "id": "fins:teal_arrowfish",
-      "required": false
-    },
-    {
-      "id": "foodexpansion:squid",
-      "required": false
-    },
-    {
-      "id": "mysticalworld:raw_squid",
-      "required": false
-    },
-    {
-      "id": "nefdecomod:squid_raw",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:cooked_stuffed_cod",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:squid_rings",
-      "required": false
-    },
-    {
-      "id": "oceansdelight:stuffed_cod",
-      "required": false
-    },
-    {
-      "id": "oddwatermobs:crab_leg",
-      "required": false
-    },
-    {
-      "id": "oddwatermobs:deep_sea_fish",
-      "required": false
-    },
-    {
-      "id": "oddwatermobs:raw_anglerfish",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:fishdinneritem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:leafyfishsandwichitem",
-      "required": false
-    },
-    {
-      "id": "pamhc2foodextended:rawtofishitem",
-      "required": false
-    },
-    {
-      "id": "pandoras_creatures:crab_meat",
-      "required": false
-    },
-    {
-      "id": "pneumaticcraft:salmon_tempura",
-      "required": false
-    },
-    {
-      "id": "projectvibrantjourneys:clam",
-      "required": false
-    },
-    {
-      "id": "quark:crab_leg",
-      "required": false
-    },
-    {
-      "id": "silents_mechanisms:cod_jerky",
-      "required": false
-    },
-    {
-      "id": "silents_mechanisms:salmon_jerky",
-      "required": false
-    },
-    {
-      "id": "simplefarming:raw_calamari",
-      "required": false
-    },
-    {
-      "id": "turtlemancy:oyster",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:bread_pocket_fish_salad",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:decker_fish",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:fish_sausage",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:fish_sausage_mashwrap",
-      "required": false
-    },
-    {
-      "id": "vanillafoodpantry:squidd_raw",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:crab",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:crab_meat",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:crab_roe",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:dried_fish",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:hokkaido_salmon_hotpot",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_tuna",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:raw_tuna_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:roe",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:roe_california_roll",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:roe_california_roll_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:salmon_futomaki",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:salmon_futomaki_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:salmon_lover_roll",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:salmon_lover_roll_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:sauce_grilled_fish",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:seafood_miso_soup",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:seared_tuna",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:seared_tuna_slice",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tomato_sauce_cod",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tuna_nigiri",
-      "required": false
-    },
-    {
-      "id": "youkaisfeasts:tuscan_salmon",
-      "required": false
-    }
-  ]
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:cooked_lanternfish",
+   "required": false
+  },
+  {
+   "id": "alexscaves:cooked_mussel",
+   "required": false
+  },
+  {
+   "id": "alexscaves:cooked_tripodfish",
+   "required": false
+  },
+  {
+   "id": "alexscaves:deep_sea_sushi_roll",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:cut_cooked_lanternfish",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:cut_cooked_tripodfish",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:cut_lanternfish",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:cut_tripodfish",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:lanternfish_roll",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:lanternfish_soup",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:mussel_soup",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:tripodfish_roll",
+   "required": false
+  },
+  {
+   "id": "alexscavesdelight:tripodfish_soup",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:cooked_catfish",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:cooked_lobster_tail",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:fish_oil",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:acacia_blossom_tentacle_salad",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:anaconda_catfish_stick",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:bowl_of_moose_sausage_with_salmon",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:bowl_of_stuffed_crocodile",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:bowl_of_stuffed_crocodile_head",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:bowl_of_stuffed_crocodile_leg",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:bowl_of_stuffed_crocodile_tail",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:braised_alligator_snapping_turtle",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:catfish_roll",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:catfish_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cod_and_turtle_meat_congee",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_catfish_slice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_crocodile_claw",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_crocodile_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_crocodile_tail",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_devils_hole_pupfish",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_devils_hole_pupfish_slice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_flying_fish",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_flying_fish_slice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_lost_tentacle",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_mantis_shrimp_tail",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_octopus_tentacle",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_turtle_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:cooked_whale_meat",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:crispy_fish_bone",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:crocodile_barbecue_stick",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:crocodile_rice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:crocodile_stewed_with_catfish",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:devils_hole_pupfish_roll",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:devils_hole_pupfish_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:dried_kelp_rolled_tarantula_hawk_larva",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:dried_kelp_tentacles_sandwich",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:dried_shredded_squid",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:fish_bone_algae_soup",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:flying_fish_roll",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:flying_fish_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:fried_tentacles_stick",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:grilled_turtle_and_anaconda",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:lobster_head_stew",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:lobster_pasta",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:lobster_roll",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:mantis_shrimp_tempura",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:pot_of_whale_meat_stewed_with_pork",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:shrimp_poke_bowl",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:tarantula_hawk_sashimi",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:tentacle_medley",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:tentacle_sandwich",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:turtle_meat_fried_rice",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:turtle_soup",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:whale_burger",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:whale_meat_with_tentacles",
+   "required": false
+  },
+  {
+   "id": "alexsmobsdelight:whale_skin_stew",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:bass_stew",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:catfish_barbecue",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:cooked_small_turtle_meat",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:crispy_nori_kelp",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:fish_and_chips",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:fish_chorba",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:large_fish_with_vegetables",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:poor_fisher_chowder",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:trout_steak",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:tuna_spaghetti",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:turtle_meat_dish",
+   "required": false
+  },
+  {
+   "id": "aquaculturedelight:unusual_fish_soup",
+   "required": false
+  },
+  {
+   "id": "aquamirae:cooked_spinefish",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:cooked_spinefish_slice",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:fishermans_delicacy_slice",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:glazed_grilled_spinefish",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:spinefish_alfredo",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:spinefish_kelp_roll",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:spinefish_kelp_roll_slice",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:spinefish_roll",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_cod_skewer",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grilled_salmon_skewer",
+   "required": false
+  },
+  {
+   "id": "beachparty:cooked_mussel_meat",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:steel_toe_stout",
+   "required": false
+  },
+  {
+   "id": "caves_delight:bioluminessence_pasta_with_mussel",
+   "required": false
+  },
+  {
+   "id": "caves_delight:cooked_lanternfish_slice",
+   "required": false
+  },
+  {
+   "id": "caves_delight:cooked_tripodfish_slice",
+   "required": false
+  },
+  {
+   "id": "caves_delight:lanternfish_roll",
+   "required": false
+  },
+  {
+   "id": "caves_delight:stuffed_mussel",
+   "required": false
+  },
+  {
+   "id": "caves_delight:tripodfish_roll",
+   "required": false
+  },
+  {
+   "id": "compatdelight:coral_kelp_roll",
+   "required": false
+  },
+  {
+   "id": "compatdelight:coral_kelp_roll_slice",
+   "required": false
+  },
+  {
+   "id": "compatdelight:crab_stew",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:calamari_roll",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:cooked_calamari",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:cooked_squid",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:fish_taco",
+   "required": false
+  },
+  {
+   "id": "delightful:crab_rangoon",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:fried_ghast_calamari",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:ghast_tentacle",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:silverfish_abdomen",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:silverfish_fried_rice",
+   "required": false
+  },
+  {
+   "id": "ecologics:crab_meat",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:cooked_cod",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:cooked_salmon",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:baked_cod_stew",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cod_roll",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cooked_cod_slice",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cooked_salmon_slice",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:fish_stew",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:grilled_salmon",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:kelp_roll",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:kelp_roll_slice",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:salmon_roll",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:squid_ink_pasta",
+   "required": false
+  },
+  {
+   "id": "festive_delight:salmon_verrines",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:cod_and_pumpkin_stew",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:creamy_salmon_bagel",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:kelp_and_beet_salad",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:kelp_wrap",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:steamy_kelp_rice",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:amethyst_crab_meat_stick",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:amethyst_crab_sandwich",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_amethyst_crab_meat",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_amethyst_crab_meat_slice",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_crab_legs",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:cooked_lionfish",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:grilled_lionfish",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:lionfish_roll",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:lionfish_slice",
+   "required": false
+  },
+  {
+   "id": "lendersdelight:urchinkin_pumpkin",
+   "required": false
+  },
+  {
+   "id": "luminousworld:cooked_bass",
+   "required": false
+  },
+  {
+   "id": "luminousworld:cooked_trout",
+   "required": false
+  },
+  {
+   "id": "minecraft:cooked_cod",
+   "required": false
+  },
+  {
+   "id": "minecraft:cooked_salmon",
+   "required": false
+  },
+  {
+   "id": "minecraft:dried_kelp",
+   "required": false
+  },
+  {
+   "id": "miners_delight:baked_cod_stew_cup",
+   "required": false
+  },
+  {
+   "id": "miners_delight:baked_squid",
+   "required": false
+  },
+  {
+   "id": "miners_delight:baked_tentacles",
+   "required": false
+  },
+  {
+   "id": "miners_delight:bowl_of_stuffed_squid",
+   "required": false
+  },
+  {
+   "id": "miners_delight:fish_stew_cup",
+   "required": false
+  },
+  {
+   "id": "miners_delight:silverfish_eggs",
+   "required": false
+  },
+  {
+   "id": "miners_delight:squid_sandwich",
+   "required": false
+  },
+  {
+   "id": "miners_delight:tentacles_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "miners_delight:weird_caviar",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:ancient_fish_eggs",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:caviar_toast",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:fish_egg_noodle_soup",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:fish_egg_roll",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:fish_egg_roll_slice",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:fried_shrimp",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:glow_squid_stew",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:grilled_squid_tentacles",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:salmon_eggs",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:shrimp_chips",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:shrimp_rice",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:shrimp_roll",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:shrimp_slices",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:shrimp_stew",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:squid_and_pickles",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:squid_salad",
+   "required": false
+  },
+  {
+   "id": "oceansdelight:baked_tentacle_on_a_stick",
+   "required": false
+  },
+  {
+   "id": "oceansdelight:cooked_stuffed_cod",
+   "required": false
+  },
+  {
+   "id": "oceansdelight:cut_tentacles",
+   "required": false
+  },
+  {
+   "id": "oceansdelight:squid_rings",
+   "required": false
+  },
+  {
+   "id": "quark:cooked_crab_leg",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:fillet_o_fish",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:original_chicken_keel",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:peeled_potato",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:calamari_roll",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:calamari_soup",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cooked_calamari",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cooked_calamari_slice",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:fried_calamari",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:fried_fish",
+   "required": false
+  },
+  {
+   "id": "spawn:angler_fish",
+   "required": false
+  },
+  {
+   "id": "spawn:bluefish_roll",
+   "required": false
+  },
+  {
+   "id": "spawn:canned_herring",
+   "required": false
+  },
+  {
+   "id": "spawn:clam_chowder",
+   "required": false
+  },
+  {
+   "id": "spawn:cooked_bluefish",
+   "required": false
+  },
+  {
+   "id": "spawn:cooked_bluefish_slice",
+   "required": false
+  },
+  {
+   "id": "spawn:cooked_clam",
+   "required": false
+  },
+  {
+   "id": "spawn:cooked_herring",
+   "required": false
+  },
+  {
+   "id": "spawn:cooked_herring_slice",
+   "required": false
+  },
+  {
+   "id": "spawn:cooked_tuna_chunk",
+   "required": false
+  },
+  {
+   "id": "spawn:cooked_tuna_slice",
+   "required": false
+  },
+  {
+   "id": "spawn:crab_boil",
+   "required": false
+  },
+  {
+   "id": "spawn:herring_roll",
+   "required": false
+  },
+  {
+   "id": "spawn:steamed_clams",
+   "required": false
+  },
+  {
+   "id": "spawn:tuna_roll",
+   "required": false
+  },
+  {
+   "id": "spawn:tuna_sandwich",
+   "required": false
+  },
+  {
+   "id": "sullysmod:cooked_lanternfish",
+   "required": false
+  },
+  {
+   "id": "tide:cooked_fish",
+   "required": false
+  },
+  {
+   "id": "tide:cooked_fish_slice",
+   "required": false
+  },
+  {
+   "id": "tide:grilled_tuna",
+   "required": false
+  },
+  {
+   "id": "tide:large_cooked_fish",
+   "required": false
+  },
+  {
+   "id": "tide:small_cooked_fish",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:anglerfish_hotpot",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:calamari",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:crystal_shrimp_scampi",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:fried_catfish",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:minced_midas_fish",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:shark_fin_soup",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:smoked_eel",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:tuna_roll",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:tuna_roll_slice",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:tuna_salad",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:tuna_slice",
+   "required": false
+  },
+  {
+   "id": "tidesdelight:tuna_steak",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cooked_cut_flying_fish",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:cosmic_cod_slice",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:fish_blob",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:fried_crocodile_egg",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:fried_turtle_egg",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:ghast_tentacle",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:roast_tentacle",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:salted_fish",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:smoldering_cheesewheel",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:turtle_egg_sandwich",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salted_cod",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salted_salmon",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:crab",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:crab_meat",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:crab_roe",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:dried_fish",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:egg_futomaki",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:egg_futomaki_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:egg_nigiri",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:grilled_eel_over_rice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:hokkaido_salmon_hotpot",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:imitation_crab",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:kappa_maki",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:kappa_maki_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:lamprey_skewer",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:lorelei_nigiri",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:otoro_nigiri",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:rainbow_futomaki",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:rainbow_futomaki_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:roasted_lamprey",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:roasted_lamprey_fillet",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:roe",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:roe_california_roll",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:roe_california_roll_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:salmon_futomaki",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:salmon_futomaki_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:salmon_lover_roll",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:salmon_lover_roll_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:sauce_grilled_fish",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:seared_tuna",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:seared_tuna_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:shinnko_maki",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:shinnko_maki_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:steamed_crab",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tekka_maki",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tekka_maki_slice",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tofu_crab_stew",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tomato_sauce_cod",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tuna_nigiri",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tuscan_salmon",
+   "required": false
+  }
+ ]
 }

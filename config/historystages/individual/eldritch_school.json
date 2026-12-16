@@ -15,7 +15,35 @@
     "traveloptics:forlorn_harbinger_boots",
     "traveloptics:forlorn_harbinger_hood",
     "traveloptics:forlorn_harbinger_leggings",
-    "traveloptics:forlorn_harbinger_robe"
+    "traveloptics:forlorn_harbinger_robe",
+    "cataclysm_spellbooks:burning_knowledge_fragment",
+    "cataclysm_spellbooks:burning_manuscript",
+    "cataclysm_spellbooks:burst_sheath",
+    "cataclysm_spellbooks:codex_of_malice_spell_book",
+    "cataclysm_spellbooks:desert_spell_book",
+    "cataclysm_spellbooks:disc_driver",
+    "cataclysm_spellbooks:excel_upgrade_cooldown",
+    "cataclysm_spellbooks:excel_upgrade_mana",
+    "cataclysm_spellbooks:excel_upgrade_resistence",
+    "cataclysm_spellbooks:excelsius_power_chestplate",
+    "cataclysm_spellbooks:excelsius_power_visors",
+    "cataclysm_spellbooks:excelsius_resist_chestplate",
+    "cataclysm_spellbooks:excelsius_resist_visors",
+    "cataclysm_spellbooks:excelsius_speed_chestplate",
+    "cataclysm_spellbooks:excelsius_speed_visors",
+    "cataclysm_spellbooks:fake_wudjets_staff",
+    "cataclysm_spellbooks:frozen_knowledge_fragment",
+    "cataclysm_spellbooks:frozen_tablet",
+    "cataclysm_spellbooks:leviathans_blessing",
+    "cataclysm_spellbooks:mechanical_brace",
+    "cataclysm_spellbooks:mechanical_scrap",
+    "cataclysm_spellbooks:mechanical_weapon_parts",
+    "cataclysm_spellbooks:murasama_blade",
+    "cataclysm_spellbooks:soul_brazier",
+    "cataclysm_spellbooks:strange_disc",
+    "cataclysm_spellbooks:the_berserker",
+    "cataclysm_spellbooks:the_combuster",
+    "cataclysm_spellbooks:the_nightstalker"
   ],
   "tags": [],
   "mods": [],
@@ -81,6 +109,10 @@
         },
         {
           "stage_id": "void_school",
+          "mode": "player"
+        },
+        {
+          "stage_id": "technomancy_school",
           "mode": "player"
         }
       ]

@@ -4,7 +4,7 @@
 // Items are placed INSIDE the Sophisticated Backpack when possible.
 //
 // Kit (inside backpack): Diet Book, Quest Book, Atlas, Food Book,
-//   Spyglass, Water Bottle, Lantern, Bread x5, Tent, Sleeping Bag,
+//   Spyglass, Water Bottle, Waterskin, Lantern, Bread x5, Tent, Sleeping Bag,
 //   Survivor's Codex scroll, Research Pedestal
 //
 // Kit (in hand): Backpack (random tactical color via Sophi NBT),
@@ -56,7 +56,8 @@ var BACKPACK_ITEMS = [
   'ftbquests:book',
   'solonion:food_book',
   'minecraft:spyglass',
-  Item.of('minecraft:potion', '{Potion:"minecraft:water",Purity:3}'),   // purified water bottle. Replaced the Cold Sweat waterskin (it never filled the thirst bar), 18 Nov 2026
+  Item.of('minecraft:potion', '{Potion:"minecraft:water",Purity:3}'),   // one clean bottle to start
+  'cold_sweat:waterskin',   // back in the kit 10 Dec 2026: it fills the thirst bar now (SD tested it on SIN.SMP)
   'minecraft:lantern',
   '5x minecraft:bread'
 ]

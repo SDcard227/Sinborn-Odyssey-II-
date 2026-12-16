@@ -72,7 +72,34 @@
     "compatdelight:marinated_naga_heart_block",
     "tide:enchanted_golden_apple_bobber",
     "twm:enchanted_golden_apple_drink",
-    "unusual_delight:enchanted_golden_apple_juice"
+    "unusual_delight:enchanted_golden_apple_juice",
+    "dungeons_and_combat:bottled_acid_fire",
+    "dungeons_and_combat:mortar_and_pestle_of_acid_fire",
+    "dungeons_and_combat:bronze_engine_core",
+    "dungeons_and_combat:bronze_hand_drill",
+    "dungeons_and_combat:bronze_lamp",
+    "mebahelelderscrollscore:nirnroot",
+    "mebahelelderscrollscore:crimson_nirnroot",
+    "mebahelelderscrollscore:deathbell",
+    "mebahelelderscrollscore:glowing_wall_mushroom",
+    "mebahelelderscrollscore:hanging_moss",
+    "mebahelelderscrollscore:dwarven_oil",
+    "mebahelelderscrollscore:ectoplasm",
+    "mebahelelderscrollscore:fire_salt",
+    "chromeware:adrenaline_booster",
+    "chromeware:adrenaline_converter",
+    "chromeware:adreno_trigger",
+    "chromeware:berserk_adrenaline",
+    "chromeware:berserk_biodyne",
+    "chromeware:black_mamba",
+    "chromeware:immuno_pump",
+    "chromeware:military_grade_immunosuppressant",
+    "chromeware:military_immunosuppressant_bucket",
+    "chromeware:standard_grade_immunosuppressant",
+    "chromeware:standard_immunosuppressant_bucket",
+    "chromeware:threat_evac",
+    "chromeware:tyrosine_injector",
+    "chromeware:zetatech_berserk"
   ],
   "tags": [],
   "mods": [
@@ -86,6 +113,12 @@
     "attacklock": [],
     "spawnlock": []
   },
+  "fluids": [
+    "chromeware:standard_immunosuppressant",
+    "chromeware:flowing_standard_immunosuppressant",
+    "chromeware:military_immunosuppressant",
+    "chromeware:flowing_military_immunosuppressant"
+  ],
   "fixed_lock_actions": {
     "items": {
       "use": false,
@@ -98,6 +131,15 @@
       "loot": false,
       "trade": false,
       "recipe": true,
+      "icon": true
+    },
+    "fluids": {
+      "use": false,
+      "place": false,
+      "pickup": false,
+      "loot": false,
+      "recipe": true,
+      "ingredient": true,
       "icon": true
     }
   },

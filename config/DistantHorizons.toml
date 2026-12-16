@@ -1,4 +1,4 @@
-_version = 4
+_version = 6
 
 [client]
 	#
@@ -98,7 +98,9 @@ _version = 4
 				# 
 				# AS_GRASS: all sides of dirt LOD's render using the top (green) color. 
 				# FADE_TO_DIRT: sides fade from grass to dirt. 
-				# AS_DIRT: sides render entirely as dirt.
+				# AS_DIRT: sides render entirely as dirt. 
+				# GRASS_TOP_BLOCK: the top block shows the grass side texture, the rest renders as dirt. 
+				#   Falls back to FADE_TO_DIRT on LODs wider than a block or where textures aren't drawn.
 				grassSideRendering = "FADE_TO_DIRT"
 				#
 				# If true LODs will fade away as you get closer to them. 
@@ -438,13 +440,17 @@ _version = 4
 				waterSubSurfaceBlockReplacementCsv = "minecraft:kelp,minecraft:tall_seagrass,minecraft:seagrass"
 				#
 				# A comma separated list of block resource locations that will be removed 
-				# when on top of water.
+				# when on top of water. 
+				# Blocks drawn with their block model aren't removed.
 				waterSurfaceBlockReplacementCsv = "minecraft:lily_pad"
 				#
 				# Defines what blocks should be rendered as LODs. 
 				# 
 				# NONE: Include all blocks in the LODs 
-				# NON_COLLIDING: Only render solid blocks in the LODs (tall grass, torches, etc. will be ignored)
+				# NON_COLLIDING: Only render solid blocks in the LODs (tall grass, torches, etc. will be ignored) 
+				# 
+				# Blocks drawn with their block model aren't ignored, 
+				# plants drawn as models are set by enableNonCollidingBlockModels.
 				blocksToIgnore = "NON_COLLIDING"
 				#
 				# Should the blocks underneath avoided blocks gain the color of the avoided block? 
@@ -471,6 +477,8 @@ _version = 4
 				# A comma separated list of dimension resource locations where DH won't render. 
 				# 
 				# Example: "minecraft:the_nether,minecraft:the_end"
+				# For Minecraft 1.12.2 and older: 
+				# Open the F3 screen and copy the dimension_name:ID shown in yellow. Example: "overworld:0"
 				# 
 				# Note:
 				# Some DH settings will be disabled and/or changed to improve 
@@ -484,6 +492,30 @@ _version = 4
 				# OPEN_GL - The Default for MC 1.21.11 and older (supports Iris shaders) 
 				# BLAZE_3D - The Default for MC 26.1.2 and newer (supports Vulkan)
 				renderingEngine = "AUTO"
+
+			[client.advanced.graphics.model]
+				#
+				# If true nearby LODs will render blocks with their real shape 
+				# instead of full cubes. 
+				# If false all LODs render as full cubes. 
+				#  
+				# Only applies to the highest detail LODs.
+				enableBlockModels = false
+				#
+				# If true blocks without collision (plants, flowers) 
+				# also render with their block model. 
+				#  
+				# Turned off when LOD block models are turned off.
+				enableNonCollidingBlockModels = false
+				#
+				# A comma separated list of block resource locations 
+				# that DH won't render with their model. 
+				# Partial matches/incomplete resource locations will also match. 
+				# 
+				# Example: "minecraft:oak_fence,stairs" 
+				# 
+				# Changes require a restart.
+				blocksDontRenderModelCsv = ""
 
 		[client.advanced.multiplayer]
 			#
@@ -687,7 +719,7 @@ _version = 4
 		# 
 		# DISABLED 
 		# No distant terrain will be generated.
-		generatorPlan = "SURFACE_THEN_CHUNKS"
+		generatorPlan = "DISABLED"
 		#
 		# How detailed should LODs be generated outside the vanilla render distance? 
 		# 
@@ -793,15 +825,17 @@ _version = 4
 
 	[common.lodBuilding]
 		#
-		# Enabling this will drastically increase chunk processing time
-		# and you may need to increase your CPU load to handle it.
+		# Enabling this will drastically speed up chunk processing time
+		# if you are CPU limited.
+		# Disabling it will drastically speed up chunk processing time
+		# if you are disk speed/IO limited.
 		# 
 		# Normally DH will attempt to skip creating LODs for chunks it's already seen
 		# and that haven't changed.
 		# 
-		# However sometimes that logic incorrectly prevents LODs from being updated.
-		# Disabling this check may fix issues where LODs aren't updated after
-		# blocks have been changed.
+		# Disabling this option can also fix a rare bug where
+		# modified chunks are skipped due to being too similar to
+		# their saved hash.
 		disableUnchangedChunkCheck = false
 		dataCompression = "Z_STD_BLOCK"
 		#

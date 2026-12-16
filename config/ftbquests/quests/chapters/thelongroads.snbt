@@ -84,6 +84,7 @@
 				""
 				"The Convent classed locksmithing under ethics rather than metalwork,"
 				"which every apprentice found funny and every master did not."
+				"&dNeeds:&r The Lockwright's Irons"
 			]
 			icon: "cuffed:padlock"
 			id: "3201DC3839A46303"
@@ -124,6 +125,7 @@
 				""
 				"The archive is careful here. It records the tools and does not record"
 				"a single instance of anybody agreeing they were necessary."
+				"&dNeeds:&r The Lockwright's Irons"
 			]
 			icon: {
 				Count: 1
@@ -188,6 +190,7 @@
 				""
 				"A Box of Possessions is the most humane object in this list and the"
 				"one that says the most about what the rest are for."
+				"&dNeeds:&r The Lockwright's Irons"
 			]
 			icon: "cuffed:cell_door"
 			id: "77A9D781A6344AD8"
@@ -237,6 +240,7 @@
 				""
 				"The Guide does not tell you whether to do it. It tells you how to do it well,"
 				"which the archive notes is the more dangerous document."
+				"&dNeeds:&r The Lockwright's Irons"
 			]
 			icon: "cuffed:pillory"
 			id: "4F3CE78930766B44"
@@ -314,6 +318,7 @@
 			description: [
 				"Smith a remnant with a Runic Tablet or a netherite ingot and you get a gem"
 				"that fits a hole most people never notice their weapon has."
+				"&dNeeds:&r On Infernal Passage, The Iron Arsenal: Blades and The Master Arsenal: Blades"
 			]
 			icon: "simplyswords:runic_tablet"
 			id: "5B8DFA2D8543D642"
@@ -345,27 +350,13 @@
 		{
 			dependencies: ["5B8DFA2D8543D642"]
 			description: [
-				"\\"
-				"Its"
-				"form"
-				"appears"
-				"to"
-				"be"
-				"changing"
-				"when"
-				"in"
-				"close"
-				"proximity"
-				"to"
-				"you."
-				"\\"
-				"\\"
-				""
+				"\"Its form appears to be changing when in close proximity to you.\""
 				""
 				"The mod's own note is the best quest hint in this pack and nobody wrote it:"
 				"keep it in your inventory, alongside a Runic Tablet, while exploring the End."
 				""
 				"That is the entire instruction. The archive would have approved of the brevity."
+				"&dNeeds:&r The Legendary Arsenal: Named Blades"
 			]
 			icon: "simplyswords:contained_remnant"
 			id: "63C3ED43D13A00FD"
@@ -453,6 +444,7 @@
 				""
 				"The Watcher, the Soulkeeper and the Stormbringer wake the same way."
 				"None of them were forged. All of them were persuaded."
+				"&dNeeds:&r The Legendary Arsenal: Named Blades"
 			]
 			icon: {
 				Count: 1
@@ -688,6 +680,7 @@
 				"Three thousand four hundred and twenty-two foods exist in this world."
 				"Nine civilisations fell. The cooking is the only thing that survived all nine,"
 				"and it survived by not being important enough to destroy."
+				"&dNeeds:&r On Sculk Sickness and The Gallery-Broth"
 			]
 			icon: "unusual_delight:charging_curry"
 			id: "6E84D6661538EC93"
@@ -823,6 +816,7 @@
 				""
 				"Nothing in this row was designed with a person in mind, which is why"
 				"all of it works so well on one."
+				"&dNeeds:&r On Infernal Passage, The Legendary Arsenal: Named Blades and 2 more"
 			]
 			icon: "cataclysm:the_incinerator"
 			id: "4AB0B9BAE72AB0D6"
@@ -861,6 +855,7 @@
 				"A trident pulled from a maelstrom that has not stopped turning."
 				"An embryo that will not finish and will not die."
 				"A ring the Convent catalogued under *rest* and filed with the weapons anyway."
+				"&dNeeds:&r The Arcane Codex and The Master Arsenal: Polearms"
 			]
 			icon: "traveloptics:trident_of_the_eternal_maelstrom"
 			id: "64CFDA37EDB74726"
@@ -902,6 +897,7 @@
 				""
 				"This is the end of the weapons. Everything past this point in the archive"
 				"is either a crown, a cookbook, or an apology."
+				"&dNeeds:&r The Legendary Arsenal: Named Blades and Chronicle of the World-Enders"
 			]
 			icon: "cataclysm:the_annihilator"
 			id: "592588A66CE514D6"
@@ -1030,6 +1026,7 @@
 			description: [
 				"Nine civilisations and only one of them invented interest."
 				"The archive does not say which, and the omission looks deliberate."
+				"&dNeeds:&r Numismatic Mechanisms"
 			]
 			icon: "numismatics:banking_guide"
 			id: "212E41C97BA3C8F8"
@@ -1065,6 +1062,7 @@
 				""
 				"A Black Card behind it, because past a certain amount you stop carrying money"
 				"and start carrying permission."
+				"&dNeeds:&r Numismatic Mechanisms"
 			]
 			icon: "numismatics:sun"
 			id: "49F63090B43585D5"
@@ -1132,6 +1130,7 @@
 			description: [
 				"The Convent's archivists wrote everything down and drew almost nothing,"
 				"which is why nine civilisations are described and none of them are recognisable."
+				"&dNeeds:&r Foundations of the Forge, Redstone Principles and The Photography Arts"
 			]
 			icon: "exposure:camera"
 			id: "2C524FA5186B1CD2"
@@ -1164,6 +1163,7 @@
 			description: [
 				"A record that cannot be argued with by the next scribe who copies it."
 				"This is new. The archive has never had one of these."
+				"&dNeeds:&r The Photography Arts"
 			]
 			icon: "exposure:photograph"
 			id: "220F4EE94F794D6D"
@@ -1268,6 +1268,7 @@
 			description: [
 				"Every civilisation in the record had music and not one of them wrote it down"
 				"in a form anybody can still play. The notation is the part that never survives."
+				"&dNeeds:&r Sound & Broadcast"
 			]
 			icon: "xercamusic:lyre"
 			id: "730C085D4CEEF3E8"
@@ -1301,6 +1302,7 @@
 			description: [
 				"Music is the only technology in the archive that requires other people"
 				"and does not degrade when you add them."
+				"&dNeeds:&r Sound & Broadcast"
 			]
 			icon: "xercamusic:guitar"
 			id: "47D8CEC3843F310C"
@@ -1335,6 +1337,7 @@
 				""
 				"Every civilisation in the record had music. Not one of them wrote it down"
 				"in a form anybody can still play."
+				"&dNeeds:&r Sound & Broadcast"
 			]
 			icon: "xercamusic:music_box"
 			id: "162EEE8B5A93FB34"
@@ -1644,6 +1647,7 @@
 				"This one was invented to sit down with them."
 				""
 				"The Cookbook is the most legible thing anybody in this world has ever left behind."
+				"&dNeeds:&r The Confectioner's Hollow and The Maize Codex"
 			]
 			icon: "farmersdelight:apple_pie"
 			id: "39B4465BBDD5D00B"
@@ -1712,6 +1716,7 @@
 			description: [
 				"The Field Guide keeps what you saw. The other book keeps what you killed."
 				"The archive is very clear that these are different disciplines."
+				"&dNeeds:&r The Bestiary of Myth & Monster"
 			]
 			icon: "fieldguide:field_guide"
 			id: "00B9C5A01A698471"
@@ -1764,6 +1769,7 @@
 				"The Naturalist's road produces no weapon and no crown and ends with a book"
 				"that tells the next person which of these will kill them."
 				"That is, measurably, the most lives any of these roads has ever saved."
+				"&dNeeds:&r Beasts of the Wide World"
 			]
 			icon: "alexsmobs:animal_dictionary"
 			id: "79883E2CC321348C"
@@ -1988,6 +1994,7 @@
 				""
 				"A blank contract is a courtesy. It means the thing on the other side"
 				"is still pretending this is negotiable."
+				"&dNeeds:&r On Command and Ruin"
 			]
 			icon: "timelessprison:blank_contract"
 			id: "50124968BB40F50E"
@@ -2014,6 +2021,7 @@
 				"Stone from outside the sequence where weather happens."
 				"It does not age. Nothing built from it ages. That is the entire property"
 				"and it is the reason nobody sane builds a house out of it."
+				"&dNeeds:&r On Infernal Passage and The Architect's Codex"
 			]
 			icon: "timelessprison:timeless_bricks"
 			id: "61FD06AED3791E46"
@@ -2040,6 +2048,7 @@
 			description: [
 				"Whoever made this expected to need it, which is the most alarming sentence"
 				"in the Hour-Warden's whole file."
+				"&dNeeds:&r On Infernal Passage and On Command and Ruin"
 			]
 			icon: {
 				Count: 1
@@ -2081,25 +2090,8 @@
 				""
 				"The archive lists a Bottle that holds unbounded time and gives no recipe for it."
 				"That is either an omission or a mercy , the note underneath reads:"
-				"\\"
-				"A"
-				"person"
-				"who"
-				"cannot"
-				"run"
-				"out"
-				"of"
-				"time"
-				"stops"
-				"making"
-				"choices"
-				"and"
-				"starts"
-				"making"
-				"passes."
-				"\\"
-				"\\"
-				""
+				"\"A person who cannot run out of time stops making choices and starts making passes.\""
+				"&dNeeds:&r On Infernal Passage and On Command and Ruin"
 			]
 			icon: "timelessprison:timeless_core"
 			id: "74923EA44476F8E5"
@@ -2156,6 +2148,7 @@
 			description: [
 				"Nine civilisations sealed something. Only one of them wrote down the method,"
 				"and the method is a hammer."
+				"&dNeeds:&r On Command and Ruin"
 			]
 			icon: {
 				Count: 1
@@ -2230,6 +2223,7 @@
 				"and the clock is what does the postponing."
 				""
 				"The Sealer's road is maintenance, not mastery. It never finishes. That is the job."
+				"&dNeeds:&r On the King Below"
 			]
 			icon: "scarlet_king:manifestation_clock"
 			id: "129D2D4894C6FA4C"
@@ -2286,6 +2280,7 @@
 			description: [
 				"Geography is a rule and rules are load-bearing. The Architect starts by"
 				"removing one small piece of the rule and seeing what leans."
+				"&dNeeds:&r Spatial Engineering"
 			]
 			icon: "createteleporters:tp_link"
 			id: "209880C2A9EBED6C"
@@ -2541,6 +2536,7 @@
 			description: [
 				"Lunar scrap and a core that was never made on this world."
 				"The Convent's metallurgists could describe it and could not reproduce it."
+				"&dNeeds:&r Foundations of the Forge"
 			]
 			icon: "celestisynth:celestial_core"
 			id: "0A45902A4E238DB1"
@@ -2603,6 +2599,7 @@
 				""
 				"The road ends where the Convent's cataloguing does. Everything past this"
 				"is filed under things observed once and not repeated."
+				"&dNeeds:&r The Arcane Codex and On Sculk Sickness"
 			]
 			icon: "celestisynth:celestial_spell_book"
 			id: "34A937406AB384E2"

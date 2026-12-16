@@ -16,3 +16,7 @@
 **/*_bak_*/
 **/*.preblockrecipes.bak
 **/*.preog.bak
+
+# runtime data that names the server address or a player (16 Dec 2026)
+config/fieldguide_data/
+config/true_end/*.dat

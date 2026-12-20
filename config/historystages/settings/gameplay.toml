@@ -50,7 +50,7 @@
 	#           so the next player can research it without needing a second copy.
 	#  open:    an open scroll is placed into the pedestal as a keepsake. No refill.
 	#A single stage can override this with its own 'scroll_completion'. [Default: consume]
-	defaultScrollCompletion = "replace"
+	defaultScrollCompletion = "open"
 	#Allow crafting a sealed scroll back out of an open one?
 	#The open scroll acts as a template and is not consumed; one sheet of
 	#paper is. Turn this off for a pack where a finished stage's scroll is

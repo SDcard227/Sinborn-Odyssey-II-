@@ -6,6 +6,45 @@ tags: [sinborn-dev]
 
 > Format: see [[Changelog Template]]. Newest at top.
 
+## v2.0.0-beta.5.14 , Dead Weight (December 2026)
+
+> Heavy things finally weigh what they should, a night's sleep costs food and water, and every scroll comes back open. Also fixes rubber-banding on servers. No new mods.
+
+
+### ⚖️ Weight
+- **Heavy things are heavy.** Stone, ore, metal, logs and dirt now weigh by what they're made of. A stack of cobblestone weighs 32 pounds, not 6, and a block of iron is no longer lighter than one ingot. Many crates and sacks of food got heavier too: a stack of carrot crates weighs 96 pounds. Hauling bulk eats into your stamina, while your everyday kit feels about the same.
+- Coins are lighter, and bottled drinks weigh the same as a potion.
+
+### 😴 Sleep
+- **A full night's sleep costs food and water.** You wake up 5 drumsticks and 3 water droplets down, with your saturation gone. It never takes your last drumstick or droplet. Sleep was always meant to cost food, but the pack's faster nights skipped the charge.
+- **Your arm no longer swings while you sleep.** In bed, your own arm kept swinging at the edge of the screen.
+
+### 📜 Scrolls
+- **Every scroll comes back open after research,** yours to keep. To pass one on, the open scroll and one paper make a sealed copy, and the open scroll isn't used up. Until now, 60 of them came back sealed, all Tier II and up. Scrolls you researched before this update stay sealed, but a friend can still research them.
+- **Hands-On station books hide recipes you haven't researched yet.** They show up once you unlock their scroll.
+
+### 🧭 Moved to the right scroll
+- **Tainted Pumpkins and Tainted Carved Pumpkins moved to On Command and Ruin,** with the rest of the Wither Storm items. The Agronomist Path was unlocking them early.
+- **The Formidi-Blade also needs On Command and Ruin and The Master Arsenal: Blades,** like the Command Block Sword it's made from.
+- **Deck the Fir baubles moved to Glassworking.** They're a glass pane, dye and a gold nugget, so now they need Glassworking and Foundations of the Forge. The tree and the Star Topper don't change.
+- **Myalite blocks also need The End Passage.** Myalite only turns up in the End. They still need their building scroll too.
+- **Soul Beads also need On Infernal Passage.** They drop from Wraiths, which only live in the Nether.
+- The Cherry Rose Jar and Hairstreak Jar moved to The Curator's Vitrine, with the other butterfly jars.
+- Disc Fragment 5 moved to The Record Press, with Music Disc 5. It used to unlock a scroll later than the disc it makes.
+- Quest book "Opens" lines updated for the scrolls that changed.
+
+### 📮 Mail
+- **Refurbished Furniture's mailboxes and Post Box can't be built anymore.** The pack has plenty of other ways to send things, from Messenger Crows to Create's postboxes. Mailboxes you already have still work.
+
+### 🎮 Controls
+- **Chromeware's cyberware menu opens with Home now, not B.** B also opens your backpack. If you already play, the pack moves it once, unless you changed that key yourself or put something else on Home.
+
+### 🖥️ Servers
+- **Rubber-banding fix, server only.** Mobs frozen at the edge of your view made the Wither Storm mod flood players with updates, so the server's replies reached you up to two minutes late: you snapped back when you walked, and chests and clicks did nothing. SIN.SMP has run the fix since 16 Dec. Now it's in the server pack too.
+
+**Updating:** CurseForge app → Sinborn Odyssey 2 → v2.0.0-beta.5.14. Works on your 5.9 to 5.13 worlds. On SIN.SMP, update before you join.
+
+
 ## v2.0.0-beta.5.13 , Flesh and Brass (December 2026)
 
 > Chrome comes to the pack, the guillotine means business, and your home gets furniture and a Christmas tree. Six mods added, eight updated.

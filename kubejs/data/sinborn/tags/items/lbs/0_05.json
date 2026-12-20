@@ -1,0 +1,6445 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:ancient_leaves",
+   "required": false
+  },
+  {
+   "id": "alexscaves:ancient_sapling",
+   "required": false
+  },
+  {
+   "id": "alexscaves:archaic_vine",
+   "required": false
+  },
+  {
+   "id": "alexscaves:bioluminescent_torch",
+   "required": false
+  },
+  {
+   "id": "alexscaves:bone_worms",
+   "required": false
+  },
+  {
+   "id": "alexscaves:curly_fern",
+   "required": false
+  },
+  {
+   "id": "alexscaves:dusk_anemone",
+   "required": false
+  },
+  {
+   "id": "alexscaves:fiddlehead",
+   "required": false
+  },
+  {
+   "id": "alexscaves:flytrap",
+   "required": false
+  },
+  {
+   "id": "alexscaves:midnight_anemone",
+   "required": false
+  },
+  {
+   "id": "alexscaves:pewen_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "alexscaves:pewen_pines",
+   "required": false
+  },
+  {
+   "id": "alexscaves:pewen_sapling",
+   "required": false
+  },
+  {
+   "id": "alexscaves:pewen_sign",
+   "required": false
+  },
+  {
+   "id": "alexscaves:ping_pong_sponge",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_branch",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_sapling",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_sign",
+   "required": false
+  },
+  {
+   "id": "alexscaves:tree_star",
+   "required": false
+  },
+  {
+   "id": "alexscaves:twilight_anemone",
+   "required": false
+  },
+  {
+   "id": "alexscaves:underweed",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:banana_slug_slime_block",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:bison_carpet",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:stink_bottle",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:triops_eggs",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:light_gray_quilt_carpet",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:red_quilt_carpet",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:spotted_carpet",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:yellow_quilt_carpet",
+   "required": false
+  },
+  {
+   "id": "beachparty:beach_sun_lounger",
+   "required": false
+  },
+  {
+   "id": "beachparty:beach_towel",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_leaves",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_sign",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_sprout",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_torch_item",
+   "required": false
+  },
+  {
+   "id": "beachparty:sand_bucket_empty",
+   "required": false
+  },
+  {
+   "id": "beachparty:seashell",
+   "required": false
+  },
+  {
+   "id": "beachparty:tall_palm_torch",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:flywheel_bearing",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scorchia_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scorchia_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scorchia_tile_wall",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scorchia_tiles",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scoria_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scoria_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scoria_tile_wall",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:scoria_tiles",
+   "required": false
+  },
+  {
+   "id": "brewinandchewin:coaster",
+   "required": false
+  },
+  {
+   "id": "burnt:blast_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:burning_cave_vines_plant",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_azalea",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_carpet",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_cave_vines",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_cave_vines_plant",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_crops",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_fern",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_high_grass",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_ivy",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_ladder",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_moss",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_moss_carpet",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_moss_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_scaffolding",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_sugar_cane",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_vine",
+   "required": false
+  },
+  {
+   "id": "burnt:copper_fire",
+   "required": false
+  },
+  {
+   "id": "burnt:copper_fire_2",
+   "required": false
+  },
+  {
+   "id": "burnt:copper_fire_3",
+   "required": false
+  },
+  {
+   "id": "burnt:copper_fire_4",
+   "required": false
+  },
+  {
+   "id": "burnt:copper_fire_5",
+   "required": false
+  },
+  {
+   "id": "burnt:copper_fire_6",
+   "required": false
+  },
+  {
+   "id": "burnt:copper_fire_7",
+   "required": false
+  },
+  {
+   "id": "burnt:double_fallen_burnt_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:double_tall_grass_fire",
+   "required": false
+  },
+  {
+   "id": "burnt:fallen_burnt_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:falling_burnt_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:firestarter",
+   "required": false
+  },
+  {
+   "id": "burnt:grass_flames",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_acacia_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_azalea",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_beetroot",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_birch_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_carpet",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_carrots",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_cave_vines",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_cave_vines_plant",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_cherry_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_cobweb",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_crops",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_dark_oak_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_fern",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_high_grass",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_jungle_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_leaves_2",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_leaves_3",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_leaves_4",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_leaves_5",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_mangrove_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_moss",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_moss_carpet",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_moss_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_oak_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_pale_oak_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_potatoes",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_spruce_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_wheat",
+   "required": false
+  },
+  {
+   "id": "burnt:soot_block",
+   "required": false
+  },
+  {
+   "id": "burnt:splash",
+   "required": false
+  },
+  {
+   "id": "burnt:stairs_fire",
+   "required": false
+  },
+  {
+   "id": "burnt:stairs_fire_2",
+   "required": false
+  },
+  {
+   "id": "burnt:stairs_fire_3",
+   "required": false
+  },
+  {
+   "id": "burnt:stairs_fire_4",
+   "required": false
+  },
+  {
+   "id": "burnt:stairs_fire_5",
+   "required": false
+  },
+  {
+   "id": "burnt:tall_flames",
+   "required": false
+  },
+  {
+   "id": "burnt:tall_grass_burnt",
+   "required": false
+  },
+  {
+   "id": "burnt:tall_grass_fire",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_2",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_3",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_4",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_5",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_6",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_7",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_8",
+   "required": false
+  },
+  {
+   "id": "burnt:wood_fire_9",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:burnt_soul_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_amber",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_aqua",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_beige",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_black",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_blue",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_brown",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_coral",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_cyan",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_forest",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_ginger",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_gray",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_green",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_indigo",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_light_blue",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_light_gray",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_lime",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_magenta",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_maroon",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_mint",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_navy",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_olive",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_orange",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_pink",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_purple",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_red",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_rose",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_slate",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_tan",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_teal",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_verdant",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_white",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:hand_flare_yellow",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_acacia_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_azalea_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_birch_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_cherry_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_jungle_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_mangrove_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_oak_leaves",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_spruce_leaves",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:bone_torch_ground",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:bone_torch_wall",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:chili_pepper_seeds",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:golden_torch_ground",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:golden_torch_wall",
+   "required": false
+  },
+  {
+   "id": "companions:eternal_fire",
+   "required": false
+  },
+  {
+   "id": "companions:holy_porcelain_pottery",
+   "required": false
+  },
+  {
+   "id": "companions:porcelain_pottery",
+   "required": false
+  },
+  {
+   "id": "create:andesite_scaffolding",
+   "required": false
+  },
+  {
+   "id": "create:brass_scaffolding",
+   "required": false
+  },
+  {
+   "id": "create:copper_scaffolding",
+   "required": false
+  },
+  {
+   "id": "create:desk_bell",
+   "required": false
+  },
+  {
+   "id": "create:metal_bracket",
+   "required": false
+  },
+  {
+   "id": "create:powered_latch",
+   "required": false
+  },
+  {
+   "id": "create:powered_toggle_latch",
+   "required": false
+  },
+  {
+   "id": "create:pulse_extender",
+   "required": false
+  },
+  {
+   "id": "create:pulse_repeater",
+   "required": false
+  },
+  {
+   "id": "create:pulse_timer",
+   "required": false
+  },
+  {
+   "id": "create:wooden_bracket",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:big_cartridge",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:powder_charge",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:traffic_cone",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_creeper",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_cross",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_down",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_down_left",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_down_right",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_electrical",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_fire",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_fire_diamond",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_flow",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_fluid",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_ice",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_left",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_no_entry",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_radioactive",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_right",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_skull",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_top_left",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_top_right",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_up",
+   "required": false
+  },
+  {
+   "id": "createdeco:decal_warning",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_adamantite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_adamantite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_aeternium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_aeternium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_aluminum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_aluminum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_andesite_alloy_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_andesite_alloy_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_aquarium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_aquarium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_banglum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_banglum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_calorite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_calorite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_carmot_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_carmot_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_cast_iron_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_cast_iron_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_celestium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_celestium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_cincinnasite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_cincinnasite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_cobalt_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_cobalt_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_copronickel_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_copronickel_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_desh_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_desh_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_durasteel_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_durasteel_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_enderium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_enderium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_enriched_nikolite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_enriched_nikolite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_hallowed_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_hallowed_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_hastelloy_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_hastelloy_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_inconel_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_inconel_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_kyber_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_kyber_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_lithium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_lithium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_magnetic_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_magnetic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_manganese_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_manganese_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_metallurgium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_metallurgium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_midas_gold_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_midas_gold_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_mithril_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_mithril_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_monel_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_monel_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_morkite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_morkite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_nethersteel_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_nethersteel_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_nickel_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_nickel_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_nikolite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_nikolite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_orichalcum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_orichalcum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_osmium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_osmium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_ostrum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_ostrum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_palladium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_palladium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_platinum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_platinum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_prometheum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_prometheum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_quadrillum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_quadrillum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_reinforced_copper_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_reinforced_copper_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_runite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_runite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_star_platinum_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_star_platinum_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_stormyx_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_stormyx_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_terminite_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_terminite_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_thallasium_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_thallasium_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_tungsten_ceramic_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createmetalwork:molten_tungsten_ingot_mold",
+   "required": false
+  },
+  {
+   "id": "createteleporters:custom_portal",
+   "required": false
+  },
+  {
+   "id": "createteleporters:custom_portal_on",
+   "required": false
+  },
+  {
+   "id": "crittersandcompanions:sea_bunny_slime_block",
+   "required": false
+  },
+  {
+   "id": "crittersandcompanions:silk_cocoon",
+   "required": false
+  },
+  {
+   "id": "cropcritters:liverwort",
+   "required": false
+  },
+  {
+   "id": "cropcritters:mazewood_sapling",
+   "required": false
+  },
+  {
+   "id": "cropcritters:soul_pot",
+   "required": false
+  },
+  {
+   "id": "cropcritters:trimmed_soul_rose",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:avocado_leaves",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:avocado_pit",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:avocado_sapling",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:corn_kernels",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:cucumber_seeds",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:eggplant_seeds",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:fruiting_avocado_leaves",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:wild_corn",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:wild_cucumbers",
+   "required": false
+  },
+  {
+   "id": "culturaldelights:wild_eggplants",
+   "required": false
+  },
+  {
+   "id": "delightful:cantaloupe_seeds",
+   "required": false
+  },
+  {
+   "id": "delightful:matcha_ice_cream_block",
+   "required": false
+  },
+  {
+   "id": "delightful:salmonberry_ice_cream_block",
+   "required": false
+  },
+  {
+   "id": "delightful:salmonberry_pips",
+   "required": false
+  },
+  {
+   "id": "delightful:source_berry_ice_cream_block",
+   "required": false
+  },
+  {
+   "id": "delightful:wild_salmonberries",
+   "required": false
+  },
+  {
+   "id": "desert:creosote",
+   "required": false
+  },
+  {
+   "id": "desert:dead_leaves",
+   "required": false
+  },
+  {
+   "id": "desert:desert_flower",
+   "required": false
+  },
+  {
+   "id": "desert:desert_grass",
+   "required": false
+  },
+  {
+   "id": "desert:desert_grass_dense",
+   "required": false
+  },
+  {
+   "id": "desert:desert_lily",
+   "required": false
+  },
+  {
+   "id": "desert:dry_grass",
+   "required": false
+  },
+  {
+   "id": "desert:guertoufa",
+   "required": false
+  },
+  {
+   "id": "desert:jujubier_leaves",
+   "required": false
+  },
+  {
+   "id": "desert:jujubier_sapling",
+   "required": false
+  },
+  {
+   "id": "desert:large_desert_grass",
+   "required": false
+  },
+  {
+   "id": "desert:salt_crystals",
+   "required": false
+  },
+  {
+   "id": "desert:sand_remains",
+   "required": false
+  },
+  {
+   "id": "desert:small_cacti",
+   "required": false
+  },
+  {
+   "id": "desert:suspicious_orange_sand",
+   "required": false
+  },
+  {
+   "id": "desert:suspicious_red_sand",
+   "required": false
+  },
+  {
+   "id": "dinnerware:acacia_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:bamboo_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:birch_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:black_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:black_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:blue_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:blue_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:brown_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:brown_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:cherry_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:chiseled_nether_bricks_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:chiseled_quartz_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:crimson_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:cyan_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:cyan_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:dark_oak_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:diamond_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:gold_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:gray_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:gray_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:green_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:green_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:iron_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:jungle_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:light_blue_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:light_blue_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:light_gray_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:light_gray_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:lime_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:lime_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:magenta_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:magenta_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:mangrove_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:oak_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:obsidian_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:orange_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:orange_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:pink_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:pink_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:polished_blackstone_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:purple_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:purple_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:purpur_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:quartz_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:red_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:red_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:spruce_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:warped_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:white_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:white_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:yellow_concrete_plate",
+   "required": false
+  },
+  {
+   "id": "dinnerware:yellow_terracotta_plate",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:book_pile",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:dungeon_wall_torch",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:explosive_barrel",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:mendstone_chalk_mark",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:moss",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:rotator_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:silverfish_barrel",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:lisianthus",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:living_torch",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:rotbulb_crop",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:rotbulb_plant",
+   "required": false
+  },
+  {
+   "id": "dye_depot:amber_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:aqua_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:beige_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:coral_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:forest_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:ginger_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:indigo_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:maroon_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:mint_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:navy_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:olive_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:rose_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:slate_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:tan_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:teal_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_depot:verdant_carpet",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:amber_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:amber_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:aqua_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:aqua_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:beige_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:beige_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:coral_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:coral_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:forest_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:forest_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:ginger_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:ginger_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:indigo_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:indigo_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:maroon_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:maroon_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:mint_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:mint_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:navy_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:navy_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:olive_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:olive_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:rose_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:rose_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:slate_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:slate_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:tan_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:tan_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:teal_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:teal_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:verdant_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:verdant_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "echovoids:acid_anemony",
+   "required": false
+  },
+  {
+   "id": "echovoids:black_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:blue_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:blue_flower",
+   "required": false
+  },
+  {
+   "id": "echovoids:blue_sprout",
+   "required": false
+  },
+  {
+   "id": "echovoids:brown_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:chorus_petal_vine",
+   "required": false
+  },
+  {
+   "id": "echovoids:chorus_sprout",
+   "required": false
+  },
+  {
+   "id": "echovoids:corroded_entropite_sprouts",
+   "required": false
+  },
+  {
+   "id": "echovoids:corrupted_sapling",
+   "required": false
+  },
+  {
+   "id": "echovoids:cyan_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:end_vine",
+   "required": false
+  },
+  {
+   "id": "echovoids:endflower",
+   "required": false
+  },
+  {
+   "id": "echovoids:endgrassplant",
+   "required": false
+  },
+  {
+   "id": "echovoids:endstone_grass",
+   "required": false
+  },
+  {
+   "id": "echovoids:endstone_grass_glowing",
+   "required": false
+  },
+  {
+   "id": "echovoids:entropite_sprouts",
+   "required": false
+  },
+  {
+   "id": "echovoids:glowglove",
+   "required": false
+  },
+  {
+   "id": "echovoids:glowglove_bud",
+   "required": false
+  },
+  {
+   "id": "echovoids:glowglove_bud_plant",
+   "required": false
+  },
+  {
+   "id": "echovoids:glowglove_plant",
+   "required": false
+  },
+  {
+   "id": "echovoids:glowing_purple_vine",
+   "required": false
+  },
+  {
+   "id": "echovoids:glowing_purple_vine_plant",
+   "required": false
+  },
+  {
+   "id": "echovoids:gravity_strings",
+   "required": false
+  },
+  {
+   "id": "echovoids:gray_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:green_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:hanging_sprout",
+   "required": false
+  },
+  {
+   "id": "echovoids:hanging_sprout_short",
+   "required": false
+  },
+  {
+   "id": "echovoids:light_blue_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:light_gray_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:lime_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:magenta_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:mite_fan",
+   "required": false
+  },
+  {
+   "id": "echovoids:moldsprout",
+   "required": false
+  },
+  {
+   "id": "echovoids:mythril_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:mythril_sapling",
+   "required": false
+  },
+  {
+   "id": "echovoids:orange_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:phycus",
+   "required": false
+  },
+  {
+   "id": "echovoids:phycus_middle",
+   "required": false
+  },
+  {
+   "id": "echovoids:phycus_top",
+   "required": false
+  },
+  {
+   "id": "echovoids:pink_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:polished_corroded_entropite_button",
+   "required": false
+  },
+  {
+   "id": "echovoids:polished_entropite_button",
+   "required": false
+  },
+  {
+   "id": "echovoids:purple_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:purple_sprout",
+   "required": false
+  },
+  {
+   "id": "echovoids:purple_sprout_short",
+   "required": false
+  },
+  {
+   "id": "echovoids:purple_vine",
+   "required": false
+  },
+  {
+   "id": "echovoids:purple_vine_plant",
+   "required": false
+  },
+  {
+   "id": "echovoids:red_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:small_acid_anemony",
+   "required": false
+  },
+  {
+   "id": "echovoids:tall_blue_flower",
+   "required": false
+  },
+  {
+   "id": "echovoids:tall_end_sprout",
+   "required": false
+  },
+  {
+   "id": "echovoids:tall_endgrassplant",
+   "required": false
+  },
+  {
+   "id": "echovoids:tallmoldsprout",
+   "required": false
+  },
+  {
+   "id": "echovoids:void_sapling",
+   "required": false
+  },
+  {
+   "id": "echovoids:white_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:white_grass",
+   "required": false
+  },
+  {
+   "id": "echovoids:white_sapling",
+   "required": false
+  },
+  {
+   "id": "echovoids:yellow_end_rod",
+   "required": false
+  },
+  {
+   "id": "echovoids:yellow_sapling",
+   "required": false
+  },
+  {
+   "id": "ecologics:azalea_flower",
+   "required": false
+  },
+  {
+   "id": "ecologics:azalea_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "ecologics:azalea_sign",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_leaves",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_seedling",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_sign",
+   "required": false
+  },
+  {
+   "id": "ecologics:flowering_azalea_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "ecologics:flowering_azalea_sign",
+   "required": false
+  },
+  {
+   "id": "ecologics:moss_layer",
+   "required": false
+  },
+  {
+   "id": "ecologics:surface_moss",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_leaves",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_sapling",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_sign",
+   "required": false
+  },
+  {
+   "id": "endergetic:end_corrock",
+   "required": false
+  },
+  {
+   "id": "endergetic:end_corrock_crown",
+   "required": false
+  },
+  {
+   "id": "endergetic:ender_torch",
+   "required": false
+  },
+  {
+   "id": "endergetic:nether_corrock",
+   "required": false
+  },
+  {
+   "id": "endergetic:nether_corrock_crown",
+   "required": false
+  },
+  {
+   "id": "endergetic:overworld_corrock",
+   "required": false
+  },
+  {
+   "id": "endergetic:overworld_corrock_crown",
+   "required": false
+  },
+  {
+   "id": "endergetic:petrified_end_corrock",
+   "required": false
+  },
+  {
+   "id": "endergetic:petrified_end_corrock_crown",
+   "required": false
+  },
+  {
+   "id": "endergetic:petrified_nether_corrock",
+   "required": false
+  },
+  {
+   "id": "endergetic:petrified_nether_corrock_crown",
+   "required": false
+  },
+  {
+   "id": "endergetic:petrified_overworld_corrock",
+   "required": false
+  },
+  {
+   "id": "endergetic:petrified_overworld_corrock_crown",
+   "required": false
+  },
+  {
+   "id": "endergetic:poise_bush",
+   "required": false
+  },
+  {
+   "id": "endergetic:poise_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "endergetic:poise_sign",
+   "required": false
+  },
+  {
+   "id": "endergetic:tall_poise_bush",
+   "required": false
+  },
+  {
+   "id": "endermanoverhaul:tiny_skull",
+   "required": false
+  },
+  {
+   "id": "endersdelight:amberveil",
+   "required": false
+  },
+  {
+   "id": "endersdelight:chorusflame",
+   "required": false
+  },
+  {
+   "id": "endersdelight:ethereal_saffron",
+   "required": false
+  },
+  {
+   "id": "endersdelight:voidpepper",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:barley_seeds",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:chicken_nest",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:crafting_bowl",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:kernels",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:lettuce_seeds",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:oat_seeds",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:strawberry_seeds",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:tomato_seeds",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:tool_rack",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_barley",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_beetroots",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_carrots",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_corn",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_emmer",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_lettuce",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_nettle",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_oat",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_onions",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_potatoes",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_ribwort",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_strawberries",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:wild_tomatoes",
+   "required": false
+  },
+  {
+   "id": "farm_and_charm:window_sill",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:black_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:black_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:blue_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:blue_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:brown_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:brown_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:brown_mushroom_colony",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cabbage_seeds",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:canvas_rug",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cyan_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:cyan_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:gray_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:gray_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:green_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:green_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_blue_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_blue_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_gray_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:light_gray_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:lime_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:lime_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:magenta_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:magenta_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:orange_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:orange_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:pink_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:pink_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:purple_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:purple_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:red_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:red_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:red_mushroom_colony",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:rice",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:sandy_shrub",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:tomato_seeds",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:white_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:white_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wild_beetroots",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wild_cabbages",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wild_carrots",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wild_onions",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wild_potatoes",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wild_rice",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:wild_tomatoes",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:yellow_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:yellow_hanging_canvas_sign",
+   "required": false
+  },
+  {
+   "id": "festive_delight:cinnamon_bush",
+   "required": false
+  },
+  {
+   "id": "festive_delight:cinnamon_bushripe",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:blewit_mushroom_colony",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:bountiful_dark_oak_leaves",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:bountiful_oak_leaves",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:bountiful_spruce_leaves",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:ghost_pipe",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:ghost_pipe_torch",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:lilac_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:lilac_sign",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:phlox",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:roselle_bush",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:sap_splotch",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:skunk_cabbage",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:stout_beach_rose_bush",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:suspicious_leaf_litter",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:tall_beach_rose_bush",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:tinder_conk",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:tinder_conk_spores",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:woodland_fern",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:apple_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:apple_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:apple_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:apple_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:bayberry_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:bayberry_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:bayberry_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:bayberry_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:blueberry_bush",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:blueberry_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:blueberry_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:chorus_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:chorus_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:cranberry_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:cranberry_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:durian_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:durian_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:durian_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:durian_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:fig_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:fig_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:fig_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:fig_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:glowberry_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:glowberry_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hamimelon_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hamimelon_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hamimelon_seeds",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hawberry_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hawberry_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hawberry_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hawberry_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:kiwi_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:kiwi_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:kiwi_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:kiwi_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lemon_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lemon_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lemon_seeds",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lemon_tree",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lychee_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lychee_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lychee_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lychee_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mango_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mango_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mango_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mango_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mangosteen_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mangosteen_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mangosteen_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mangosteen_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:melon_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:melon_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:orange_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:orange_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:orange_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:orange_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:peach_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:peach_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:peach_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:peach_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pear_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pear_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pear_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pear_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:persimmon_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:persimmon_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:persimmon_leaves",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:persimmon_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pineapple_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pineapple_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pineapple_sapling",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:sweetberry_jello_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:sweetberry_jelly_block",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:wild_pineapple",
+   "required": false
+  },
+  {
+   "id": "furniture:blueprints",
+   "required": false
+  },
+  {
+   "id": "furniture:plated_street_lantern_item",
+   "required": false
+  },
+  {
+   "id": "furniture:street_lantern_item",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:burnt_torch",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:lit_lantern",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:lit_soul_lantern",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:lit_soul_torch",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:lit_torch",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:smoldering_torch",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:unlit_lantern",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:unlit_soul_lantern",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:unlit_soul_torch",
+   "required": false
+  },
+  {
+   "id": "hardcore_torches:unlit_torch",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:blue_mum",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:cotton_seeds",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:hay_rug",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:jar",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:light_blue_mum",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:orange_mum",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:pink_mum",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:purple_mum",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:red_mum",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:straw_rug",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:white_mum",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:wild_cotton",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:wild_green_grapes",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:wild_hops",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:wild_peanuts",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:wild_red_grapes",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:yellow_mum",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:black_tea_leaf_block",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:dried_green_tea_leaf_block",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:dried_out_green_tea_leaf_block",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:green_tea_leaf_block",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:hibiscus",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:lavender",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:mixed_tea_leaf_block",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:oolong_tea_leaf_block",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:wild_coffee_plant",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:wild_rooibos_plant",
+   "required": false
+  },
+  {
+   "id": "herbalbrews:wild_yerba_mate_plant",
+   "required": false
+  },
+  {
+   "id": "iceandfire:burnt_torch",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dread_torch",
+   "required": false
+  },
+  {
+   "id": "iceandfire:fire_lily",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frost_lily",
+   "required": false
+  },
+  {
+   "id": "iceandfire:lightning_lily",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_desert_biolight",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_jungle_biolight",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:acacia_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:alexscaves/ancient_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:azalea_flower_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:azalea_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:beachparty/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:birch_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/blast_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/burnt_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_acacia_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_birch_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_cherry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_dark_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_jungle_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_mangrove_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_pale_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:burnt/smoldering_spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cherry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:culturaldelights/avocado_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:culturaldelights/fruiting_avocado_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:dark_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:desert/dead_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:desert/jujubier_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:dune_grass",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:echovoids/chorus_petal_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:echovoids/nillow_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:ecologics/coconut_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:ecologics/walnut_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:flowering_azalea_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:foragersinsight/blossoming_lilac_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:foragersinsight/bountiful_dark_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:foragersinsight/bountiful_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:foragersinsight/bountiful_spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:foragersinsight/lilac_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:frost",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:frosty_fern",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:frosty_grass",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/apple_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/bayberry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/durian_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/fig_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/hawberry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/kiwi_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/lychee_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/mango_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/mangosteen_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/orange_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/peach_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/pear_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fruitsdelight/persimmon_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:fulgurite",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:jungle_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:luminous_nether/ash_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:luminousworld/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:luminousworld/yellow_birch_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:mangrove_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:meadow/pine_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:quark/ancient_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:quark/blue_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:quark/lavender_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:quark/orange_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:quark/red_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:quark/yellow_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:ramadandelight/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:ratatouille_fried_delights/cola_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:soot",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:spawn/date_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:vinery/apple_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:vinery/dark_cherry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:vinery/grapevine_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:weeds",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:witherstormmod/tainted_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/aspen_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/baobab_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/blue_spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/cedar_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/ebony_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/fir_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/mahogany_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/maple_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/pine_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/walnut_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:would/willow_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "incision:blinking_hamstring",
+   "required": false
+  },
+  {
+   "id": "incision:blood_stalk",
+   "required": false
+  },
+  {
+   "id": "incision:conductor_nerve",
+   "required": false
+  },
+  {
+   "id": "incision:hamstring",
+   "required": false
+  },
+  {
+   "id": "incision:incisor_growth",
+   "required": false
+  },
+  {
+   "id": "incision:mooch",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:ash_grass",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:ash_leaves",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:basalt_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:basalt_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:blank_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:blank_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:candle_stand_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:candle_stand_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:crimson_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:crimson_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:cult_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:cult_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:driprot_vine",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:full_goldmushroom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:ghost_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:ghost_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:golden_fungi",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:golden_mushroom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:golden_sprouts",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:goldgrass",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:goldmushroom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:nether_candle_stand_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:nether_candle_stand_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:piglin_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:piglin_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:popshroom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:solid_ash",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:soul_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:soul_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:tall_ash_grass",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:tall_golden_mushrooms",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:warped_flag_bottom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:warped_flag_top",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:white_fire",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:withered_pop_shroom",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:withered_sapling",
+   "required": false
+  },
+  {
+   "id": "luminousworld:auburn_sapling",
+   "required": false
+  },
+  {
+   "id": "luminousworld:autumnleaves",
+   "required": false
+  },
+  {
+   "id": "luminousworld:baobab_leaves",
+   "required": false
+  },
+  {
+   "id": "luminousworld:baobab_sapling",
+   "required": false
+  },
+  {
+   "id": "luminousworld:birchtreemushrooms",
+   "required": false
+  },
+  {
+   "id": "luminousworld:black_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:blue_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:blue_petunias",
+   "required": false
+  },
+  {
+   "id": "luminousworld:brown_fungi",
+   "required": false
+  },
+  {
+   "id": "luminousworld:buttercups",
+   "required": false
+  },
+  {
+   "id": "luminousworld:clovers_1",
+   "required": false
+  },
+  {
+   "id": "luminousworld:clovers_2",
+   "required": false
+  },
+  {
+   "id": "luminousworld:clovers_3",
+   "required": false
+  },
+  {
+   "id": "luminousworld:clovers_4",
+   "required": false
+  },
+  {
+   "id": "luminousworld:clovers_5",
+   "required": false
+  },
+  {
+   "id": "luminousworld:elephant_grass",
+   "required": false
+  },
+  {
+   "id": "luminousworld:forest_moss",
+   "required": false
+  },
+  {
+   "id": "luminousworld:grassflowers",
+   "required": false
+  },
+  {
+   "id": "luminousworld:green_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:hatch",
+   "required": false
+  },
+  {
+   "id": "luminousworld:lime_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:palm_leaves",
+   "required": false
+  },
+  {
+   "id": "luminousworld:palm_sapling",
+   "required": false
+  },
+  {
+   "id": "luminousworld:pink_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:purple_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:purple_petunias",
+   "required": false
+  },
+  {
+   "id": "luminousworld:red_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:red_fungi",
+   "required": false
+  },
+  {
+   "id": "luminousworld:rocks",
+   "required": false
+  },
+  {
+   "id": "luminousworld:savanna_grass_2",
+   "required": false
+  },
+  {
+   "id": "luminousworld:savannah_grass_1",
+   "required": false
+  },
+  {
+   "id": "luminousworld:savannah_grass_4",
+   "required": false
+  },
+  {
+   "id": "luminousworld:snow_dandelion",
+   "required": false
+  },
+  {
+   "id": "luminousworld:snow_poppy",
+   "required": false
+  },
+  {
+   "id": "luminousworld:snowgrass",
+   "required": false
+  },
+  {
+   "id": "luminousworld:spuds",
+   "required": false
+  },
+  {
+   "id": "luminousworld:sunset_petunias",
+   "required": false
+  },
+  {
+   "id": "luminousworld:tall_birch_sapling",
+   "required": false
+  },
+  {
+   "id": "luminousworld:tall_deadbush",
+   "required": false
+  },
+  {
+   "id": "luminousworld:tall_soul_torch",
+   "required": false
+  },
+  {
+   "id": "luminousworld:tall_soul_torch_top",
+   "required": false
+  },
+  {
+   "id": "luminousworld:tall_torch",
+   "required": false
+  },
+  {
+   "id": "luminousworld:talltorchtop",
+   "required": false
+  },
+  {
+   "id": "luminousworld:wallleaves",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_oak_sapling",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_petunias",
+   "required": false
+  },
+  {
+   "id": "luminousworld:whiteoakleaves",
+   "required": false
+  },
+  {
+   "id": "luminousworld:yellow_birch_leaves",
+   "required": false
+  },
+  {
+   "id": "luminousworld:yellow_fire",
+   "required": false
+  },
+  {
+   "id": "luminousworld:yellow_grassflowers",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:black_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:blue_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:brown_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:cyan_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:gray_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:green_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:light_blue_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:light_gray_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:lime_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:magenta_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:orange_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:pink_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:purple_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:red_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:white_curtain",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:yellow_curtain",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_birch_leaves_hanging",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_poppy",
+   "required": false
+  },
+  {
+   "id": "meadow:delphinium",
+   "required": false
+  },
+  {
+   "id": "meadow:enzian",
+   "required": false
+  },
+  {
+   "id": "meadow:eriophorum",
+   "required": false
+  },
+  {
+   "id": "meadow:eriophorum_tall",
+   "required": false
+  },
+  {
+   "id": "meadow:fire_lily",
+   "required": false
+  },
+  {
+   "id": "meadow:flecked_carpet",
+   "required": false
+  },
+  {
+   "id": "meadow:highland_carpet",
+   "required": false
+  },
+  {
+   "id": "meadow:inky_carpet",
+   "required": false
+  },
+  {
+   "id": "meadow:patched_carpet",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_leaves",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_sapling",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_sign",
+   "required": false
+  },
+  {
+   "id": "meadow:roasted_ham",
+   "required": false
+  },
+  {
+   "id": "meadow:rocky_carpet",
+   "required": false
+  },
+  {
+   "id": "meadow:saxifrage",
+   "required": false
+  },
+  {
+   "id": "meadow:small_fir",
+   "required": false
+  },
+  {
+   "id": "meadow:umbra_carpet",
+   "required": false
+  },
+  {
+   "id": "meadow:warped_carpet",
+   "required": false
+  },
+  {
+   "id": "meadow:wooden_flower_box",
+   "required": false
+  },
+  {
+   "id": "meadow:wooden_flower_pot_big",
+   "required": false
+  },
+  {
+   "id": "meadow:wooden_flower_pot_small",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_leaves",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_sapling",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:allium",
+   "required": false
+  },
+  {
+   "id": "minecraft:azalea",
+   "required": false
+  },
+  {
+   "id": "minecraft:azure_bluet",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:beetroot_seeds",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_leaves",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_sapling",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_orchid",
+   "required": false
+  },
+  {
+   "id": "minecraft:brain_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:brain_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_mushroom",
+   "required": false
+  },
+  {
+   "id": "minecraft:bubble_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:bubble_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_sapling",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:comparator",
+   "required": false
+  },
+  {
+   "id": "minecraft:cornflower",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_fungus",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_nylium",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_roots",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:cyan_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:dandelion",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_leaves",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_sapling",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_brain_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_brain_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_bubble_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_bubble_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_bush",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_fire_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_fire_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_horn_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_horn_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_tube_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:dead_tube_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_rod",
+   "required": false
+  },
+  {
+   "id": "minecraft:fern",
+   "required": false
+  },
+  {
+   "id": "minecraft:fire_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:fire_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:flower_pot",
+   "required": false
+  },
+  {
+   "id": "minecraft:flowering_azalea",
+   "required": false
+  },
+  {
+   "id": "minecraft:frogspawn",
+   "required": false
+  },
+  {
+   "id": "minecraft:grass",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:hanging_roots",
+   "required": false
+  },
+  {
+   "id": "minecraft:honey_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:horn_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:horn_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_leaves",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_sapling",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:kelp",
+   "required": false
+  },
+  {
+   "id": "minecraft:large_fern",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:lilac",
+   "required": false
+  },
+  {
+   "id": "minecraft:lily_of_the_valley",
+   "required": false
+  },
+  {
+   "id": "minecraft:lily_pad",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_leaves",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_propagule",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:melon_seeds",
+   "required": false
+  },
+  {
+   "id": "minecraft:moss_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:moss_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_sprouts",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_wart",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_leaves",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_sapling",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_tulip",
+   "required": false
+  },
+  {
+   "id": "minecraft:oxeye_daisy",
+   "required": false
+  },
+  {
+   "id": "minecraft:peony",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_petals",
+   "required": false
+  },
+  {
+   "id": "minecraft:pink_tulip",
+   "required": false
+  },
+  {
+   "id": "minecraft:pitcher_plant",
+   "required": false
+  },
+  {
+   "id": "minecraft:pitcher_pod",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:poppy",
+   "required": false
+  },
+  {
+   "id": "minecraft:pumpkin_seeds",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_mushroom",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_tulip",
+   "required": false
+  },
+  {
+   "id": "minecraft:redstone_torch",
+   "required": false
+  },
+  {
+   "id": "minecraft:repeater",
+   "required": false
+  },
+  {
+   "id": "minecraft:rose_bush",
+   "required": false
+  },
+  {
+   "id": "minecraft:scaffolding",
+   "required": false
+  },
+  {
+   "id": "minecraft:sea_pickle",
+   "required": false
+  },
+  {
+   "id": "minecraft:seagrass",
+   "required": false
+  },
+  {
+   "id": "minecraft:slime_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:small_dripleaf",
+   "required": false
+  },
+  {
+   "id": "minecraft:snow",
+   "required": false
+  },
+  {
+   "id": "minecraft:snow_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_torch",
+   "required": false
+  },
+  {
+   "id": "minecraft:spore_blossom",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_leaves",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_sapling",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:string",
+   "required": false
+  },
+  {
+   "id": "minecraft:structure_void",
+   "required": false
+  },
+  {
+   "id": "minecraft:sugar_cane",
+   "required": false
+  },
+  {
+   "id": "minecraft:sunflower",
+   "required": false
+  },
+  {
+   "id": "minecraft:suspicious_gravel",
+   "required": false
+  },
+  {
+   "id": "minecraft:suspicious_sand",
+   "required": false
+  },
+  {
+   "id": "minecraft:tall_grass",
+   "required": false
+  },
+  {
+   "id": "minecraft:tnt",
+   "required": false
+  },
+  {
+   "id": "minecraft:torch",
+   "required": false
+  },
+  {
+   "id": "minecraft:torchflower",
+   "required": false
+  },
+  {
+   "id": "minecraft:torchflower_seeds",
+   "required": false
+  },
+  {
+   "id": "minecraft:tripwire_hook",
+   "required": false
+  },
+  {
+   "id": "minecraft:tube_coral",
+   "required": false
+  },
+  {
+   "id": "minecraft:tube_coral_fan",
+   "required": false
+  },
+  {
+   "id": "minecraft:twisting_vines",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_fungus",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_nylium",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_roots",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_sign",
+   "required": false
+  },
+  {
+   "id": "minecraft:weeping_vines",
+   "required": false
+  },
+  {
+   "id": "minecraft:wheat_seeds",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_carpet",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_tulip",
+   "required": false
+  },
+  {
+   "id": "minecraft:wither_rose",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_carpet",
+   "required": false
+  },
+  {
+   "id": "miners_delight:gossypium",
+   "required": false
+  },
+  {
+   "id": "miners_delight:wild_cave_carrots",
+   "required": false
+  },
+  {
+   "id": "moonlight:placeable_item",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:crimson_fungus_colony",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_sign",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_torch",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:warped_fungus_colony",
+   "required": false
+  },
+  {
+   "id": "mythsandlegends:marigold",
+   "required": false
+  },
+  {
+   "id": "netherexp:ancient_torch",
+   "required": false
+  },
+  {
+   "id": "netherexp:blightwart",
+   "required": false
+  },
+  {
+   "id": "netherexp:blue_scale_fungus",
+   "required": false
+  },
+  {
+   "id": "netherexp:carmine_frogmist",
+   "required": false
+  },
+  {
+   "id": "netherexp:claret_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "netherexp:claret_sign",
+   "required": false
+  },
+  {
+   "id": "netherexp:crimson_nylium_path",
+   "required": false
+  },
+  {
+   "id": "netherexp:crimson_sprouts",
+   "required": false
+  },
+  {
+   "id": "netherexp:enigma_crown",
+   "required": false
+  },
+  {
+   "id": "netherexp:enigma_shelf",
+   "required": false
+  },
+  {
+   "id": "netherexp:igneous_reeds",
+   "required": false
+  },
+  {
+   "id": "netherexp:magma_cream_block",
+   "required": false
+  },
+  {
+   "id": "netherexp:nether_wart_beard",
+   "required": false
+  },
+  {
+   "id": "netherexp:ochre_frogmist",
+   "required": false
+  },
+  {
+   "id": "netherexp:pearlescent_frogmist",
+   "required": false
+  },
+  {
+   "id": "netherexp:red_scale_fungus",
+   "required": false
+  },
+  {
+   "id": "netherexp:silica_sand",
+   "required": false
+  },
+  {
+   "id": "netherexp:smokestalk_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_soil_layer",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_swirls",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_torchflower",
+   "required": false
+  },
+  {
+   "id": "netherexp:twisting_ivy",
+   "required": false
+  },
+  {
+   "id": "netherexp:verdant_frogmist",
+   "required": false
+  },
+  {
+   "id": "netherexp:warped_nylium_path",
+   "required": false
+  },
+  {
+   "id": "netherexp:warped_wart",
+   "required": false
+  },
+  {
+   "id": "netherexp:warped_wart_beard",
+   "required": false
+  },
+  {
+   "id": "netherexp:weeping_ivy",
+   "required": false
+  },
+  {
+   "id": "nethervinery:crimson_grape_seeds",
+   "required": false
+  },
+  {
+   "id": "nethervinery:warped_grape_seeds",
+   "required": false
+  },
+  {
+   "id": "nirvana:bliss_bloom",
+   "required": false
+  },
+  {
+   "id": "nirvana:hemp_seeds",
+   "required": false
+  },
+  {
+   "id": "nirvana:thc",
+   "required": false
+  },
+  {
+   "id": "nirvana:wild_hemp",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:sea_grape_plant",
+   "required": false
+  },
+  {
+   "id": "oceanic_delight:wild_sea_grape",
+   "required": false
+  },
+  {
+   "id": "powergrid:device_connector",
+   "required": false
+  },
+  {
+   "id": "powergrid:fe_inverter",
+   "required": false
+  },
+  {
+   "id": "powergrid:potato_battery",
+   "required": false
+  },
+  {
+   "id": "powergrid:redstone_converter",
+   "required": false
+  },
+  {
+   "id": "powergrid:socket",
+   "required": false
+  },
+  {
+   "id": "quark:acacia_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_leaves",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_sapling",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_sign",
+   "required": false
+  },
+  {
+   "id": "quark:azalea_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "quark:azalea_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:azalea_sign",
+   "required": false
+  },
+  {
+   "id": "quark:birch_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:blossom_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "quark:blossom_sign",
+   "required": false
+  },
+  {
+   "id": "quark:blue_blossom_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:blue_blossom_leaves",
+   "required": false
+  },
+  {
+   "id": "quark:blue_blossom_sapling",
+   "required": false
+  },
+  {
+   "id": "quark:cherry_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:chorus_twist",
+   "required": false
+  },
+  {
+   "id": "quark:chorus_weeds",
+   "required": false
+  },
+  {
+   "id": "quark:cloud",
+   "required": false
+  },
+  {
+   "id": "quark:dark_oak_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:flowering_azalea_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:glow_shroom",
+   "required": false
+  },
+  {
+   "id": "quark:glow_shroom_ring",
+   "required": false
+  },
+  {
+   "id": "quark:jungle_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:lavender_blossom_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:lavender_blossom_leaves",
+   "required": false
+  },
+  {
+   "id": "quark:lavender_blossom_sapling",
+   "required": false
+  },
+  {
+   "id": "quark:mangrove_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:oak_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:obsidian_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "quark:orange_blossom_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:orange_blossom_leaves",
+   "required": false
+  },
+  {
+   "id": "quark:orange_blossom_sapling",
+   "required": false
+  },
+  {
+   "id": "quark:red_blossom_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:red_blossom_leaves",
+   "required": false
+  },
+  {
+   "id": "quark:red_blossom_sapling",
+   "required": false
+  },
+  {
+   "id": "quark:redstone_randomizer",
+   "required": false
+  },
+  {
+   "id": "quark:spruce_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:yellow_blossom_leaf_carpet",
+   "required": false
+  },
+  {
+   "id": "quark:yellow_blossom_leaves",
+   "required": false
+  },
+  {
+   "id": "quark:yellow_blossom_sapling",
+   "required": false
+  },
+  {
+   "id": "railways:conductor_whistle",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_leaves",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_sapling",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_sign",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:parsley_seeds",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:wild_chickpea",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:wild_parsley",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:cola_leaves",
+   "required": false
+  },
+  {
+   "id": "redeco:black_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:blue_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:brown_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:cyan_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:gray_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:green_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:light_blue_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:light_gray_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:lime_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:magenta_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:orange_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:pink_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:purple_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:red_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:white_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "redeco:yellow_fluffy_carpet",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:dark_ceiling_light",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:light_ceiling_light",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_seeds",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:coffee_beans",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cotton_seeds",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:dark_bell_pepper_seeds",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:pale_bell_pepper_seeds",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:wild_bell_peppers",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:wild_coffee",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:wild_cotton",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:wild_dark_bell_peppers",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:wild_pale_bell_peppers",
+   "required": false
+  },
+  {
+   "id": "simpleradio:antenna",
+   "required": false
+  },
+  {
+   "id": "simpleradio:insulator",
+   "required": false
+  },
+  {
+   "id": "simpleradio:microphone",
+   "required": false
+  },
+  {
+   "id": "simpleradio:radio",
+   "required": false
+  },
+  {
+   "id": "spawn:ant_mound",
+   "required": false
+  },
+  {
+   "id": "spawn:barnacle",
+   "required": false
+  },
+  {
+   "id": "spawn:broad_grass",
+   "required": false
+  },
+  {
+   "id": "spawn:date_seed",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_heart_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_heart_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_reed_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_reed_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_sea_star",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_sea_urchin",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_spike_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_spike_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_thorn_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_thorn_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_wax_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:dead_wax_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:fall_dragon_reeds",
+   "required": false
+  },
+  {
+   "id": "spawn:fallen_leaves",
+   "required": false
+  },
+  {
+   "id": "spawn:ghostly_mucus_block",
+   "required": false
+  },
+  {
+   "id": "spawn:heart_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:heart_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:item_in_a_bottle",
+   "required": false
+  },
+  {
+   "id": "spawn:mucus",
+   "required": false
+  },
+  {
+   "id": "spawn:mucus_block",
+   "required": false
+  },
+  {
+   "id": "spawn:red_algae",
+   "required": false
+  },
+  {
+   "id": "spawn:reed_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:reed_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:short_windswept_grass",
+   "required": false
+  },
+  {
+   "id": "spawn:spike_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:spike_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:spring_dragon_reeds",
+   "required": false
+  },
+  {
+   "id": "spawn:summer_dragon_reeds",
+   "required": false
+  },
+  {
+   "id": "spawn:sunflower",
+   "required": false
+  },
+  {
+   "id": "spawn:sunflower_seeds",
+   "required": false
+  },
+  {
+   "id": "spawn:tall_windswept_grass",
+   "required": false
+  },
+  {
+   "id": "spawn:thorn_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:thorn_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:tropical_wildflowers",
+   "required": false
+  },
+  {
+   "id": "spawn:wax_coral",
+   "required": false
+  },
+  {
+   "id": "spawn:wax_coral_fan",
+   "required": false
+  },
+  {
+   "id": "spawn:winter_dragon_reeds",
+   "required": false
+  },
+  {
+   "id": "spawn:zombified_flower",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:sculk_string",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:spider_lily_pad",
+   "required": false
+  },
+  {
+   "id": "sullysmod:petrified_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "sullysmod:petrified_sapling",
+   "required": false
+  },
+  {
+   "id": "supplementaries:bubble_block",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_amber",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_aqua",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_beige",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_black",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_blue",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_brown",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_coral",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_cyan",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_forest",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_ginger",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_gray",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_green",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_indigo",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_light_blue",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_light_gray",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_lime",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_magenta",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_maroon",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_mint",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_navy",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_olive",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_orange",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_pink",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_purple",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_red",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_rose",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_slate",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_tan",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_teal",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_verdant",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_white",
+   "required": false
+  },
+  {
+   "id": "supplementaries:candle_holder_yellow",
+   "required": false
+  },
+  {
+   "id": "supplementaries:flax_seeds",
+   "required": false
+  },
+  {
+   "id": "supplementaries:fodder",
+   "required": false
+  },
+  {
+   "id": "supplementaries:sconce",
+   "required": false
+  },
+  {
+   "id": "supplementaries:sconce_ender",
+   "required": false
+  },
+  {
+   "id": "supplementaries:sconce_green",
+   "required": false
+  },
+  {
+   "id": "supplementaries:sconce_lever",
+   "required": false
+  },
+  {
+   "id": "supplementaries:sconce_soul",
+   "required": false
+  },
+  {
+   "id": "supplementaries:timber_brace",
+   "required": false
+  },
+  {
+   "id": "supplementaries:timber_cross_brace",
+   "required": false
+  },
+  {
+   "id": "supplementaries:timber_frame",
+   "required": false
+  },
+  {
+   "id": "supplementaries:wild_flax",
+   "required": false
+  },
+  {
+   "id": "tfmg:lithium_torch",
+   "required": false
+  },
+  {
+   "id": "tfmg:pumpjack_hammer",
+   "required": false
+  },
+  {
+   "id": "tide:jelly_torch",
+   "required": false
+  },
+  {
+   "id": "true_end:flower",
+   "required": false
+  },
+  {
+   "id": "true_end:leaves",
+   "required": false
+  },
+  {
+   "id": "true_end:rose",
+   "required": false
+  },
+  {
+   "id": "true_end:sapling",
+   "required": false
+  },
+  {
+   "id": "twm:beladona",
+   "required": false
+  },
+  {
+   "id": "twm:crop_lvl_1",
+   "required": false
+  },
+  {
+   "id": "twm:crop_lvl_2",
+   "required": false
+  },
+  {
+   "id": "twm:crop_lvl_3",
+   "required": false
+  },
+  {
+   "id": "twm:crop_lvl_4",
+   "required": false
+  },
+  {
+   "id": "twm:luna_flowers",
+   "required": false
+  },
+  {
+   "id": "twm:tabaco",
+   "required": false
+  },
+  {
+   "id": "twm:tabaco_full",
+   "required": false
+  },
+  {
+   "id": "twm:tabaco_low",
+   "required": false
+  },
+  {
+   "id": "twm:tabaco_mid",
+   "required": false
+  },
+  {
+   "id": "twm:tabaco_semi_full",
+   "required": false
+  },
+  {
+   "id": "twm:wild_medicinal_herb",
+   "required": false
+  },
+  {
+   "id": "verdant:acacia_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:alexscaves/ancient_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:aloe_vera",
+   "required": false
+  },
+  {
+   "id": "verdant:anemone",
+   "required": false
+  },
+  {
+   "id": "verdant:azalea_flowers",
+   "required": false
+  },
+  {
+   "id": "verdant:azalea_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:barley",
+   "required": false
+  },
+  {
+   "id": "verdant:beachparty/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:birch_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:black_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:blue_hibiscus",
+   "required": false
+  },
+  {
+   "id": "verdant:blue_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:brown_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/blast_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/burnt_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_acacia_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_birch_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_cherry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_dark_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_jungle_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_mangrove_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_pale_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:burnt/smoldering_spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:cattail",
+   "required": false
+  },
+  {
+   "id": "verdant:cherry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:clover",
+   "required": false
+  },
+  {
+   "id": "verdant:conk_fungus",
+   "required": false
+  },
+  {
+   "id": "verdant:culturaldelights/avocado_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:culturaldelights/fruiting_avocado_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:cyan_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:dahlia",
+   "required": false
+  },
+  {
+   "id": "verdant:dark_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:desert/dead_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:desert/jujubier_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:duckweed",
+   "required": false
+  },
+  {
+   "id": "verdant:echovoids/chorus_petal_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:echovoids/nillow_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:ecologics/coconut_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:ecologics/walnut_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:edge_grass",
+   "required": false
+  },
+  {
+   "id": "verdant:flowering_azalea_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:foragersinsight/blossoming_lilac_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:foragersinsight/bountiful_dark_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:foragersinsight/bountiful_oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:foragersinsight/bountiful_spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:foragersinsight/lilac_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/apple_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/bayberry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/durian_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/fig_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/hawberry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/kiwi_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/lychee_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/mango_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/mangosteen_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/orange_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/peach_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/pear_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:fruitsdelight/persimmon_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:gray_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:green_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:jungle_fern",
+   "required": false
+  },
+  {
+   "id": "verdant:jungle_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:light_blue_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:light_gray_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:lime_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:luminous_nether/ash_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:luminousworld/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:luminousworld/yellow_birch_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:magenta_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:mangrove_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:meadow/pine_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:milly_bubcap",
+   "required": false
+  },
+  {
+   "id": "verdant:monstera",
+   "required": false
+  },
+  {
+   "id": "verdant:muscari",
+   "required": false
+  },
+  {
+   "id": "verdant:mushgloom",
+   "required": false
+  },
+  {
+   "id": "verdant:oak_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:orange_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:phosphor_fungus",
+   "required": false
+  },
+  {
+   "id": "verdant:pink_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:poker",
+   "required": false
+  },
+  {
+   "id": "verdant:purple_hibiscus",
+   "required": false
+  },
+  {
+   "id": "verdant:purple_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:quark/ancient_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:quark/blue_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:quark/lavender_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:quark/orange_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:quark/red_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:quark/yellow_blossom_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:ramadandelight/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:ratatouille_fried_delights/cola_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:red_hibiscus",
+   "required": false
+  },
+  {
+   "id": "verdant:red_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:salvia",
+   "required": false
+  },
+  {
+   "id": "verdant:spawn/date_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:sporophyte",
+   "required": false
+  },
+  {
+   "id": "verdant:spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:stinkhorn_mushroom",
+   "required": false
+  },
+  {
+   "id": "verdant:tall_sporophyte",
+   "required": false
+  },
+  {
+   "id": "verdant:vinery/apple_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:vinery/dark_cherry_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:vinery/grapevine_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:white_primrose",
+   "required": false
+  },
+  {
+   "id": "verdant:white_stinkhorn_mushroom",
+   "required": false
+  },
+  {
+   "id": "verdant:witherstormmod/tainted_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/aspen_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/baobab_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/blue_spruce_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/cedar_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/ebony_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/fir_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/mahogany_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/maple_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/palm_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/pine_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/walnut_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:would/willow_leaf_pile",
+   "required": false
+  },
+  {
+   "id": "verdant:yellow_primrose",
+   "required": false
+  },
+  {
+   "id": "vinery:apple_leaves",
+   "required": false
+  },
+  {
+   "id": "vinery:apple_tree_sapling",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_leaves",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_sapling",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_sign",
+   "required": false
+  },
+  {
+   "id": "vinery:flower_box",
+   "required": false
+  },
+  {
+   "id": "vinery:flower_pot_big",
+   "required": false
+  },
+  {
+   "id": "vinery:grapevine_leaves",
+   "required": false
+  },
+  {
+   "id": "vinery:jungle_grape_seeds_red",
+   "required": false
+  },
+  {
+   "id": "vinery:jungle_grape_seeds_white",
+   "required": false
+  },
+  {
+   "id": "vinery:red_grape_seeds",
+   "required": false
+  },
+  {
+   "id": "vinery:savanna_grape_seeds_red",
+   "required": false
+  },
+  {
+   "id": "vinery:savanna_grape_seeds_white",
+   "required": false
+  },
+  {
+   "id": "vinery:taiga_grape_seeds_red",
+   "required": false
+  },
+  {
+   "id": "vinery:taiga_grape_seeds_white",
+   "required": false
+  },
+  {
+   "id": "vinery:white_grape_seeds",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:cucumber_seeds",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:ghost_pepper_seeds",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:magic_peanut",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:oat_seeds",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:wild_cucumbers",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:wild_ghost_peppers",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:wild_oats",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:wild_peanuts",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:chroma_flower",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:chromatic_bloom",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:cotton_seeds",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:starbloom",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:wild_cotton",
+   "required": false
+  },
+  {
+   "id": "weaversparadise:witchroot",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:cheery_wildflower_garland",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:cheery_wildflowers",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:clovers",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:hopeful_wildflower_garland",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:hopeful_wildflowers",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:moody_wildflower_garland",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:moody_wildflowers",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:pink_petals",
+   "required": false
+  },
+  {
+   "id": "wilderflowers:playful_wildflower_garland",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:tainted_mushroom_colony",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:withered_cabbage_seeds",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:withered_rice",
+   "required": false
+  },
+  {
+   "id": "witherstorm_delight:withered_tomato_seeds",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:super_tnt",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_dust",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_leaves",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_mushroom",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_sign",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_stone_button",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_stone_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_torch",
+   "required": false
+  },
+  {
+   "id": "would:aspen_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:aspen_sapling",
+   "required": false
+  },
+  {
+   "id": "would:aspen_sign",
+   "required": false
+  },
+  {
+   "id": "would:azalea_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:azalea_sign",
+   "required": false
+  },
+  {
+   "id": "would:baobab_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:baobab_sapling",
+   "required": false
+  },
+  {
+   "id": "would:baobab_sign",
+   "required": false
+  },
+  {
+   "id": "would:blue_spruce_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:blue_spruce_sapling",
+   "required": false
+  },
+  {
+   "id": "would:blue_spruce_sign",
+   "required": false
+  },
+  {
+   "id": "would:cedar_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:cedar_sapling",
+   "required": false
+  },
+  {
+   "id": "would:cedar_sign",
+   "required": false
+  },
+  {
+   "id": "would:ebony_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:ebony_sapling",
+   "required": false
+  },
+  {
+   "id": "would:ebony_sign",
+   "required": false
+  },
+  {
+   "id": "would:fir_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:fir_sapling",
+   "required": false
+  },
+  {
+   "id": "would:fir_sign",
+   "required": false
+  },
+  {
+   "id": "would:mahogany_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:mahogany_sapling",
+   "required": false
+  },
+  {
+   "id": "would:mahogany_sign",
+   "required": false
+  },
+  {
+   "id": "would:maple_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:maple_sapling",
+   "required": false
+  },
+  {
+   "id": "would:maple_sign",
+   "required": false
+  },
+  {
+   "id": "would:palm_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:palm_sign",
+   "required": false
+  },
+  {
+   "id": "would:pine_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:pine_sapling",
+   "required": false
+  },
+  {
+   "id": "would:pine_sign",
+   "required": false
+  },
+  {
+   "id": "would:walnut_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:walnut_sapling",
+   "required": false
+  },
+  {
+   "id": "would:walnut_sign",
+   "required": false
+  },
+  {
+   "id": "would:willow_hanging_sign",
+   "required": false
+  },
+  {
+   "id": "would:willow_sapling",
+   "required": false
+  },
+  {
+   "id": "would:willow_sign",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:black_grape_seeds",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:cucumber_seeds",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:oak_ingredient_rack",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:oak_sauce_rack",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:red_grape_seeds",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:redbean",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:saucer",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:soybean",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:spruce_wine_shelf",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tea_seeds",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:udumbara_leaves",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:white_grape_seeds",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_black_grape",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_cucumber",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_red_grape",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_redbean",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_soybean",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_tea",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_udumbara",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:wild_white_grape",
+   "required": false
+  }
+ ]
+}

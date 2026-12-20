@@ -50,6 +50,14 @@
    "required": false
   },
   {
+   "id": "create:andesite_alloy_block",
+   "required": false
+  },
+  {
+   "id": "create:cardboard_block",
+   "required": false
+  },
+  {
    "id": "create:cardboard_boots",
    "required": false
   },
@@ -63,6 +71,10 @@
   },
   {
    "id": "create:copper_diving_boots",
+   "required": false
+  },
+  {
+   "id": "create:experience_block",
    "required": false
   },
   {
@@ -83,6 +95,46 @@
   },
   {
    "id": "dacxirons:sanguine_scepter_staff",
+   "required": false
+  },
+  {
+   "id": "delightful:acorn_sack",
+   "required": false
+  },
+  {
+   "id": "delightful:baobab_fruit_crate",
+   "required": false
+  },
+  {
+   "id": "delightful:bastion_fruit_crate",
+   "required": false
+  },
+  {
+   "id": "delightful:blueberry_sack",
+   "required": false
+  },
+  {
+   "id": "delightful:bombegranate_crate",
+   "required": false
+  },
+  {
+   "id": "delightful:frostaya_crate",
+   "required": false
+  },
+  {
+   "id": "delightful:green_apple_crate",
+   "required": false
+  },
+  {
+   "id": "delightful:mendosteen_crate",
+   "required": false
+  },
+  {
+   "id": "delightful:salmonberry_sack",
+   "required": false
+  },
+  {
+   "id": "delightful:yucca_fruit_crate",
    "required": false
   },
   {
@@ -146,11 +198,235 @@
    "required": false
   },
   {
+   "id": "ecologics:seashell_block",
+   "required": false
+  },
+  {
+   "id": "ends_delight:chorus_fruit_crate",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:beetroot_crate",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:carrot_crate",
+   "required": false
+  },
+  {
+   "id": "farmersdelight:potato_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:apple_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:bayberry_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:blueberry_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:cranberry_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:fig_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:hawberry_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:kiwi_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lemon_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:lychee_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mango_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:mangosteen_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:orange_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:peach_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pear_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:persimmon_crate",
+   "required": false
+  },
+  {
+   "id": "fruitsdelight:pineapple_crate",
+   "required": false
+  },
+  {
    "id": "gauntlets:diamond_gauntlet",
    "required": false
   },
   {
    "id": "handson_fishing:rod",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:apple_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:blueberry_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:brown_mushroom_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:charcoal_block",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:cherry_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:cocoa_bean_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:corn_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:corn_husk_bundle",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:corn_kernel_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:cotton_bale",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:crimson_fungus_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:feather_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:flour_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:glistering_melon_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:glow_berry_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:golden_apple_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:golden_carrot_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:green_grape_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:gunpowder_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:hops_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:manure_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:peanut_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:poisonous_potato_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:raspberry_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:red_grape_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:red_mushroom_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:rope_coil",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:rotten_tomato_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:salt_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:spool",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:stick_brush",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:sugar_bag",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:sugar_cane_bundle",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:sweet_berry_crate",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:warped_fungus_crate",
    "required": false
   },
   {
@@ -167,6 +443,58 @@
   },
   {
    "id": "iceandfire:copper_sword",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_bone_block",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_amythest",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_black",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_blue",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_bronze",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_copper",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_electric",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_gray",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_green",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_red",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_sapphire",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_silver",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonscale_white",
    "required": false
   },
   {
@@ -190,11 +518,23 @@
    "required": false
   },
   {
+   "id": "mca:jeweler_workbench",
+   "required": false
+  },
+  {
    "id": "mebahelcreaturesdwarven:weapon/dwemer/dwemer_dagger",
    "required": false
   },
   {
+   "id": "minecraft:amethyst_block",
+   "required": false
+  },
+  {
    "id": "minecraft:chainmail_boots",
+   "required": false
+  },
+  {
+   "id": "minecraft:coal_block",
    "required": false
   },
   {
@@ -210,7 +550,19 @@
    "required": false
   },
   {
+   "id": "minecraft:lapis_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz_block",
+   "required": false
+  },
+  {
    "id": "minecraft:wooden_sword",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:bullet_pepper_crate",
    "required": false
   },
   {
@@ -222,7 +574,83 @@
    "required": false
   },
   {
+   "id": "quark:apple_crate",
+   "required": false
+  },
+  {
+   "id": "quark:beetroot_crate",
+   "required": false
+  },
+  {
+   "id": "quark:berry_sack",
+   "required": false
+  },
+  {
+   "id": "quark:blaze_lantern",
+   "required": false
+  },
+  {
+   "id": "quark:bonded_leather",
+   "required": false
+  },
+  {
+   "id": "quark:bonded_rabbit_hide",
+   "required": false
+  },
+  {
+   "id": "quark:cactus_block",
+   "required": false
+  },
+  {
+   "id": "quark:carrot_crate",
+   "required": false
+  },
+  {
+   "id": "quark:charcoal_block",
+   "required": false
+  },
+  {
+   "id": "quark:chorus_fruit_block",
+   "required": false
+  },
+  {
+   "id": "quark:cocoa_beans_sack",
+   "required": false
+  },
+  {
    "id": "quark:flamerang",
+   "required": false
+  },
+  {
+   "id": "quark:glowberry_sack",
+   "required": false
+  },
+  {
+   "id": "quark:golden_apple_crate",
+   "required": false
+  },
+  {
+   "id": "quark:golden_carrot_crate",
+   "required": false
+  },
+  {
+   "id": "quark:gunpowder_sack",
+   "required": false
+  },
+  {
+   "id": "quark:nether_wart_sack",
+   "required": false
+  },
+  {
+   "id": "quark:potato_crate",
+   "required": false
+  },
+  {
+   "id": "quark:stick_block",
+   "required": false
+  },
+  {
+   "id": "quark:sugar_cane_block",
    "required": false
   },
   {
@@ -231,6 +659,74 @@
   },
   {
    "id": "refurbished_furniture:spatula",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_black_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_blue_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_green_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_orange_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_pink_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_purple_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_red_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_seeds_bag",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_white_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:bell_pepper_yellow_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:calamari_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:coffee_beans_bag",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cotton_boll_crate",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:cotton_seeds_bag",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:dark_bell_pepper_seeds_bag",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:pale_bell_pepper_seeds_bag",
+   "required": false
+  },
+  {
+   "id": "rusticdelight:roasted_coffee_beans_bag",
    "required": false
   },
   {
@@ -294,6 +790,38 @@
    "required": false
   },
   {
+   "id": "sullysmod:jade_block",
+   "required": false
+  },
+  {
+   "id": "sullysmod:rough_jade_block",
+   "required": false
+  },
+  {
+   "id": "supplementaries:feather_block",
+   "required": false
+  },
+  {
+   "id": "supplementaries:flax_block",
+   "required": false
+  },
+  {
+   "id": "supplementaries:flint_block",
+   "required": false
+  },
+  {
+   "id": "supplementaries:soap_block",
+   "required": false
+  },
+  {
+   "id": "supplementaries:sugar_cube",
+   "required": false
+  },
+  {
+   "id": "tfmg:plastic_block",
+   "required": false
+  },
+  {
    "id": "tide:blazing_fishing_rod",
    "required": false
   },
@@ -351,6 +879,62 @@
   },
   {
    "id": "winteroverhaul:skates",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:black_grape_crate",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:black_tea_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:cucumber_crate",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:dark_tea_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:green_tea_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:oolong_tea_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pod_crate",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:red_grape_crate",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:redbean_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:soybean_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:tea_leaf_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:white_grape_crate",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:white_tea_bag",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:yellow_tea_bag",
    "required": false
   }
  ]

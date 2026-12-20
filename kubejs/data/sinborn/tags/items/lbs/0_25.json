@@ -1,0 +1,2397 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:abyssmarine_brick_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:abyssmarine_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:cinder_block_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:coprolith_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:galena_brick_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:galena_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:guanostone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:guanostone_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:limestone_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:magnetic_levitation_rail",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radrock_brick_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radrock_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:smooth_bone_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:smooth_coprolith_slab",
+   "required": false
+  },
+  {
+   "id": "alexscaves:smooth_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:barn_trapdoor",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:chainlink_trapdoor",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:iron_corral_bars",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:iron_pen_bars",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:iron_pen_trapdoor",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:andesite_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:asurine_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:calcite_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:crimsite_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:deepslate_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:diorite_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:dripstone_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:granite_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:limestone_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:ochrum_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:tuff_tile_slab",
+   "required": false
+  },
+  {
+   "id": "bits_n_bobs:veridium_tile_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_andesite_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_brick_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_diorite_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_granite_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_mossy_cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_mossy_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_mud_brick_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_stone_slab",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:jade_slab",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:jade_tile_slab",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:polished_red_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:polished_ritual_rock_slab",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:red_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:red_limestone_tile_slab",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:ritual_rock_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:azure_seastone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:azure_seastone_fence",
+   "required": false
+  },
+  {
+   "id": "cataclysm:azure_seastone_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:frosted_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:polished_azure_seastone_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:polished_end_stone_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:prismarine_brick_fence",
+   "required": false
+  },
+  {
+   "id": "cataclysm:purpur_tile_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:stone_tile_slab",
+   "required": false
+  },
+  {
+   "id": "create:andesite_bars",
+   "required": false
+  },
+  {
+   "id": "create:brass_bars",
+   "required": false
+  },
+  {
+   "id": "create:controller_rail",
+   "required": false
+  },
+  {
+   "id": "create:copper_bars",
+   "required": false
+  },
+  {
+   "id": "create:cut_andesite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_andesite_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_asurine_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_asurine_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_calcite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_calcite_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_crimsite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_crimsite_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_deepslate_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_deepslate_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_diorite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_diorite_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_dripstone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_dripstone_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_granite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_granite_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_limestone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_ochrum_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_ochrum_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_scorchia_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_scorchia_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_scoria_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_scoria_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_tuff_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_tuff_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_veridium_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:cut_veridium_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_andesite_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_asurine_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_calcite_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_crimsite_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_deepslate_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_diorite_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_dripstone_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_granite_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_ochrum_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_scorchia_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_scoria_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_tuff_slab",
+   "required": false
+  },
+  {
+   "id": "create:polished_cut_veridium_slab",
+   "required": false
+  },
+  {
+   "id": "create:railway_casing",
+   "required": false
+  },
+  {
+   "id": "create:small_andesite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_asurine_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_calcite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_crimsite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_deepslate_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_diorite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_dripstone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_granite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_limestone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_ochrum_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_scorchia_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_scoria_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_tuff_brick_slab",
+   "required": false
+  },
+  {
+   "id": "create:small_veridium_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:andesite_bars",
+   "required": false
+  },
+  {
+   "id": "createdeco:andesite_catwalk_railing",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:brass_bars",
+   "required": false
+  },
+  {
+   "id": "createdeco:brass_catwalk_railing",
+   "required": false
+  },
+  {
+   "id": "createdeco:copper_bars",
+   "required": false
+  },
+  {
+   "id": "createdeco:copper_catwalk_railing",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_blue_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_dean_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_dusk_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_pearl_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_red_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_scarlet_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_umber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:corner_verdant_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_blue_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_dean_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_dusk_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_pearl_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_red_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_scarlet_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_umber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:cracked_verdant_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:dean_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:dusk_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:industrial_iron_bars",
+   "required": false
+  },
+  {
+   "id": "createdeco:industrial_iron_catwalk_railing",
+   "required": false
+  },
+  {
+   "id": "createdeco:iron_catwalk_railing",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_blue_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_dean_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_dusk_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_pearl_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_red_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_scarlet_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_umber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:long_verdant_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_blue_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_dean_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_dusk_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_pearl_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_red_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_scarlet_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_umber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:mossy_verdant_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:pearl_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:scarlet_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_blue_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_dean_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_dusk_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_pearl_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_red_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_scarlet_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_umber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:short_verdant_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_blue_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_dean_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_dusk_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_pearl_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_red_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_scarlet_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_umber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:tiled_verdant_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:umber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:verdant_brick_slab",
+   "required": false
+  },
+  {
+   "id": "createdeco:zinc_bars",
+   "required": false
+  },
+  {
+   "id": "createdeco:zinc_catwalk_railing",
+   "required": false
+  },
+  {
+   "id": "cuffed:reinforced_bars",
+   "required": false
+  },
+  {
+   "id": "cuffed:reinforced_stone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:cracked_orange_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:cracked_red_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:cracked_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:cut_orange_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:dry_dirt_slab",
+   "required": false
+  },
+  {
+   "id": "desert:orange_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:polished_weathered_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:quartz_catalyst_tile_slab",
+   "required": false
+  },
+  {
+   "id": "desert:smooth_orange_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "desert:weathered_sandstone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "desert:weathered_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:coiling_stone_pillar_slab",
+   "required": false
+  },
+  {
+   "id": "dungeonnowloading:stone_tile_slab",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:cobblestone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:crimson_brick_slab",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:crimson_tiles_slab",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:igneous_blackstone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:sandstone_tiles_slab",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:cut_stained_scrap_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:amber_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:aqua_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:beige_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:coral_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:forest_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:ginger_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:indigo_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:maroon_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:mint_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:navy_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:olive_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:rose_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:slate_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:tan_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:teal_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:verdant_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:blonde_end_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:corroded_entropite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:corroded_entropite_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:end_stone_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:mythril_bars",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_black_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_blue_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_brown_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_cyan_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_gray_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_green_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_light_blue_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_light_gray_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_lime_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_magenta_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_mythril_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_orange_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_pink_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_purple_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_red_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:pearl_lamp_yellow_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:polished_corroded_entropite_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:polished_end_stone_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:smooth_end_stone_slab",
+   "required": false
+  },
+  {
+   "id": "ecologics:seashell_tile_slab",
+   "required": false
+  },
+  {
+   "id": "endergetic:eumus_brick_slab",
+   "required": false
+  },
+  {
+   "id": "festive_delight:gingerbread_trapdoor",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:manure_brick_slab",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:polished_manure_slab",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:polished_salt_slab",
+   "required": false
+  },
+  {
+   "id": "hearthandharvest:salt_slab",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dread_stone_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:charred_fence",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:charred_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_deepslate_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_deepslate_tile_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_end_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_nether_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_polished_blackstone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_prismarine_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cracked_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:exposed_iron_bars",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:mossy_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:mossy_stone_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:rusted_iron_bars",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:sandy_cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:sandy_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:sandy_stone_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:snowy_cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:snowy_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:snowy_stone_slab",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_exposed_iron_bars",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_iron_bars",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_rusted_iron_bars",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_weathered_iron_bars",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:weathered_iron_bars",
+   "required": false
+  },
+  {
+   "id": "incision:tarnished_bars",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:ash_brick_slab",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:driprot_brick_slab",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:fungirrack_slab",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:heavy_nether_brick_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:ancient_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:black_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:blue_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:brown_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:cyan_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:green_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:light_blue_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:lime_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:orange_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:pink_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:purple_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:red_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_ish_slab",
+   "required": false
+  },
+  {
+   "id": "luminousworld:yellow_ish_slab",
+   "required": false
+  },
+  {
+   "id": "meadow:cobbled_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "meadow:limestone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "meadow:limestone_slab",
+   "required": false
+  },
+  {
+   "id": "meadow:mossy_cobbled_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "meadow:mossy_limestone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:activator_rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:andesite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:blackstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobbled_deepslate_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_red_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_prismarine_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_tile_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:detector_rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:diorite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:granite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_bars",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:mossy_stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:mud_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_brick_fence",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:petrified_oak_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_andesite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_blackstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_deepslate_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_diorite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:polished_granite_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:powered_rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:prismarine_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:purpur_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:quartz_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:rail",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_nether_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_quartz_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_red_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:smooth_stone_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "minecraft:stone_slab",
+   "required": false
+  },
+  {
+   "id": "mythsandlegends:bloodstone_brick_slab",
+   "required": false
+  },
+  {
+   "id": "mythsandlegends:polished_bloodstone_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:basalt_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:blue_nether_brick_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:bone_fence",
+   "required": false
+  },
+  {
+   "id": "netherexp:cut_silica_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:polished_basalt_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:polished_blackstone_fence",
+   "required": false
+  },
+  {
+   "id": "netherexp:silica_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:smokestalk_fence",
+   "required": false
+  },
+  {
+   "id": "netherexp:smokestalk_fence_gate",
+   "required": false
+  },
+  {
+   "id": "netherexp:smokestalk_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:smokestalk_trapdoor",
+   "required": false
+  },
+  {
+   "id": "netherexp:smooth_silica_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_slate_brick_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_slate_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_slate_tile_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:stacked_bone_slab",
+   "required": false
+  },
+  {
+   "id": "netherexp:stacked_wither_bone_slab",
+   "required": false
+  },
+  {
+   "id": "quark:andesite_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:andesite_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:andesite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:black_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:black_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:blackstone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:blackstone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:blackstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:blue_nether_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:blue_nether_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:blue_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:blue_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:brown_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:brown_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:calcite_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:calcite_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:calcite_slab",
+   "required": false
+  },
+  {
+   "id": "quark:calcite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cobbled_deepslate_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cobblestone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cobblestone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cobblestone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cut_red_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cut_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cut_soul_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cut_soul_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cyan_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:cyan_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:dark_prismarine_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:deepslate_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:deepslate_tile_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:diorite_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:diorite_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:diorite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:dripstone_block_slab",
+   "required": false
+  },
+  {
+   "id": "quark:dripstone_block_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:dripstone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:dripstone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:duskbound_block_slab",
+   "required": false
+  },
+  {
+   "id": "quark:duskbound_block_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:end_stone_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:gold_bars",
+   "required": false
+  },
+  {
+   "id": "quark:granite_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:granite_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:granite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:gray_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:gray_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:green_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:green_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:jasper_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:jasper_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:jasper_slab",
+   "required": false
+  },
+  {
+   "id": "quark:jasper_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:light_blue_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:light_blue_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:light_gray_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:light_gray_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:lime_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:lime_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:limestone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:limestone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:limestone_slab",
+   "required": false
+  },
+  {
+   "id": "quark:limestone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:magenta_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:magenta_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:midori_block_slab",
+   "required": false
+  },
+  {
+   "id": "quark:midori_block_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:mossy_cobblestone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:mossy_cobblestone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:mossy_cobblestone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:mossy_stone_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:mud_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:myalite_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:myalite_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:myalite_slab",
+   "required": false
+  },
+  {
+   "id": "quark:myalite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:nether_brick_fence_gate",
+   "required": false
+  },
+  {
+   "id": "quark:nether_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:orange_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:orange_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:permafrost_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:permafrost_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:permafrost_slab",
+   "required": false
+  },
+  {
+   "id": "quark:permafrost_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:pink_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:pink_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_andesite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_blackstone_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_blackstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_calcite_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_calcite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_deepslate_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_diorite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_dripstone_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_dripstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_granite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_jasper_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_jasper_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_limestone_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_limestone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_myalite_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_myalite_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_shale_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_shale_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_tuff_slab",
+   "required": false
+  },
+  {
+   "id": "quark:polished_tuff_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:prismarine_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:prismarine_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:purple_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:purple_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:purpur_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:quartz_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:raw_copper_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:raw_copper_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:raw_gold_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:raw_gold_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:raw_iron_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:raw_iron_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:red_nether_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:red_sandstone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:red_sandstone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:red_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:red_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:red_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:sandstone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:sandstone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:shale_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:shale_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:shale_slab",
+   "required": false
+  },
+  {
+   "id": "quark:shale_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:smooth_quartz_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:smooth_red_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:smooth_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:smooth_soul_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "quark:smooth_soul_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:smooth_stone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:soul_sandstone_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:soul_sandstone_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:soul_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "quark:soul_sandstone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:stone_brick_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:stone_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:tuff_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:tuff_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:tuff_slab",
+   "required": false
+  },
+  {
+   "id": "quark:tuff_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:white_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:white_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:yellow_shingles_slab",
+   "required": false
+  },
+  {
+   "id": "quark:yellow_shingles_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "railways:track_monorail",
+   "required": false
+  },
+  {
+   "id": "spawn:blasted_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "spawn:cut_blasted_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "spawn:date_fence",
+   "required": false
+  },
+  {
+   "id": "spawn:date_fence_gate",
+   "required": false
+  },
+  {
+   "id": "spawn:date_slab",
+   "required": false
+  },
+  {
+   "id": "spawn:date_trapdoor",
+   "required": false
+  },
+  {
+   "id": "spawn:heliostone_slab",
+   "required": false
+  },
+  {
+   "id": "spawn:smooth_blasted_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "sullysmod:amber_brick_slab",
+   "required": false
+  },
+  {
+   "id": "sullysmod:jade_brick_slab",
+   "required": false
+  },
+  {
+   "id": "sullysmod:petrified_fence",
+   "required": false
+  },
+  {
+   "id": "sullysmod:petrified_fence_gate",
+   "required": false
+  },
+  {
+   "id": "sullysmod:petrified_slab",
+   "required": false
+  },
+  {
+   "id": "sullysmod:petrified_trapdoor",
+   "required": false
+  },
+  {
+   "id": "sullysmod:rough_jade_brick_slab",
+   "required": false
+  },
+  {
+   "id": "supplementaries:ash_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "supplementaries:blackstone_tile_slab",
+   "required": false
+  },
+  {
+   "id": "supplementaries:checker_slab",
+   "required": false
+  },
+  {
+   "id": "supplementaries:lapis_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "supplementaries:stone_tile_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_bars",
+   "required": false
+  },
+  {
+   "id": "tfmg:asphalt_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:black_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:black_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:blue_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:blue_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:brown_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:brown_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:cast_iron_bars",
+   "required": false
+  },
+  {
+   "id": "tfmg:concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:cut_bauxite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:cut_bauxite_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:cut_galena_brick_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:cut_galena_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:cyan_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:cyan_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:gray_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:gray_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:green_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:green_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_bars",
+   "required": false
+  },
+  {
+   "id": "tfmg:light_blue_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:light_blue_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:light_gray_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:light_gray_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:lime_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:lime_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:magenta_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:magenta_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_bars",
+   "required": false
+  },
+  {
+   "id": "tfmg:orange_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:orange_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:pink_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:pink_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:polished_cut_bauxite_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:polished_cut_galena_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:purple_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:purple_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:red_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:red_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:slag_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:small_bauxite_brick_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:small_galena_brick_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_bars",
+   "required": false
+  },
+  {
+   "id": "tfmg:white_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:white_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:yellow_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "tfmg:yellow_rebar_concrete_slab",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:mixed_salt_brick_slab",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_brick_slab",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:vine_tile_slab",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_cobblestone_slab",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_cut_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_smooth_sandstone_slab",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_stone_slab",
+   "required": false
+  }
+ ]
+}

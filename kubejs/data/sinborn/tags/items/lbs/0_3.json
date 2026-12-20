@@ -6,11 +6,87 @@
    "required": false
   },
   {
+   "id": "alexscaves:depth_glass",
+   "required": false
+  },
+  {
    "id": "alexscaves:music_disc_fusion",
    "required": false
   },
   {
    "id": "alexscaves:music_disc_tasty",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_black",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_blue",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_brown",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_cyan",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_gray",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_green",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_light_blue",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_light_gray",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_lime",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_magenta",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_orange",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_pink",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_purple",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_red",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_white",
+   "required": false
+  },
+  {
+   "id": "alexscaves:radon_lamp_yellow",
+   "required": false
+  },
+  {
+   "id": "alexscaves:siren_light",
+   "required": false
+  },
+  {
+   "id": "alexscaves:tesla_bulb",
    "required": false
   },
   {
@@ -34,6 +110,18 @@
    "required": false
   },
   {
+   "id": "alexsmobs:capsid",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:crystalized_banana_slug_mucus",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:hummingbird_feeder",
+   "required": false
+  },
+  {
    "id": "alexsmobs:music_disc_daze",
    "required": false
   },
@@ -42,7 +130,15 @@
    "required": false
   },
   {
+   "id": "alexsmobs:rainbow_glass",
+   "required": false
+  },
+  {
    "id": "aquamirae:dead_sea_scroll",
+   "required": false
+  },
+  {
+   "id": "aquamirae:golden_moth_in_a_jar",
    "required": false
   },
   {
@@ -51,6 +147,30 @@
   },
   {
    "id": "aquamirae:music_disc_horizon",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:functional_jar",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:golden_moth_in_a_jar",
+   "required": false
+  },
+  {
+   "id": "aquamirae_delight:jar",
+   "required": false
+  },
+  {
+   "id": "barbequesdelight:grill",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:horseshoe",
+   "required": false
+  },
+  {
+   "id": "beachparty:message_in_a_bottle",
    "required": false
   },
   {
@@ -78,11 +198,23 @@
    "required": false
   },
   {
+   "id": "beachparty:palm_glass",
+   "required": false
+  },
+  {
+   "id": "beachparty:thatch_stairs",
+   "required": false
+  },
+  {
    "id": "burnt_additions:burnt_forest_ambience",
    "required": false
   },
   {
    "id": "burnt_additions:wispy",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:ancient_gold_ingot",
    "required": false
   },
   {
@@ -138,11 +270,19 @@
    "required": false
   },
   {
+   "id": "cataclysm:pointed_icicle",
+   "required": false
+  },
+  {
    "id": "cataclysm_spellbooks:disc_driver",
    "required": false
   },
   {
    "id": "cataclysm_spellbooks:strange_disc",
+   "required": false
+  },
+  {
+   "id": "celestisynth:solar_crystal",
    "required": false
   },
   {
@@ -154,11 +294,99 @@
    "required": false
   },
   {
+   "id": "create:acacia_window",
+   "required": false
+  },
+  {
+   "id": "create:andesite_alloy",
+   "required": false
+  },
+  {
+   "id": "create:bamboo_window",
+   "required": false
+  },
+  {
+   "id": "create:birch_window",
+   "required": false
+  },
+  {
+   "id": "create:brass_ingot",
+   "required": false
+  },
+  {
+   "id": "create:brass_sheet",
+   "required": false
+  },
+  {
+   "id": "create:cardboard",
+   "required": false
+  },
+  {
+   "id": "create:cherry_window",
+   "required": false
+  },
+  {
+   "id": "create:copper_sheet",
+   "required": false
+  },
+  {
+   "id": "create:crimson_window",
+   "required": false
+  },
+  {
+   "id": "create:dark_oak_window",
+   "required": false
+  },
+  {
    "id": "create:empty_schematic",
    "required": false
   },
   {
+   "id": "create:framed_glass",
+   "required": false
+  },
+  {
+   "id": "create:framed_glass_door",
+   "required": false
+  },
+  {
+   "id": "create:golden_sheet",
+   "required": false
+  },
+  {
+   "id": "create:horizontal_framed_glass",
+   "required": false
+  },
+  {
+   "id": "create:industrial_iron_window",
+   "required": false
+  },
+  {
+   "id": "create:iron_sheet",
+   "required": false
+  },
+  {
+   "id": "create:jungle_window",
+   "required": false
+  },
+  {
+   "id": "create:mangrove_window",
+   "required": false
+  },
+  {
+   "id": "create:oak_window",
+   "required": false
+  },
+  {
+   "id": "create:ornate_iron_window",
+   "required": false
+  },
+  {
    "id": "create:red_sand_paper",
+   "required": false
+  },
+  {
+   "id": "create:rose_quartz_lamp",
    "required": false
   },
   {
@@ -174,6 +402,170 @@
    "required": false
   },
   {
+   "id": "create:spruce_window",
+   "required": false
+  },
+  {
+   "id": "create:stock_ticker",
+   "required": false
+  },
+  {
+   "id": "create:sturdy_sheet",
+   "required": false
+  },
+  {
+   "id": "create:tiled_glass",
+   "required": false
+  },
+  {
+   "id": "create:vertical_framed_glass",
+   "required": false
+  },
+  {
+   "id": "create:warped_window",
+   "required": false
+  },
+  {
+   "id": "create:weathered_iron_window",
+   "required": false
+  },
+  {
+   "id": "create:zinc_ingot",
+   "required": false
+  },
+  {
+   "id": "create_aquatic_ambitions:prismarine_alloy",
+   "required": false
+  },
+  {
+   "id": "create_new_age:reactor_glass",
+   "required": false
+  },
+  {
+   "id": "create_new_age:street_light",
+   "required": false
+  },
+  {
+   "id": "createdeco:andesite_window",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:blue_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:brass_window",
+   "required": false
+  },
+  {
+   "id": "createdeco:copper_window",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:green_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:industrial_iron_window",
+   "required": false
+  },
+  {
+   "id": "createdeco:iron_window",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:red_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_andesite_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_brass_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_copper_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_industrial_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_iron_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:yellow_zinc_lamp",
+   "required": false
+  },
+  {
+   "id": "createdeco:zinc_window",
+   "required": false
+  },
+  {
    "id": "crittersandcompanions:pearl_necklace_1",
    "required": false
   },
@@ -186,7 +578,75 @@
    "required": false
   },
   {
+   "id": "cropcritters:lost_soul_in_a_jar",
+   "required": false
+  },
+  {
    "id": "cuffed:poster",
+   "required": false
+  },
+  {
+   "id": "cuffed:reinforced_lamp",
+   "required": false
+  },
+  {
+   "id": "desert:enchanted_sand_rose",
+   "required": false
+  },
+  {
+   "id": "desert:ethereal_bridge_block",
+   "required": false
+  },
+  {
+   "id": "desert:glass_shards",
+   "required": false
+  },
+  {
+   "id": "desert:glazed_sand",
+   "required": false
+  },
+  {
+   "id": "desert:marker_blue",
+   "required": false
+  },
+  {
+   "id": "desert:marker_gray",
+   "required": false
+  },
+  {
+   "id": "desert:marker_green",
+   "required": false
+  },
+  {
+   "id": "desert:marker_lime",
+   "required": false
+  },
+  {
+   "id": "desert:marker_orange",
+   "required": false
+  },
+  {
+   "id": "desert:marker_purple",
+   "required": false
+  },
+  {
+   "id": "desert:overcharged_crystal",
+   "required": false
+  },
+  {
+   "id": "desert:overcharged_crystals_block",
+   "required": false
+  },
+  {
+   "id": "desert:overcharged_sand_rose",
+   "required": false
+  },
+  {
+   "id": "desert:sand_rose",
+   "required": false
+  },
+  {
+   "id": "desert:smooth_netherrack",
    "required": false
   },
   {
@@ -218,11 +678,19 @@
    "required": false
   },
   {
+   "id": "dungeons_and_combat:ebony_ore",
+   "required": false
+  },
+  {
    "id": "dungeons_and_combat:ernos_fang_necklace",
    "required": false
   },
   {
    "id": "dungeons_and_combat:fang_necklace",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:igneous_ore_netherrack",
    "required": false
   },
   {
@@ -238,6 +706,10 @@
    "required": false
   },
   {
+   "id": "dungeons_and_combat:soul_bottle",
+   "required": false
+  },
+  {
    "id": "dungeons_and_combat:sunleia_music_disc",
    "required": false
   },
@@ -246,7 +718,371 @@
    "required": false
   },
   {
+   "id": "dungeonsdelight:living_candle",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:living_lantern",
+   "required": false
+  },
+  {
+   "id": "dye_depot:amber_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:aqua_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:beige_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:coral_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:forest_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:ginger_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:indigo_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:maroon_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:mint_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:navy_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:olive_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:rose_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:slate_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:tan_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:teal_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_depot:verdant_stained_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:amber_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:aqua_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:beige_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:coral_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:forest_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:ginger_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:indigo_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:maroon_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:mint_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:navy_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:olive_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_amber",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_aqua",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_beige",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_coral",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_forest",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_ginger",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_indigo",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_maroon",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_mint",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_navy",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_olive",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_rose",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_slate",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_tan",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_teal",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:radon_lamp_verdant",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:rose_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:slate_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:tan_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:teal_framed_glass",
+   "required": false
+  },
+  {
+   "id": "dye_the_world:verdant_framed_glass",
+   "required": false
+  },
+  {
+   "id": "echovoids:black_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:black_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:blue_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:blue_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:brown_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:brown_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:cyan_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:cyan_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:gray_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:gray_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:green_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:green_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:light_blue_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:light_blue_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:light_gray_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:light_gray_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:lime_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:lime_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:magenta_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:magenta_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:mythril_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:mythril_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:orange_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:orange_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:pink_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:pink_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:purple_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:purple_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:red_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:red_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:void_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:void_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:white_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:white_neon_tube",
+   "required": false
+  },
+  {
+   "id": "echovoids:yellow_block_of_neon",
+   "required": false
+  },
+  {
+   "id": "echovoids:yellow_neon_tube",
+   "required": false
+  },
+  {
+   "id": "ecologics:ice_brick_wall",
+   "required": false
+  },
+  {
+   "id": "ecologics:ice_bricks",
+   "required": false
+  },
+  {
    "id": "ecologics:music_disc_coconut",
+   "required": false
+  },
+  {
+   "id": "ecologics:snow_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "ecologics:thin_ice",
+   "required": false
+  },
+  {
+   "id": "endergetic:ender_lantern",
    "required": false
   },
   {
@@ -278,11 +1114,143 @@
    "required": false
   },
   {
+   "id": "festive_delight:gingerbread_bricks_stairs",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_black",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_blue",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_brown",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_cyan",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_gray",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_green",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_light_blue",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_light_gray",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_lime",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_magenta",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_orange",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_pink",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_purple",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_red",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_white",
+   "required": false
+  },
+  {
+   "id": "fetzisdisplays:glass_cloche_yellow",
+   "required": false
+  },
+  {
+   "id": "furniture:boat_in_a_jar",
+   "required": false
+  },
+  {
    "id": "furniture:cphs_pride",
    "required": false
   },
   {
+   "id": "furniture:display",
+   "required": false
+  },
+  {
    "id": "furniture:letsdo_theme",
+   "required": false
+  },
+  {
+   "id": "furniture:terrarium",
+   "required": false
+  },
+  {
+   "id": "handcrafted:berry_jam_jar",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:blue_plate",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:white_plate",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_bowl",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_crockery_combo",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_cup",
+   "required": false
+  },
+  {
+   "id": "handcrafted:yellow_plate",
    "required": false
   },
   {
@@ -374,11 +1342,203 @@
    "required": false
   },
   {
+   "id": "iceandfire:dragon_ice",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragon_ice_spikes",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonsteel_fire_ingot",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonsteel_ice_ingot",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonsteel_lightning_ingot",
+   "required": false
+  },
+  {
+   "id": "iceandfire:egginice",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frozen_cobblestone",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frozen_dirt",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frozen_dirt_path",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frozen_grass",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frozen_gravel",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frozen_splinters",
+   "required": false
+  },
+  {
+   "id": "iceandfire:frozen_stone",
+   "required": false
+  },
+  {
+   "id": "iceandfire:ghost_ingot",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_jungle_resin_block",
+   "required": false
+  },
+  {
+   "id": "iceandfire:myrmex_jungle_resin_glass",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_jar_0",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_jar_1",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_jar_2",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_jar_3",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_jar_4",
+   "required": false
+  },
+  {
+   "id": "iceandfire:pixie_jar_empty",
+   "required": false
+  },
+  {
+   "id": "iceandfire:silver_ingot",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:blackstone_brick",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:deepslate_brick",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:end_stone_brick",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:frosty_glass",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:stone_brick",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:thin_ice",
+   "required": false
+  },
+  {
    "id": "immersiveenchanting:music_disc_arcane_memories",
    "required": false
   },
   {
    "id": "immersiveenchanting:music_disc_biblioclasm",
+   "required": false
+  },
+  {
+   "id": "incision:chiseled_weatherrack",
+   "required": false
+  },
+  {
+   "id": "incision:goreshed",
+   "required": false
+  },
+  {
+   "id": "incision:goreshed_bricks",
+   "required": false
+  },
+  {
+   "id": "incision:goreshed_stair",
+   "required": false
+  },
+  {
+   "id": "incision:goreshed_wall",
+   "required": false
+  },
+  {
+   "id": "incision:gorey_brick_stair",
+   "required": false
+  },
+  {
+   "id": "incision:gorey_brick_wall",
+   "required": false
+  },
+  {
+   "id": "incision:lens_glass",
+   "required": false
+  },
+  {
+   "id": "incision:polished_weatherrack",
+   "required": false
+  },
+  {
+   "id": "incision:polishedweatherrackslab",
+   "required": false
+  },
+  {
+   "id": "incision:polishedweatherrackstair",
+   "required": false
+  },
+  {
+   "id": "incision:polishedweatherrackwall",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrack",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrack_brick_stair",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrack_brick_wall",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrack_bricks",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrackbrickslab",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrackstair",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrackwall",
    "required": false
   },
   {
@@ -394,11 +1554,19 @@
    "required": false
   },
   {
+   "id": "irons_spellbooks:arcane_ingot",
+   "required": false
+  },
+  {
    "id": "irons_spellbooks:concentration_amulet",
    "required": false
   },
   {
    "id": "irons_spellbooks:conjurers_talisman",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:firefly_jar",
    "required": false
   },
   {
@@ -422,6 +1590,10 @@
    "required": false
   },
   {
+   "id": "irons_spellbooks:mithril_ingot",
+   "required": false
+  },
+  {
    "id": "irons_spellbooks:music_disc_dead_king_lullaby",
    "required": false
   },
@@ -434,11 +1606,47 @@
    "required": false
   },
   {
+   "id": "irons_spellbooks:pyrium_ingot",
+   "required": false
+  },
+  {
    "id": "irons_spellbooks:teleportation_amulet",
    "required": false
   },
   {
+   "id": "luminous_nether:fungirrack_lamp",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:fungirracklamp_green",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:fungirracklamp_pink",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:fungirracklampblue",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:fungirracklamporange",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:fungirracklamppurple",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:fungirracklampred",
+   "required": false
+  },
+  {
    "id": "luminous_nether:furnace_disk",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:ghost_lantern",
    "required": false
   },
   {
@@ -450,7 +1658,151 @@
    "required": false
   },
   {
+   "id": "luminousworld:birdwing_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:black_swallowtail_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:blue_monarch_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:buckeye_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:cherry_rose_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:chorus_morpho_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:crimson_monarch_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_fire_resistance_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_glass_block",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_glass_pane_2",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_glass_pane_3",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_glass_pane_4",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_glass_pane_5",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_haste_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_health_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_invisibility_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_jump_boost_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_lantern",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_night_vision_potion",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_regen_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_speed_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_strength_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:decorative_water_breathing_pot",
+   "required": false
+  },
+  {
+   "id": "luminousworld:emerald_swallowtail_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:ender_eyespot_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:fire_flyjar_1",
+   "required": false
+  },
+  {
+   "id": "luminousworld:fire_flyjar_2",
+   "required": false
+  },
+  {
+   "id": "luminousworld:fireflyjar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:frozen_vile_gator_trophy",
+   "required": false
+  },
+  {
+   "id": "luminousworld:glowstone_morpho_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:hairstreak_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:hanging_decorative_lantern",
+   "required": false
+  },
+  {
+   "id": "luminousworld:jar",
+   "required": false
+  },
+  {
    "id": "luminousworld:jungle_pendant",
+   "required": false
+  },
+  {
+   "id": "luminousworld:littlewood_satyr_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:monarch_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:mourning_cloak_jar",
    "required": false
   },
   {
@@ -490,7 +1842,155 @@
    "required": false
   },
   {
+   "id": "luminousworld:orange_tip_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:ringlet_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:rusty_page_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:savanna_charaxes_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:soul_monarch_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:spring_azure_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_hairstreak_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:yellow_swallowtail_jar",
+   "required": false
+  },
+  {
+   "id": "luminousworld:zebra_longwing_jar",
+   "required": false
+  },
+  {
+   "id": "mca:rose_gold_ingot",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:black_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:blue_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:brown_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:cyan_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:gray_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:green_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:light_blue_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:light_gray_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:lime_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:magenta_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:one_way_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:orange_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:pink_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:purple_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:red_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:white_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "mcwwindows:yellow_mosaic_glass",
+   "required": false
+  },
+  {
+   "id": "meadow:heart_patterned_window",
+   "required": false
+  },
+  {
+   "id": "meadow:oil_lantern",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_window",
+   "required": false
+  },
+  {
+   "id": "meadow:sun_patterned_window",
+   "required": false
+  },
+  {
    "id": "messenger_crow:scroll",
+   "required": false
+  },
+  {
+   "id": "minecraft:black_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_ice",
+   "required": false
+  },
+  {
+   "id": "minecraft:blue_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:brick",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:copper_ingot",
    "required": false
   },
   {
@@ -498,11 +1998,63 @@
    "required": false
   },
   {
+   "id": "minecraft:cyan_stained_glass",
+   "required": false
+  },
+  {
    "id": "minecraft:flower_banner_pattern",
    "required": false
   },
   {
+   "id": "minecraft:glass",
+   "required": false
+  },
+  {
    "id": "minecraft:globe_banner_pattern",
+   "required": false
+  },
+  {
+   "id": "minecraft:glowstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:gold_ingot",
+   "required": false
+  },
+  {
+   "id": "minecraft:gray_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:green_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:ice",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_ingot",
+   "required": false
+  },
+  {
+   "id": "minecraft:lantern",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_blue_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:light_gray_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:lime_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:magenta_stained_glass",
    "required": false
   },
   {
@@ -574,11 +2126,67 @@
    "required": false
   },
   {
+   "id": "minecraft:nether_brick",
+   "required": false
+  },
+  {
+   "id": "minecraft:netherite_ingot",
+   "required": false
+  },
+  {
+   "id": "minecraft:netherrack",
+   "required": false
+  },
+  {
+   "id": "minecraft:orange_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:packed_ice",
+   "required": false
+  },
+  {
    "id": "minecraft:piglin_banner_pattern",
    "required": false
   },
   {
+   "id": "minecraft:pink_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:purple_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:redstone_lamp",
+   "required": false
+  },
+  {
+   "id": "minecraft:sea_lantern",
+   "required": false
+  },
+  {
    "id": "minecraft:skull_banner_pattern",
+   "required": false
+  },
+  {
+   "id": "minecraft:soul_lantern",
+   "required": false
+  },
+  {
+   "id": "minecraft:tinted_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:white_stained_glass",
+   "required": false
+  },
+  {
+   "id": "minecraft:yellow_stained_glass",
    "required": false
   },
   {
@@ -594,11 +2202,31 @@
    "required": false
   },
   {
+   "id": "netherexp:ancient_lantern",
+   "required": false
+  },
+  {
+   "id": "netherexp:discernment_glass",
+   "required": false
+  },
+  {
    "id": "netherexp:music_disc_buckshot_wonderland",
    "required": false
   },
   {
    "id": "netherexp:music_disc_cricket",
+   "required": false
+  },
+  {
+   "id": "netherexp:smooth_netherrack",
+   "required": false
+  },
+  {
+   "id": "netherexp:smooth_netherrack_wall",
+   "required": false
+  },
+  {
+   "id": "netherexp:soul_glass",
    "required": false
   },
   {
@@ -866,11 +2494,83 @@
    "required": false
   },
   {
+   "id": "oceanic_delight:paella_plate",
+   "required": false
+  },
+  {
+   "id": "oceansdelight:guardian_soup",
+   "required": false
+  },
+  {
    "id": "powergrid:circuit_schematic",
    "required": false
   },
   {
+   "id": "powergrid:crt",
+   "required": false
+  },
+  {
    "id": "powergrid:incomplete_punch_card",
+   "required": false
+  },
+  {
+   "id": "powergrid:zinc_sheet",
+   "required": false
+  },
+  {
+   "id": "quark:black_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:blue_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:brown_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:cyan_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:dirt_bricks_stairs",
+   "required": false
+  },
+  {
+   "id": "quark:dirty_glass",
+   "required": false
+  },
+  {
+   "id": "quark:encased_pipe",
+   "required": false
+  },
+  {
+   "id": "quark:framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:gray_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:green_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:light_blue_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:light_gray_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:lime_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:magenta_framed_glass",
    "required": false
   },
   {
@@ -910,6 +2610,870 @@
    "required": false
   },
   {
+   "id": "quark:myalite_crystal",
+   "required": false
+  },
+  {
+   "id": "quark:netherrack_bricks",
+   "required": false
+  },
+  {
+   "id": "quark:netherrack_bricks_wall",
+   "required": false
+  },
+  {
+   "id": "quark:orange_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:pink_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:purple_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:red_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:thatch_stairs",
+   "required": false
+  },
+  {
+   "id": "quark:white_framed_glass",
+   "required": false
+  },
+  {
+   "id": "quark:yellow_framed_glass",
+   "required": false
+  },
+  {
+   "id": "railways:black_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:black_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:black_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:black_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:blue_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:blue_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:blue_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:blue_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:brown_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:brown_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:brown_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:brown_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:chartreuse_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:chartreuse_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:chartreuse_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:chartreuse_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:cyan_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:cyan_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:cyan_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:cyan_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:diorite_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:diorite_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:diorite_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:diorite_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:dripstone_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:dripstone_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:dripstone_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:dripstone_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:granite_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:granite_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:granite_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:granite_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:gray_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:gray_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:gray_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:gray_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:green_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:green_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:green_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:green_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_blue_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_blue_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_blue_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_blue_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_gray_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_gray_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_gray_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:light_gray_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:lime_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:lime_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:lime_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:lime_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:limestone_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:limestone_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:limestone_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:limestone_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:magenta_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:magenta_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:magenta_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:magenta_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:maroon_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:maroon_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:maroon_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:maroon_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:ochrum_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:ochrum_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:ochrum_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:ochrum_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:olive_green_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:olive_green_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:olive_green_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:olive_green_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:orange_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:orange_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:orange_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:orange_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pine_green_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pine_green_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pine_green_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pine_green_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pink_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pink_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pink_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:pink_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:purple_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:purple_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:purple_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:purple_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:red_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:red_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:red_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:red_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:royal_blue_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:royal_blue_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:royal_blue_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:royal_blue_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:scorchia_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:scorchia_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:scorchia_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:scorchia_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:sea_green_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:sea_green_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:sea_green_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:sea_green_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:tuff_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:tuff_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:tuff_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:tuff_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:turquoise_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:turquoise_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:turquoise_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:turquoise_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:vermilion_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:vermilion_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:vermilion_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:vermilion_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:white_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:white_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:white_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:white_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:yellow_four_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:yellow_round_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:yellow_single_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "railways:yellow_two_pane_locometal_window",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:blue_stained_glass_block",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:copper_fanous",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:fanous",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:green_stained_glass_block",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:orange_stained_glass_block",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:redstone_fanous",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:soul_fanous",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:stained_glass_block",
+   "required": false
+  },
+  {
+   "id": "ratatouille:frozen_block",
+   "required": false
+  },
+  {
+   "id": "redeco:amethyst_light_bulb",
+   "required": false
+  },
+  {
+   "id": "redeco:azalea_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:bamboo_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:black_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:blue_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:brown_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:brown_mushroom_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:crimson_fungus_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:cyan_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:dripleaf_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:fern_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:flowering_azalea_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:glow_ink_light_bulb",
+   "required": false
+  },
+  {
+   "id": "redeco:glowberry_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:glowstone_light_bulb",
+   "required": false
+  },
+  {
+   "id": "redeco:grass_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:gray_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:green_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:jar",
+   "required": false
+  },
+  {
+   "id": "redeco:light_blue_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:light_gray_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:lime_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:magenta_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:mangrove_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:orange_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:pink_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:pink_petals_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:purple_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:red_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:red_mushroom_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:sculk_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:spyglass_stand",
+   "required": false
+  },
+  {
+   "id": "redeco:warped_fungus_terrarium",
+   "required": false
+  },
+  {
+   "id": "redeco:white_lamp",
+   "required": false
+  },
+  {
+   "id": "redeco:yellow_lamp",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:acacia_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:birch_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:black_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:blue_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:brown_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:cherry_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:crimson_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:cyan_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:dark_microwave",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:dark_oak_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:dark_range_hood",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:dark_toaster",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:gray_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:green_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:jungle_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:light_blue_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:light_gray_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:light_microwave",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:light_range_hood",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:light_toaster",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:lime_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:magenta_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:mangrove_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:oak_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:orange_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:pink_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:purple_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:recycle_bin",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:red_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:spruce_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:warped_storage_jar",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:white_grill",
+   "required": false
+  },
+  {
+   "id": "refurbished_furniture:yellow_grill",
+   "required": false
+  },
+  {
+   "id": "spawn:ant_farm",
+   "required": false
+  },
+  {
    "id": "spawn:music_disc_barbaric",
    "required": false
   },
@@ -942,7 +3506,15 @@
    "required": false
   },
   {
+   "id": "supplementaries:ash_brick",
+   "required": false
+  },
+  {
    "id": "supplementaries:dragon_banner_pattern",
+   "required": false
+  },
+  {
+   "id": "supplementaries:jar_boat",
    "required": false
   },
   {
@@ -950,7 +3522,99 @@
    "required": false
   },
   {
+   "id": "supplementaries:redstone_illuminator",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_door",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:cast_iron_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:cast_iron_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:cinderflour_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:constantan_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:heavy_casing_door",
+   "required": false
+  },
+  {
+   "id": "tfmg:heavy_plate",
+   "required": false
+  },
+  {
+   "id": "tfmg:heavy_plated_door",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:lithium_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:neon_tube",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:plastic_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:rubber_sheet",
+   "required": false
+  },
+  {
+   "id": "tfmg:silicon_ingot",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_door",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_ingot",
+   "required": false
+  },
+  {
    "id": "tide:fishy_note",
+   "required": false
+  },
+  {
+   "id": "tide:weather_radio",
    "required": false
   },
   {
@@ -982,6 +3646,10 @@
    "required": false
   },
   {
+   "id": "traveloptics:flicker_redstone_lamp",
+   "required": false
+  },
+  {
    "id": "traveloptics:hydrocharge_bracelet",
    "required": false
   },
@@ -999,6 +3667,10 @@
   },
   {
    "id": "traveloptics:nightstalkers_band",
+   "required": false
+  },
+  {
+   "id": "true_end:glass",
    "required": false
   },
   {
@@ -1022,7 +3694,151 @@
    "required": false
   },
   {
+   "id": "unusual_delight:honey_glass",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:refined_sugar_glass",
+   "required": false
+  },
+  {
+   "id": "unusual_delight:rough_sugar_glass",
+   "required": false
+  },
+  {
    "id": "via_romana:charting_map",
+   "required": false
+  },
+  {
+   "id": "vinery:loam_stairs",
+   "required": false
+  },
+  {
+   "id": "vinery:window",
+   "required": false
+  },
+  {
+   "id": "vinery:window_block",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:apple_sauce_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:cheese_mold",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:empty_mason_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:fermenting_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:gearo_berry_jam_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:glow_berry_jam_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:golden_egg",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:honey_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:nut_mash_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:pepper_jam_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:relish_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_black",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_blue",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_brown",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_cyan",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_default",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_gray",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_green",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_light_blue",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_light_gray",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_lime",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_magenta",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_orange",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_pink",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_purple",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_red",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_white",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:salt_lamp_yellow",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:sweet_berry_jam_jar",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:vinegar_jar",
    "required": false
   },
   {
@@ -1038,11 +3854,79 @@
    "required": false
   },
   {
+   "id": "witherstorm_delight:cooking_pot_of_golden_apple_stew",
+   "required": false
+  },
+  {
    "id": "witherstormmod:amulet",
    "required": false
   },
   {
+   "id": "witherstormmod:super_beacon",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:super_support_beacon",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_dust_block",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_glass",
+   "required": false
+  },
+  {
    "id": "xercamusic:music_sheet",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:moon_lantern",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_borscht",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_cod_stew",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_han_palace",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_miso_soup",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_mushroom_soup",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_potato_soup",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_power_soup",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_seafood_miso_soup",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_shirayuki",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:pot_of_tofu_crab_stew",
+   "required": false
+  },
+  {
+   "id": "youkaisfeasts:small_iron_pot",
    "required": false
   }
  ]

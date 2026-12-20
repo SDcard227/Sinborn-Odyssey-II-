@@ -46,6 +46,18 @@
    "required": false
   },
   {
+   "id": "create:brass_block",
+   "required": false
+  },
+  {
+   "id": "create:raw_zinc_block",
+   "required": false
+  },
+  {
+   "id": "create:zinc_block",
+   "required": false
+  },
+  {
    "id": "create_sa:copper_shovel",
    "required": false
   },
@@ -230,6 +242,18 @@
    "required": false
   },
   {
+   "id": "iceandfire:dragonsteel_fire_block",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonsteel_ice_block",
+   "required": false
+  },
+  {
+   "id": "iceandfire:dragonsteel_lightning_block",
+   "required": false
+  },
+  {
    "id": "iceandfire:dread_sword",
    "required": false
   },
@@ -247,6 +271,18 @@
   },
   {
    "id": "iceandfire:myrmex_jungle_sword_venom",
+   "required": false
+  },
+  {
+   "id": "iceandfire:raw_silver_block",
+   "required": false
+  },
+  {
+   "id": "iceandfire:sapphire_block",
+   "required": false
+  },
+  {
+   "id": "iceandfire:silver_block",
    "required": false
   },
   {
@@ -290,7 +326,27 @@
    "required": false
   },
   {
+   "id": "minecraft:copper_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:emerald_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:gold_block",
+   "required": false
+  },
+  {
    "id": "minecraft:golden_axe",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_block",
    "required": false
   },
   {
@@ -299,6 +355,26 @@
   },
   {
    "id": "minecraft:iron_shovel",
+   "required": false
+  },
+  {
+   "id": "minecraft:netherite_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:raw_copper_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:raw_gold_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:raw_iron_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:redstone_block",
    "required": false
   },
   {
@@ -382,11 +458,55 @@
    "required": false
   },
   {
+   "id": "tfmg:aluminum_block",
+   "required": false
+  },
+  {
    "id": "tfmg:aluminum_hoe",
    "required": false
   },
   {
    "id": "tfmg:aluminum_shovel",
+   "required": false
+  },
+  {
+   "id": "tfmg:cast_iron_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:coal_coke_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:constantan_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:lithium_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:raw_lead_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:raw_lithium_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:raw_nickel_block",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_block",
    "required": false
   },
   {

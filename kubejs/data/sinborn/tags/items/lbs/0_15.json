@@ -1,0 +1,965 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:pewen_planks",
+   "required": false
+  },
+  {
+   "id": "alexscaves:pewen_stairs",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_planks",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_stairs",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:barnwall_stairs",
+   "required": false
+  },
+  {
+   "id": "barnyardbuddies:rustic_barn_wall_stairs",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_planks",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:blazing_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:blazing_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_bamboo_mosaic_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_bamboo_mosaic_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_bamboo_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_bamboo_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:ember_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:ember_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_bamboo_mosaic_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_bamboo_mosaic_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_bamboo_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_bamboo_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:smoldering_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_acacia_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_acacia_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_birch_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_birch_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_cherry_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_dark_oak_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_dark_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_jungle_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_jungle_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_mangrove_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_mangrove_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_oak_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_pale_oak_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_pale_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_spruce_planks",
+   "required": false
+  },
+  {
+   "id": "burnt:sooty_spruce_stairs",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:smoldering_soul_planks",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_tempered_planks",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_tempered_planks_stairs",
+   "required": false
+  },
+  {
+   "id": "cataclysm:chorus_planks",
+   "required": false
+  },
+  {
+   "id": "cataclysm:chorus_stairs",
+   "required": false
+  },
+  {
+   "id": "create:framed_glass_trapdoor",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:large_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:large_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:medium_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:medium_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:small_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:small_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_large_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_large_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_medium_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_medium_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_small_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_small_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_very_large_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_very_large_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_very_small_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:unbored_very_small_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:very_large_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:very_large_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:very_small_nethersteel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "createbigcannons:very_small_steel_cannon_layer",
+   "required": false
+  },
+  {
+   "id": "delightful:glow_jam_cookie_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "delightful:source_berry_cookie_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "desert:dead_log_stairs",
+   "required": false
+  },
+  {
+   "id": "desert:jujubier_wood_stairs",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bone_planks",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bone_planks_stairs",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:elden_oak_planks",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:elden_oak_planks_stairs",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:stained_scrap_bars",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:wormwood_mosaic_stairs",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:wormwood_planks",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:wormwood_stairs",
+   "required": false
+  },
+  {
+   "id": "echovoids:magnachorus_planks",
+   "required": false
+  },
+  {
+   "id": "echovoids:magnachorus_stairs",
+   "required": false
+  },
+  {
+   "id": "echovoids:nillow_planks",
+   "required": false
+  },
+  {
+   "id": "echovoids:nillow_stairs",
+   "required": false
+  },
+  {
+   "id": "echovoids:phantotaxite_planks",
+   "required": false
+  },
+  {
+   "id": "echovoids:phantotaxite_stairs",
+   "required": false
+  },
+  {
+   "id": "ecologics:azalea_planks",
+   "required": false
+  },
+  {
+   "id": "ecologics:azalea_stairs",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_planks",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_stairs",
+   "required": false
+  },
+  {
+   "id": "ecologics:flowering_azalea_planks",
+   "required": false
+  },
+  {
+   "id": "ecologics:flowering_azalea_stairs",
+   "required": false
+  },
+  {
+   "id": "ecologics:ice_brick_slab",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_planks",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_stairs",
+   "required": false
+  },
+  {
+   "id": "endergetic:poise_planks",
+   "required": false
+  },
+  {
+   "id": "endergetic:poise_stairs",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:lilac_planks",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:lilac_stairs",
+   "required": false
+  },
+  {
+   "id": "incision:goreshed_slab",
+   "required": false
+  },
+  {
+   "id": "incision:gorey_brick_slab",
+   "required": false
+  },
+  {
+   "id": "incision:weatherrack_slab",
+   "required": false
+  },
+  {
+   "id": "interiors:seatwood_planks",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:mushroom_planks",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:mushroom_stairs",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:withered_planks",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:withered_stairs",
+   "required": false
+  },
+  {
+   "id": "luminousworld:autumnplank",
+   "required": false
+  },
+  {
+   "id": "luminousworld:baobab_plank",
+   "required": false
+  },
+  {
+   "id": "luminousworld:baobab_stairs",
+   "required": false
+  },
+  {
+   "id": "luminousworld:palmplank",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_oak_plank",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_planks",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_mosaic_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_planks",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_stairs",
+   "required": false
+  },
+  {
+   "id": "mowziesmobs:painted_acacia",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_mosaic_stairs",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_planks",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_stairs",
+   "required": false
+  },
+  {
+   "id": "netherexp:claret_planks",
+   "required": false
+  },
+  {
+   "id": "netherexp:claret_stairs",
+   "required": false
+  },
+  {
+   "id": "netherexp:smooth_netherrack_slab",
+   "required": false
+  },
+  {
+   "id": "nethervinery:crested_crimson_planks",
+   "required": false
+  },
+  {
+   "id": "nethervinery:crested_warped_planks",
+   "required": false
+  },
+  {
+   "id": "nethervinery:reinforced_crimson_planks",
+   "required": false
+  },
+  {
+   "id": "nethervinery:reinforced_warped_planks",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_planks",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_planks_stairs",
+   "required": false
+  },
+  {
+   "id": "quark:azalea_planks",
+   "required": false
+  },
+  {
+   "id": "quark:azalea_planks_stairs",
+   "required": false
+  },
+  {
+   "id": "quark:black_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:blossom_planks",
+   "required": false
+  },
+  {
+   "id": "quark:blossom_planks_stairs",
+   "required": false
+  },
+  {
+   "id": "quark:blue_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:green_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:indigo_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:netherrack_bricks_slab",
+   "required": false
+  },
+  {
+   "id": "quark:netherrack_bricks_vertical_slab",
+   "required": false
+  },
+  {
+   "id": "quark:orange_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:red_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_acacia_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_ancient_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_azalea_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_bamboo_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_birch_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_blossom_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_crimson_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_dark_oak_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_jungle_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_mangrove_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_oak_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_spruce_planks",
+   "required": false
+  },
+  {
+   "id": "quark:vertical_warped_planks",
+   "required": false
+  },
+  {
+   "id": "quark:violet_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:white_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "quark:yellow_corundum_pane",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_planks",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_stairs",
+   "required": false
+  },
+  {
+   "id": "ratatouille_fried_delights:cola_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_acacia_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_acacia_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_bamboo_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_bamboo_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_birch_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_birch_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_cherry_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_crimson_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_crimson_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_dark_oak_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_dark_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_jungle_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_jungle_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_mangrove_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_mangrove_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_oak_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_oak_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_spruce_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_spruce_stairs",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_warped_planks",
+   "required": false
+  },
+  {
+   "id": "redeco:polished_warped_stairs",
+   "required": false
+  },
+  {
+   "id": "supplementaries:fine_wood_stairs",
+   "required": false
+  },
+  {
+   "id": "tfmg:hardened_planks",
+   "required": false
+  },
+  {
+   "id": "true_end:wooden_planks",
+   "required": false
+  },
+  {
+   "id": "true_end:wooden_stairs",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_planks",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_stairs",
+   "required": false
+  },
+  {
+   "id": "vintagedelight:vine_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_planks",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_stairs",
+   "required": false
+  },
+  {
+   "id": "would:aspen_planks",
+   "required": false
+  },
+  {
+   "id": "would:aspen_stairs",
+   "required": false
+  },
+  {
+   "id": "would:azalea_planks",
+   "required": false
+  },
+  {
+   "id": "would:azalea_stairs",
+   "required": false
+  },
+  {
+   "id": "would:baobab_planks",
+   "required": false
+  },
+  {
+   "id": "would:baobab_stairs",
+   "required": false
+  },
+  {
+   "id": "would:blue_spruce_planks",
+   "required": false
+  },
+  {
+   "id": "would:blue_spruce_stairs",
+   "required": false
+  },
+  {
+   "id": "would:cedar_planks",
+   "required": false
+  },
+  {
+   "id": "would:cedar_stairs",
+   "required": false
+  },
+  {
+   "id": "would:ebony_planks",
+   "required": false
+  },
+  {
+   "id": "would:ebony_stairs",
+   "required": false
+  },
+  {
+   "id": "would:fir_planks",
+   "required": false
+  },
+  {
+   "id": "would:fir_stairs",
+   "required": false
+  },
+  {
+   "id": "would:mahogany_planks",
+   "required": false
+  },
+  {
+   "id": "would:mahogany_stairs",
+   "required": false
+  },
+  {
+   "id": "would:maple_planks",
+   "required": false
+  },
+  {
+   "id": "would:maple_stairs",
+   "required": false
+  },
+  {
+   "id": "would:palm_planks",
+   "required": false
+  },
+  {
+   "id": "would:palm_stairs",
+   "required": false
+  },
+  {
+   "id": "would:pine_planks",
+   "required": false
+  },
+  {
+   "id": "would:pine_stairs",
+   "required": false
+  },
+  {
+   "id": "would:walnut_planks",
+   "required": false
+  },
+  {
+   "id": "would:walnut_stairs",
+   "required": false
+  },
+  {
+   "id": "would:willow_planks",
+   "required": false
+  },
+  {
+   "id": "would:willow_stairs",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:galena_iron_ore",
+   "required": false
+  },
+  {
+   "id": "call_of_yucutan:ancient_gold_stairs",
+   "required": false
+  },
+  {
+   "id": "cataclysm:obsidian_brick_slab",
+   "required": false
+  },
+  {
+   "id": "cataclysm:obsidian_fence",
+   "required": false
+  },
+  {
+   "id": "cataclysm:polished_obsidian_slab",
+   "required": false
+  },
+  {
+   "id": "create:copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:deepslate_zinc_ore",
+   "required": false
+  },
+  {
+   "id": "create:exposed_copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:exposed_copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:oxidized_copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:oxidized_copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_exposed_copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_exposed_copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_oxidized_copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_oxidized_copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_weathered_copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:waxed_weathered_copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:weathered_copper_shingle_stairs",
+   "required": false
+  },
+  {
+   "id": "create:weathered_copper_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "create:zinc_ore",
+   "required": false
+  },
+  {
+   "id": "createdeco:andesite_catwalk_stairs",
+   "required": false
+  },
+  {
+   "id": "createdeco:brass_catwalk_stairs",
+   "required": false
+  },
+  {
+   "id": "createdeco:copper_catwalk_stairs",
+   "required": false
+  },
+  {
+   "id": "createdeco:industrial_iron_catwalk_stairs",
+   "required": false
+  },
+  {
+   "id": "createdeco:iron_catwalk_stairs",
+   "required": false
+  },
+  {
+   "id": "createdeco:zinc_catwalk_stairs",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bronze_brick_stairs",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bronze_tiles_stairs",
+   "required": false
+  },
+  {
+   "id": "echovoids:mythril_stairs",
+   "required": false
+  },
+  {
+   "id": "echovoids:mythril_tile_stairs",
+   "required": false
+  },
+  {
+   "id": "echovoids:polished_obsidian_slab",
+   "required": false
+  },
+  {
+   "id": "echovoids:polished_obsidian_tile_slab",
+   "required": false
+  },
+  {
+   "id": "iceandfire:deepslate_silver_ore",
+   "required": false
+  },
+  {
+   "id": "iceandfire:sapphire_ore",
+   "required": false
+  },
+  {
+   "id": "iceandfire:silver_ore",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:exposed_cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:exposed_plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:rusted_cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:rusted_plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_exposed_cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_exposed_plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_rusted_cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_rusted_plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_weathered_cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:waxed_weathered_plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:weathered_cut_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "immersive_weathering:weathered_plate_iron_stairs",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:deepslate_mithril_ore",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:mithril_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_coal_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_copper_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_diamond_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_emerald_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_gold_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_iron_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_lapis_ore",
+   "required": false
+  },
+  {
+   "id": "meadow:alpine_redstone_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:ancient_debris",
+   "required": false
+  },
+  {
+   "id": "minecraft:coal_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:copper_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_coal_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_copper_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_diamond_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_emerald_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_gold_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_iron_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_lapis_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:deepslate_redstone_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:diamond_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:emerald_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:exposed_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:gold_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:lapis_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_gold_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:nether_quartz_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:oxidized_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:redstone_ore",
+   "required": false
+  },
+  {
+   "id": "minecraft:waxed_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:waxed_exposed_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:waxed_oxidized_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:waxed_weathered_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "minecraft:weathered_cut_copper_stairs",
+   "required": false
+  },
+  {
+   "id": "netherexp:cut_netherite_stairs",
+   "required": false
+  },
+  {
+   "id": "netherexp:fossil_fuel_ore",
+   "required": false
+  },
+  {
+   "id": "netherexp:fossil_ore",
+   "required": false
+  },
+  {
+   "id": "powergrid:copper_plating_stairs",
+   "required": false
+  },
+  {
+   "id": "quark:iron_plate_stairs",
+   "required": false
+  },
+  {
+   "id": "quark:rusty_iron_plate_stairs",
+   "required": false
+  },
+  {
+   "id": "sullysmod:deepslate_jade_ore",
+   "required": false
+  },
+  {
+   "id": "sullysmod:jade_ore",
+   "required": false
+  },
+  {
+   "id": "supplementaries:netherite_trapdoor",
+   "required": false
+  },
+  {
+   "id": "tfmg:deepslate_lead_ore",
+   "required": false
+  },
+  {
+   "id": "tfmg:deepslate_lithium_ore",
+   "required": false
+  },
+  {
+   "id": "tfmg:deepslate_nickel_ore",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_ore",
+   "required": false
+  },
+  {
+   "id": "tfmg:lithium_ore",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_ore",
+   "required": false
+  },
+  {
+   "id": "tfmg:rebar_stairs",
+   "required": false
+  },
+  {
+   "id": "true_end:coal_ore",
+   "required": false
+  },
+  {
+   "id": "true_end:diamond_ore",
+   "required": false
+  },
+  {
+   "id": "true_end:gold_ore",
+   "required": false
+  },
+  {
+   "id": "true_end:iron_ore",
+   "required": false
+  },
+  {
+   "id": "true_end:redstone_ore",
+   "required": false
+  }
+ ]
+}

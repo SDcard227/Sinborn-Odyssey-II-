@@ -1,0 +1,585 @@
+{
+ "replace": true,
+ "values": [
+  {
+   "id": "alexscaves:pewen_button",
+   "required": false
+  },
+  {
+   "id": "alexscaves:pewen_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_button",
+   "required": false
+  },
+  {
+   "id": "alexscaves:thornwood_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_button",
+   "required": false
+  },
+  {
+   "id": "beachparty:palm_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_bamboo_button",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_bamboo_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_button",
+   "required": false
+  },
+  {
+   "id": "burnt:burnt_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_tempered_button",
+   "required": false
+  },
+  {
+   "id": "burnt_additions:soul_tempered_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "companions:copper_coin",
+   "required": false
+  },
+  {
+   "id": "companions:end_coin",
+   "required": false
+  },
+  {
+   "id": "companions:nether_coin",
+   "required": false
+  },
+  {
+   "id": "create:brass_nugget",
+   "required": false
+  },
+  {
+   "id": "create:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "create:experience_nugget",
+   "required": false
+  },
+  {
+   "id": "create:zinc_nugget",
+   "required": false
+  },
+  {
+   "id": "create_wizardry:mithril_nugget",
+   "required": false
+  },
+  {
+   "id": "createdeco:brass_coin",
+   "required": false
+  },
+  {
+   "id": "createdeco:copper_coin",
+   "required": false
+  },
+  {
+   "id": "createdeco:gold_coin",
+   "required": false
+  },
+  {
+   "id": "createdeco:industrial_iron_coin",
+   "required": false
+  },
+  {
+   "id": "createdeco:iron_coin",
+   "required": false
+  },
+  {
+   "id": "createdeco:netherite_coin",
+   "required": false
+  },
+  {
+   "id": "createdeco:zinc_coin",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bone_planks_button",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:bone_planks_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:elden_oak_planks_button",
+   "required": false
+  },
+  {
+   "id": "dungeons_and_combat:elden_oak_planks_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:wormwood_button",
+   "required": false
+  },
+  {
+   "id": "dungeonsdelight:wormwood_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "echovoids:magnachorus_button",
+   "required": false
+  },
+  {
+   "id": "echovoids:magnachorus_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "echovoids:nillow_button",
+   "required": false
+  },
+  {
+   "id": "echovoids:nillow_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "echovoids:phantotaxite_button",
+   "required": false
+  },
+  {
+   "id": "echovoids:phantotaxite_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "ecologics:azalea_button",
+   "required": false
+  },
+  {
+   "id": "ecologics:azalea_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_button",
+   "required": false
+  },
+  {
+   "id": "ecologics:coconut_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_button",
+   "required": false
+  },
+  {
+   "id": "ecologics:walnut_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "endergetic:poise_button",
+   "required": false
+  },
+  {
+   "id": "endergetic:poise_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:lilac_button",
+   "required": false
+  },
+  {
+   "id": "foragersinsight:lilac_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "iceandfire:copper_nugget",
+   "required": false
+  },
+  {
+   "id": "iceandfire:silver_nugget",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:mushroom_button",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:mushroom_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:withered_button",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:withered_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "luminousworld:auburn_button",
+   "required": false
+  },
+  {
+   "id": "luminousworld:auburn_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "luminousworld:baobab_button",
+   "required": false
+  },
+  {
+   "id": "luminousworld:baobab_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "luminousworld:palm_button",
+   "required": false
+  },
+  {
+   "id": "luminousworld:palm_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_oak_button",
+   "required": false
+  },
+  {
+   "id": "luminousworld:white_oak_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_button",
+   "required": false
+  },
+  {
+   "id": "meadow:pine_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:acacia_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:birch_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:cherry_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_oak_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:gold_nugget",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_nugget",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:mangrove_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:oak_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:spruce_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_button",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_button",
+   "required": false
+  },
+  {
+   "id": "mynethersdelight:powdery_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "netherexp:claret_button",
+   "required": false
+  },
+  {
+   "id": "netherexp:claret_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "numismatics:bevel",
+   "required": false
+  },
+  {
+   "id": "numismatics:cog",
+   "required": false
+  },
+  {
+   "id": "numismatics:crown",
+   "required": false
+  },
+  {
+   "id": "numismatics:sprocket",
+   "required": false
+  },
+  {
+   "id": "numismatics:spur",
+   "required": false
+  },
+  {
+   "id": "numismatics:sun",
+   "required": false
+  },
+  {
+   "id": "powergrid:lv_button",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_button",
+   "required": false
+  },
+  {
+   "id": "quark:ancient_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "quark:azalea_button",
+   "required": false
+  },
+  {
+   "id": "quark:azalea_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "quark:blossom_button",
+   "required": false
+  },
+  {
+   "id": "quark:blossom_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_button",
+   "required": false
+  },
+  {
+   "id": "ramadandelight:palm_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "tfmg:aluminum_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:cast_iron_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:constantan_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:lead_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:lithium_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:nickel_nugget",
+   "required": false
+  },
+  {
+   "id": "tfmg:steel_nugget",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_button",
+   "required": false
+  },
+  {
+   "id": "vinery:dark_cherry_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_button",
+   "required": false
+  },
+  {
+   "id": "witherstormmod:tainted_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:aspen_button",
+   "required": false
+  },
+  {
+   "id": "would:aspen_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:azalea_button",
+   "required": false
+  },
+  {
+   "id": "would:azalea_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:baobab_button",
+   "required": false
+  },
+  {
+   "id": "would:baobab_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:blue_spruce_button",
+   "required": false
+  },
+  {
+   "id": "would:blue_spruce_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:cedar_button",
+   "required": false
+  },
+  {
+   "id": "would:cedar_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:ebony_button",
+   "required": false
+  },
+  {
+   "id": "would:ebony_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:fir_button",
+   "required": false
+  },
+  {
+   "id": "would:fir_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:mahogany_button",
+   "required": false
+  },
+  {
+   "id": "would:mahogany_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:maple_button",
+   "required": false
+  },
+  {
+   "id": "would:maple_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:palm_button",
+   "required": false
+  },
+  {
+   "id": "would:palm_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:pine_button",
+   "required": false
+  },
+  {
+   "id": "would:pine_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:walnut_button",
+   "required": false
+  },
+  {
+   "id": "would:walnut_pressure_plate",
+   "required": false
+  },
+  {
+   "id": "would:willow_button",
+   "required": false
+  },
+  {
+   "id": "would:willow_pressure_plate",
+   "required": false
+  }
+ ]
+}
